@@ -1,0 +1,578 @@
+module
+
+public import EN.Certificate.ReplayGluingRows.Block347.Flags
+public import EN.Certificate.ReplayFlagActions
+public import EN.Certificate.ReplayFlagActions.Block347.Targets00
+public import EN.Certificate.ReplayFlagActions.Block347.Targets02
+public import EN.Certificate.ReplayFlagActions.Block347.Targets06
+public import EN.Certificate.ReplayFlagActions.Block347.Targets07
+public import EN.Certificate.ReplayFlagActions.Block347.Targets08
+public import EN.Certificate.ReplayGluingMaskMoves
+public import EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000
+public import EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001
+public import EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002
+public import EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part015
+public import EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000
+public import EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001
+public import EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006
+public import EN.Certificate.ReplayFlagActions.Block347.Templates.Part0001
+public import EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayFlagActions.Block347.Representatives3648
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+def keys3648 : List PatternKey := [⟨6, 8191, 4, 8, #[0, 0, 1, 0, 0, 0]⟩]
+
+def witnesses3648 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2633, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove126)]
+
+theorem rep3648 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 21, blockIndex 375) =
+    some keys3648 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 21) (blockIndex 375)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark21 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part015.mark375 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0001.template63 witnesses3648 keys3648 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark21 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part015.mark375 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0001.template63 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3648 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 21, blockIndex 375), keys3648, rep3648⟩
+
+def keys3649 : List PatternKey := [⟨7, 2559, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42431, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3649 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2672, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove128), (target3891, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove795)]
+
+theorem rep3649 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 22) =
+    some keys3649 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 22)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template64 witnesses3649 keys3649 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template64 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3649 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 22), keys3649, rep3649⟩
+
+def keys3650 : List PatternKey := [⟨6, 767, 7, 9, #[1, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3650 : List (VerifiedReplayKey × CheckedMaskMove) := [(target404, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove4)]
+
+theorem rep3650 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 23) =
+    some keys3650 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 23)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark23 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template65 witnesses3650 keys3650 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark23 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template65 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3650 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 23), keys3650, rep3650⟩
+
+def keys3651 : List PatternKey := [⟨7, 2559, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42431, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3651 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2673, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove128), (target3892, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove795)]
+
+theorem rep3651 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 24) =
+    some keys3651 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 24)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark24 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template64 witnesses3651 keys3651 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark24 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template64 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3651 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 24), keys3651, rep3651⟩
+
+def keys3652 : List PatternKey := [⟨7, 3055, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42493, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3652 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2691, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove130), (target3939, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove797)]
+
+theorem rep3652 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 32) =
+    some keys3652 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 32)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark32 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template66 witnesses3652 keys3652 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark32 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template66 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3652 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 32), keys3652, rep3652⟩
+
+def keys3653 : List PatternKey := [⟨6, 767, 7, 9, #[0, 1, 0, 0, 0, 0]⟩]
+
+def witnesses3653 : List (VerifiedReplayKey × CheckedMaskMove) := [(target403, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove4)]
+
+theorem rep3653 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 40) =
+    some keys3653 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 40)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark40 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template67 witnesses3653 keys3653 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark40 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template67 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3653 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 40), keys3653, rep3653⟩
+
+def keys3654 : List PatternKey := [⟨7, 3055, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42493, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3654 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2693, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove132), (target3940, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove799)]
+
+theorem rep3654 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 41) =
+    some keys3654 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 41)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark41 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template66 witnesses3654 keys3654 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark41 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template66 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3654 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 41), keys3654, rep3654⟩
+
+def keys3655 : List PatternKey := [⟨7, 3071, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 0, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3655 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2702, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3949, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3655 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 42) =
+    some keys3655 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 42)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark42 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3655 keys3655 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark42 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3655 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 42), keys3655, rep3655⟩
+
+def keys3656 : List PatternKey := [⟨7, 3071, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3656 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2710, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3968, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3656 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 43) =
+    some keys3656 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 43)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark43 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3656 keys3656 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark43 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3656 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 43), keys3656, rep3656⟩
+
+def keys3657 : List PatternKey := [⟨7, 3071, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3657 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2716, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3979, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3657 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 45) =
+    some keys3657 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 45)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark45 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3657 keys3657 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark45 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3657 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 45), keys3657, rep3657⟩
+
+def keys3658 : List PatternKey := [⟨7, 3071, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3658 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2717, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove134), (target3958, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3658 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 46) =
+    some keys3658 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 46)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark46 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3658 keys3658 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark46 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3658 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 46), keys3658, rep3658⟩
+
+def keys3659 : List PatternKey := [⟨7, 3071, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 7, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3659 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2724, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3989, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3659 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 47) =
+    some keys3659 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 47)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark47 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3659 keys3659 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part001.mark47 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3659 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 47), keys3659, rep3659⟩
+
+def keys3660 : List PatternKey := [⟨7, 3071, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3660 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2726, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3992, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3660 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 49) =
+    some keys3660 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 49)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark49 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3660 keys3660 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark49 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3660 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 49), keys3660, rep3660⟩
+
+def keys3661 : List PatternKey := [⟨7, 3071, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3661 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2727, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3984, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3661 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 50) =
+    some keys3661 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 50)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark50 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3661 keys3661 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark50 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3661 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 50), keys3661, rep3661⟩
+
+def keys3662 : List PatternKey := [⟨7, 3071, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 42495, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3662 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2728, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove133), (target3994, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove800)]
+
+theorem rep3662 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 51) =
+    some keys3662 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 51)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark51 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 witnesses3662 keys3662 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark51 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template68 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3662 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 51), keys3662, rep3662⟩
+
+def keys3663 : List PatternKey := [⟨6, 767, 0, 7, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3663 : List (VerifiedReplayKey × CheckedMaskMove) := [(target275, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3663 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 52) =
+    some keys3663 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 52)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark52 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3663 keys3663 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark52 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3663 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 52), keys3663, rep3663⟩
+
+def keys3664 : List PatternKey := [⟨7, 6895, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 0, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3664 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2792, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4506, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3664 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 53) =
+    some keys3664 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 53)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark53 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3664 keys3664 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark53 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3664 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 53), keys3664, rep3664⟩
+
+def keys3665 : List PatternKey := [⟨6, 767, 1, 7, #[0, 0, 1, 0, 0, 0]⟩]
+
+def witnesses3665 : List (VerifiedReplayKey × CheckedMaskMove) := [(target321, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove4)]
+
+theorem rep3665 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 54) =
+    some keys3665 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 54)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark54 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3665 keys3665 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark54 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3665 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 54), keys3665, rep3665⟩
+
+def keys3666 : List PatternKey := [⟨7, 6895, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3666 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2783, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4515, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3666 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 55) =
+    some keys3666 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 55)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark55 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3666 keys3666 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark55 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3666 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 55), keys3666, rep3666⟩
+
+def keys3667 : List PatternKey := [⟨6, 767, 1, 7, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3667 : List (VerifiedReplayKey × CheckedMaskMove) := [(target320, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3667 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 56) =
+    some keys3667 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 56)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark56 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3667 keys3667 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark56 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3667 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 56), keys3667, rep3667⟩
+
+def keys3668 : List PatternKey := [⟨7, 6895, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3668 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2800, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4523, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3668 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 57) =
+    some keys3668 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 57)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark57 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3668 keys3668 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark57 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3668 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 57), keys3668, rep3668⟩
+
+def keys3669 : List PatternKey := [⟨6, 767, 3, 7, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3669 : List (VerifiedReplayKey × CheckedMaskMove) := [(target348, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3669 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 58) =
+    some keys3669 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 58)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark58 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3669 keys3669 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark58 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3669 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 58), keys3669, rep3669⟩
+
+def keys3670 : List PatternKey := [⟨7, 6895, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3670 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2807, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4535, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3670 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 59) =
+    some keys3670 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 59)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark59 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3670 keys3670 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark59 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3670 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 59), keys3670, rep3670⟩
+
+def keys3671 : List PatternKey := [⟨6, 767, 5, 7, #[0, 0, 1, 0, 0, 0]⟩]
+
+def witnesses3671 : List (VerifiedReplayKey × CheckedMaskMove) := [(target386, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove4)]
+
+theorem rep3671 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 60) =
+    some keys3671 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 60)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark60 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3671 keys3671 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark60 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3671 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 60), keys3671, rep3671⟩
+
+def keys3672 : List PatternKey := [⟨7, 6895, 6, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 7, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3672 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2817, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4540, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3672 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 61) =
+    some keys3672 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 61)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark61 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3672 keys3672 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark61 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3672 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 61), keys3672, rep3672⟩
+
+def keys3673 : List PatternKey := [⟨6, 767, 5, 7, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3673 : List (VerifiedReplayKey × CheckedMaskMove) := [(target385, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3673 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 62) =
+    some keys3673 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 62)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark62 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3673 keys3673 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark62 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3673 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 62), keys3673, rep3673⟩
+
+def keys3674 : List PatternKey := [⟨7, 6895, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 8, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3674 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2825, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4544, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3674 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 63) =
+    some keys3674 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 63)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark63 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3674 keys3674 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark63 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3674 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 63), keys3674, rep3674⟩
+
+def keys3675 : List PatternKey := [⟨6, 767, 7, 7, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3675 : List (VerifiedReplayKey × CheckedMaskMove) := [(target397, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3675 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 64) =
+    some keys3675 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 64)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark64 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3675 keys3675 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark64 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3675 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 64), keys3675, rep3675⟩
+
+def keys3676 : List PatternKey := [⟨7, 6895, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3676 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2826, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4547, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3676 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 65) =
+    some keys3676 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 65)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark65 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3676 keys3676 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark65 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3676 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 65), keys3676, rep3676⟩
+
+def keys3677 : List PatternKey := [⟨6, 767, 7, 9, #[0, 0, 0, 1, 0, 0]⟩]
+
+def witnesses3677 : List (VerifiedReplayKey × CheckedMaskMove) := [(target402, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0000.maskMove5)]
+
+theorem rep3677 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 66) =
+    some keys3677 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 66)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark66 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 witnesses3677 keys3677 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark66 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template69 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3677 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 66), keys3677, rep3677⟩
+
+def keys3678 : List PatternKey := [⟨7, 6895, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3678 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2821, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4549, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3678 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 67) =
+    some keys3678 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 67)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark67 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3678 keys3678 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark67 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3678 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 67), keys3678, rep3678⟩
+
+def keys3679 : List PatternKey := [⟨7, 6895, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 44477, 10, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
+
+def witnesses3679 : List (VerifiedReplayKey × CheckedMaskMove) := [(target2823, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0001.maskMove142), (target4548, EN.Certificate.ReplayFlagActions.Block347.MaskMoves.Part0006.maskMove807)]
+
+theorem rep3679 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 22, blockIndex 68) =
+    some keys3679 := by
+  have h : checkedMarkGluingCellOK block root (blockIndex 22) (blockIndex 68)
+      EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark68 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 witnesses3679 keys3679 = true := by decide +kernel
+  obtain ⟨F, G, hf, hg, he⟩ := checkedMarkGluingCellOK_sound block root rootTree _ _ EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part000.mark22 EN.Certificate.ReplayFlagActions.Block347.FlagMarks.Part002.mark68 EN.Certificate.ReplayFlagActions.Block347.Templates.Part0002.template70 _ _ h
+  rw [decodeFlag_eq_prepared _ _ (flagsPresent _)] at hf hg
+  cases Option.some.inj hf
+  cases Option.some.inj hg
+  exact he
+
+def representative3679 : VerifiedFlagAction.Representative block root flagsPresent :=
+  ⟨(blockIndex 22, blockIndex 68), keys3679, rep3679⟩
+
+def representativesPart :
+    Array (VerifiedFlagAction.Representative block root flagsPresent) :=
+  #[representative3648, representative3649, representative3650, representative3651, representative3652, representative3653, representative3654, representative3655, representative3656, representative3657, representative3658, representative3659, representative3660, representative3661, representative3662, representative3663, representative3664, representative3665, representative3666, representative3667, representative3668, representative3669, representative3670, representative3671, representative3672, representative3673, representative3674, representative3675, representative3676, representative3677, representative3678, representative3679]
+
+end EN.Certificate.ReplayFlagActions.Block347.Representatives3648
