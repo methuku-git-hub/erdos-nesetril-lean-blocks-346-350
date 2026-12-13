@@ -2,17 +2,11 @@ module
 public import EN.Certificate.ReplaySquareRows.Block347Input
 public import EN.Certificate.ReplayMatrixTiles
 public import ENReplay.Matrix.Block347.B000
-public import ENReplay.Matrix.Block347.B001
 public import ENReplay.Matrix.Block347.B002
-public import ENReplay.Matrix.Block347.B003
 public import ENReplay.Matrix.Block347.B004
-public import ENReplay.Matrix.Block347.B005
 public import ENReplay.Matrix.Block347.B006
-public import ENReplay.Matrix.Block347.B007
 public import ENReplay.Matrix.Block347.B008
-public import ENReplay.Matrix.Block347.B009
 public import ENReplay.Matrix.Block347.B010
-public import ENReplay.Matrix.Block347.B011
 
 @[expose] public section
 
