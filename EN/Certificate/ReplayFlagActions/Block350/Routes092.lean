@@ -1,6 +1,7 @@
 module
+public import ENReplay.RouteScan346_350
 
-public import EN.Certificate.ReplayFlagActions.Block350.RouteCoordinates
+public import EN.Certificate.ReplayFlagActions.Block350.PackedCoordinates
 
 @[expose] public section
 noncomputable section
@@ -16,83 +17,14 @@ def RouteRow092 : Array (Route 2) := #[⟨1119, [1, 0]⟩, ⟨1265, [1, 0, 0, 0,
 
 abbrev RouteRow092Check (j : Fin 358) : Prop :=
   let route := (RouteRow092[j.val]?).getD default
-  pagedRouteOK 450 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (92, 92 + j.val) = true
 
-theorem RouteRow092Section0 : ∀ j : Fin (indexSliceWidth 358 (0 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (0 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section1 : ∀ j : Fin (indexSliceWidth 358 (1 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (1 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section2 : ∀ j : Fin (indexSliceWidth 358 (2 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (2 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section3 : ∀ j : Fin (indexSliceWidth 358 (3 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (3 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section4 : ∀ j : Fin (indexSliceWidth 358 (4 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (4 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section5 : ∀ j : Fin (indexSliceWidth 358 (5 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (5 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section6 : ∀ j : Fin (indexSliceWidth 358 (6 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (6 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section7 : ∀ j : Fin (indexSliceWidth 358 (7 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (7 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section8 : ∀ j : Fin (indexSliceWidth 358 (8 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (8 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section9 : ∀ j : Fin (indexSliceWidth 358 (9 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (9 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section10 : ∀ j : Fin (indexSliceWidth 358 (10 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (10 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section11 : ∀ j : Fin (indexSliceWidth 358 (11 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (11 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section12 : ∀ j : Fin (indexSliceWidth 358 (12 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (12 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section13 : ∀ j : Fin (indexSliceWidth 358 (13 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (13 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section14 : ∀ j : Fin (indexSliceWidth 358 (14 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (14 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section15 : ∀ j : Fin (indexSliceWidth 358 (15 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (15 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section16 : ∀ j : Fin (indexSliceWidth 358 (16 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (16 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section17 : ∀ j : Fin (indexSliceWidth 358 (17 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (17 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section18 : ∀ j : Fin (indexSliceWidth 358 (18 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (18 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section19 : ∀ j : Fin (indexSliceWidth 358 (19 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (19 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section20 : ∀ j : Fin (indexSliceWidth 358 (20 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (20 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section21 : ∀ j : Fin (indexSliceWidth 358 (21 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (21 : Fin ((358 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow092Section22 : ∀ j : Fin (indexSliceWidth 358 (22 : Fin ((358 + 15) / 16))),
-    RouteRow092Check (indexFromSlice (22 : Fin ((358 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow092OK : ∀ j : Fin 358, RouteRow092Check j :=
+  Scan346_350.checkRow (w := 358) RouteRow092 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (92, 92 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow092OK : ∀ j : Fin 358, RouteRow092Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow092Section0
-  · exact RouteRow092Section1
-  · exact RouteRow092Section2
-  · exact RouteRow092Section3
-  · exact RouteRow092Section4
-  · exact RouteRow092Section5
-  · exact RouteRow092Section6
-  · exact RouteRow092Section7
-  · exact RouteRow092Section8
-  · exact RouteRow092Section9
-  · exact RouteRow092Section10
-  · exact RouteRow092Section11
-  · exact RouteRow092Section12
-  · exact RouteRow092Section13
-  · exact RouteRow092Section14
-  · exact RouteRow092Section15
-  · exact RouteRow092Section16
-  · exact RouteRow092Section17
-  · exact RouteRow092Section18
-  · exact RouteRow092Section19
-  · exact RouteRow092Section20
-  · exact RouteRow092Section21
-  · exact RouteRow092Section22
 
 theorem RouteRow092Valid (j : Fin 450) (h : 92 ≤ j.val) :
     let route := (RouteRow092[j.val - 92]?).getD default
@@ -105,90 +37,21 @@ theorem RouteRow092Valid (j : Fin 450) (h : 92 ≤ j.val) :
   unfold RouteRow092Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 9 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 92, j) hk
 
 def RouteRow093 : Array (Route 2) := #[⟨775, [1, 0, 0, 0, 0, 0]⟩, ⟨776, [1, 0, 0, 0, 0, 0]⟩, ⟨777, [1, 0, 0, 0, 0, 0]⟩, ⟨781, [1, 0, 0, 0, 0, 0]⟩, ⟨853, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨847, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨852, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨854, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨849, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨855, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨857, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨858, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨848, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨850, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨851, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨856, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨877, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨871, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨876, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨878, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨879, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨873, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨880, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨882, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨883, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨872, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨874, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨875, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨881, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨791, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨792, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨783, [1, 0, 0, 0, 0, 0]⟩, ⟨784, [1, 0, 0, 0, 0, 0]⟩, ⟨789, [1, 0, 0, 0, 0, 0]⟩, ⟨790, [1, 0, 0, 0, 0, 0]⟩, ⟨791, [1, 0, 0, 0, 0, 0]⟩, ⟨792, [1, 0, 0, 0, 0, 0]⟩, ⟨787, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨788, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨793, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨794, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨796, [1, 0, 0, 0, 0, 0]⟩, ⟨797, [1, 0, 0, 0, 0, 0]⟩, ⟨785, [1, 0, 0, 0, 0, 0]⟩, ⟨786, [1, 0, 0, 0, 0, 0]⟩, ⟨787, [1, 0, 0, 0, 0, 0]⟩, ⟨788, [1, 0, 0, 0, 0, 0]⟩, ⟨793, [1, 0, 0, 0, 0, 0]⟩, ⟨794, [1, 0, 0, 0, 0, 0]⟩, ⟨795, [1, 0, 0, 0, 0, 0]⟩, ⟨811, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨807, [1, 0, 0, 0, 0, 0]⟩, ⟨810, [1, 0, 0, 0, 0, 0]⟩, ⟨811, [1, 0, 0, 0, 0, 0]⟩, ⟨812, [1, 0, 0, 0, 0, 0]⟩, ⟨809, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨813, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨815, [1, 0, 0, 0, 0, 0]⟩, ⟨808, [1, 0, 0, 0, 0, 0]⟩, ⟨809, [1, 0, 0, 0, 0, 0]⟩, ⟨813, [1, 0, 0, 0, 0, 0]⟩, ⟨814, [1, 0, 0, 0, 0, 0]⟩, ⟨889, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨884, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨888, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨890, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨886, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨891, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨894, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨895, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨885, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨887, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨892, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨893, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨914, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨909, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨913, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨915, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨916, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨911, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨917, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨920, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨921, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨910, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨912, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨918, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨919, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨803, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨798, [1, 0, 0, 0, 0, 0]⟩, ⟨802, [1, 0, 0, 0, 0, 0]⟩, ⟨803, [1, 0, 0, 0, 0, 0]⟩, ⟨800, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨804, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨806, [1, 0, 0, 0, 0, 0]⟩, ⟨799, [1, 0, 0, 0, 0, 0]⟩, ⟨800, [1, 0, 0, 0, 0, 0]⟩, ⟨801, [1, 0, 0, 0, 0, 0]⟩, ⟨804, [1, 0, 0, 0, 0, 0]⟩, ⟨805, [1, 0, 0, 0, 0, 0]⟩, ⟨821, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨816, [1, 0, 0, 0, 0, 0]⟩, ⟨820, [1, 0, 0, 0, 0, 0]⟩, ⟨821, [1, 0, 0, 0, 0, 0]⟩, ⟨822, [1, 0, 0, 0, 0, 0]⟩, ⟨818, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨823, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨825, [1, 0, 0, 0, 0, 0]⟩, ⟨817, [1, 0, 0, 0, 0, 0]⟩, ⟨818, [1, 0, 0, 0, 0, 0]⟩, ⟨819, [1, 0, 0, 0, 0, 0]⟩, ⟨823, [1, 0, 0, 0, 0, 0]⟩, ⟨824, [1, 0, 0, 0, 0, 0]⟩, ⟨902, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨896, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨901, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨903, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨898, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨904, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨907, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨908, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨897, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨899, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨900, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨905, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨906, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨928, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨922, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨927, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨929, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨930, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨924, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨931, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨934, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨935, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨923, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨925, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨926, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨932, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨933, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨838, [1, 0, 0, 0, 0, 0]⟩, ⟨839, [1, 0, 0, 0, 0, 0]⟩, ⟨826, [1, 0, 0, 0, 0, 0]⟩, ⟨827, [1, 0, 0, 0, 0, 0]⟩, ⟨834, [1, 0, 0, 0, 0, 0]⟩, ⟨835, [1, 0, 0, 0, 0, 0]⟩, ⟨836, [1, 0, 0, 0, 0, 0]⟩, ⟨837, [1, 0, 0, 0, 0, 0]⟩, ⟨832, [1, 0, 0, 0, 0, 0]⟩, ⟨833, [1, 0, 0, 0, 0, 0]⟩, ⟨842, [1, 0, 0, 0, 0, 0]⟩, ⟨843, [1, 0, 0, 0, 0, 0]⟩, ⟨844, [1, 0, 0, 0, 0, 0]⟩, ⟨845, [1, 0, 0, 0, 0, 0]⟩, ⟨828, [1, 0, 0, 0, 0, 0]⟩, ⟨829, [1, 0, 0, 0, 0, 0]⟩, ⟨830, [1, 0, 0, 0, 0, 0]⟩, ⟨831, [1, 0, 0, 0, 0, 0]⟩, ⟨840, [1, 0, 0, 0, 0, 0]⟩, ⟨841, [1, 0, 0, 0, 0, 0]⟩, ⟨846, [1, 0, 0, 0, 0, 0]⟩, ⟨865, [1, 0, 0, 0, 0, 0]⟩, ⟨859, [1, 0, 0, 0, 0, 0]⟩, ⟨863, [1, 0, 0, 0, 0, 0]⟩, ⟨864, [1, 0, 0, 0, 0, 0]⟩, ⟨866, [1, 0, 0, 0, 0, 0]⟩, ⟨862, [1, 0, 0, 0, 0, 0]⟩, ⟨868, [1, 0, 0, 0, 0, 0]⟩, ⟨869, [1, 0, 0, 0, 0, 0]⟩, ⟨860, [1, 0, 0, 0, 0, 0]⟩, ⟨861, [1, 0, 0, 0, 0, 0]⟩, ⟨867, [1, 0, 0, 0, 0, 0]⟩, ⟨870, [1, 0, 0, 0, 0, 0]⟩, ⟨940, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨936, [1, 0, 0, 0, 0, 0]⟩, ⟨939, [1, 0, 0, 0, 0, 0]⟩, ⟨940, [1, 0, 0, 0, 0, 0]⟩, ⟨938, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨941, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨942, [1, 0, 0, 0, 0, 0]⟩, ⟨943, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨937, [1, 0, 0, 0, 0, 0]⟩, ⟨938, [1, 0, 0, 0, 0, 0]⟩, ⟨941, [1, 0, 0, 0, 0, 0]⟩, ⟨943, [1, 0, 0, 0, 0, 0]⟩, ⟨957, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨953, [1, 0, 0, 0, 0, 0]⟩, ⟨956, [1, 0, 0, 0, 0, 0]⟩, ⟨957, [1, 0, 0, 0, 0, 0]⟩, ⟨958, [1, 0, 0, 0, 0, 0]⟩, ⟨955, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨959, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨960, [1, 0, 0, 0, 0, 0]⟩, ⟨961, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨954, [1, 0, 0, 0, 0, 0]⟩, ⟨955, [1, 0, 0, 0, 0, 0]⟩, ⟨959, [1, 0, 0, 0, 0, 0]⟩, ⟨961, [1, 0, 0, 0, 0, 0]⟩, ⟨854, [1, 0, 0, 0, 0, 0]⟩, ⟨847, [1, 0, 0, 0, 0, 0]⟩, ⟨852, [1, 0, 0, 0, 0, 0]⟩, ⟨853, [1, 0, 0, 0, 0, 0]⟩, ⟨850, [1, 0, 0, 0, 0, 0]⟩, ⟨856, [1, 0, 0, 0, 0, 0]⟩, ⟨857, [1, 0, 0, 0, 0, 0]⟩, ⟨848, [1, 0, 0, 0, 0, 0]⟩, ⟨849, [1, 0, 0, 0, 0, 0]⟩, ⟨851, [1, 0, 0, 0, 0, 0]⟩, ⟨855, [1, 0, 0, 0, 0, 0]⟩, ⟨858, [1, 0, 0, 0, 0, 0]⟩, ⟨878, [1, 0, 0, 0, 0, 0]⟩, ⟨871, [1, 0, 0, 0, 0, 0]⟩, ⟨876, [1, 0, 0, 0, 0, 0]⟩, ⟨877, [1, 0, 0, 0, 0, 0]⟩, ⟨879, [1, 0, 0, 0, 0, 0]⟩, ⟨874, [1, 0, 0, 0, 0, 0]⟩, ⟨881, [1, 0, 0, 0, 0, 0]⟩, ⟨882, [1, 0, 0, 0, 0, 0]⟩, ⟨872, [1, 0, 0, 0, 0, 0]⟩, ⟨873, [1, 0, 0, 0, 0, 0]⟩, ⟨875, [1, 0, 0, 0, 0, 0]⟩, ⟨880, [1, 0, 0, 0, 0, 0]⟩, ⟨883, [1, 0, 0, 0, 0, 0]⟩, ⟨949, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨944, [1, 0, 0, 0, 0, 0]⟩, ⟨948, [1, 0, 0, 0, 0, 0]⟩, ⟨949, [1, 0, 0, 0, 0, 0]⟩, ⟨946, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨950, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨951, [1, 0, 0, 0, 0, 0]⟩, ⟨952, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨945, [1, 0, 0, 0, 0, 0]⟩, ⟨946, [1, 0, 0, 0, 0, 0]⟩, ⟨947, [1, 0, 0, 0, 0, 0]⟩, ⟨950, [1, 0, 0, 0, 0, 0]⟩, ⟨952, [1, 0, 0, 0, 0, 0]⟩, ⟨967, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨962, [1, 0, 0, 0, 0, 0]⟩, ⟨966, [1, 0, 0, 0, 0, 0]⟩, ⟨967, [1, 0, 0, 0, 0, 0]⟩, ⟨968, [1, 0, 0, 0, 0, 0]⟩, ⟨964, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨969, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨970, [1, 0, 0, 0, 0, 0]⟩, ⟨971, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨963, [1, 0, 0, 0, 0, 0]⟩, ⟨964, [1, 0, 0, 0, 0, 0]⟩, ⟨965, [1, 0, 0, 0, 0, 0]⟩, ⟨969, [1, 0, 0, 0, 0, 0]⟩, ⟨971, [1, 0, 0, 0, 0, 0]⟩, ⟨890, [1, 0, 0, 0, 0, 0]⟩, ⟨884, [1, 0, 0, 0, 0, 0]⟩, ⟨888, [1, 0, 0, 0, 0, 0]⟩, ⟨889, [1, 0, 0, 0, 0, 0]⟩, ⟨887, [1, 0, 0, 0, 0, 0]⟩, ⟨892, [1, 0, 0, 0, 0, 0]⟩, ⟨894, [1, 0, 0, 0, 0, 0]⟩, ⟨885, [1, 0, 0, 0, 0, 0]⟩, ⟨886, [1, 0, 0, 0, 0, 0]⟩, ⟨891, [1, 0, 0, 0, 0, 0]⟩, ⟨893, [1, 0, 0, 0, 0, 0]⟩, ⟨895, [1, 0, 0, 0, 0, 0]⟩, ⟨915, [1, 0, 0, 0, 0, 0]⟩, ⟨909, [1, 0, 0, 0, 0, 0]⟩, ⟨913, [1, 0, 0, 0, 0, 0]⟩, ⟨914, [1, 0, 0, 0, 0, 0]⟩, ⟨916, [1, 0, 0, 0, 0, 0]⟩, ⟨912, [1, 0, 0, 0, 0, 0]⟩, ⟨918, [1, 0, 0, 0, 0, 0]⟩, ⟨920, [1, 0, 0, 0, 0, 0]⟩, ⟨910, [1, 0, 0, 0, 0, 0]⟩, ⟨911, [1, 0, 0, 0, 0, 0]⟩, ⟨917, [1, 0, 0, 0, 0, 0]⟩, ⟨919, [1, 0, 0, 0, 0, 0]⟩, ⟨921, [1, 0, 0, 0, 0, 0]⟩, ⟨976, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨972, [1, 0, 0, 0, 0, 0]⟩, ⟨975, [1, 0, 0, 0, 0, 0]⟩, ⟨976, [1, 0, 0, 0, 0, 0]⟩, ⟨974, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨977, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨979, [1, 0, 0, 0, 0, 0]⟩, ⟨980, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨973, [1, 0, 0, 0, 0, 0]⟩, ⟨974, [1, 0, 0, 0, 0, 0]⟩, ⟨977, [1, 0, 0, 0, 0, 0]⟩, ⟨978, [1, 0, 0, 0, 0, 0]⟩, ⟨980, [1, 0, 0, 0, 0, 0]⟩, ⟨995, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨991, [1, 0, 0, 0, 0, 0]⟩, ⟨994, [1, 0, 0, 0, 0, 0]⟩, ⟨995, [1, 0, 0, 0, 0, 0]⟩, ⟨996, [1, 0, 0, 0, 0, 0]⟩, ⟨993, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨997, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨999, [1, 0, 0, 0, 0, 0]⟩, ⟨1000, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨992, [1, 0, 0, 0, 0, 0]⟩, ⟨993, [1, 0, 0, 0, 0, 0]⟩, ⟨997, [1, 0, 0, 0, 0, 0]⟩, ⟨998, [1, 0, 0, 0, 0, 0]⟩, ⟨1000, [1, 0, 0, 0, 0, 0]⟩, ⟨903, [1, 0, 0, 0, 0, 0]⟩, ⟨896, [1, 0, 0, 0, 0, 0]⟩, ⟨901, [1, 0, 0, 0, 0, 0]⟩, ⟨902, [1, 0, 0, 0, 0, 0]⟩, ⟨899, [1, 0, 0, 0, 0, 0]⟩, ⟨905, [1, 0, 0, 0, 0, 0]⟩, ⟨907, [1, 0, 0, 0, 0, 0]⟩, ⟨897, [1, 0, 0, 0, 0, 0]⟩, ⟨898, [1, 0, 0, 0, 0, 0]⟩, ⟨900, [1, 0, 0, 0, 0, 0]⟩, ⟨904, [1, 0, 0, 0, 0, 0]⟩, ⟨906, [1, 0, 0, 0, 0, 0]⟩, ⟨908, [1, 0, 0, 0, 0, 0]⟩, ⟨929, [1, 0, 0, 0, 0, 0]⟩, ⟨922, [1, 0, 0, 0, 0, 0]⟩, ⟨927, [1, 0, 0, 0, 0, 0]⟩, ⟨928, [1, 0, 0, 0, 0, 0]⟩, ⟨930, [1, 0, 0, 0, 0, 0]⟩, ⟨925, [1, 0, 0, 0, 0, 0]⟩, ⟨932, [1, 0, 0, 0, 0, 0]⟩, ⟨934, [1, 0, 0, 0, 0, 0]⟩, ⟨923, [1, 0, 0, 0, 0, 0]⟩, ⟨924, [1, 0, 0, 0, 0, 0]⟩, ⟨926, [1, 0, 0, 0, 0, 0]⟩, ⟨931, [1, 0, 0, 0, 0, 0]⟩, ⟨933, [1, 0, 0, 0, 0, 0]⟩, ⟨935, [1, 0, 0, 0, 0, 0]⟩, ⟨986, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨981, [1, 0, 0, 0, 0, 0]⟩, ⟨985, [1, 0, 0, 0, 0, 0]⟩, ⟨986, [1, 0, 0, 0, 0, 0]⟩, ⟨983, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨987, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨989, [1, 0, 0, 0, 0, 0]⟩, ⟨990, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨982, [1, 0, 0, 0, 0, 0]⟩, ⟨983, [1, 0, 0, 0, 0, 0]⟩, ⟨984, [1, 0, 0, 0, 0, 0]⟩, ⟨987, [1, 0, 0, 0, 0, 0]⟩, ⟨988, [1, 0, 0, 0, 0, 0]⟩, ⟨990, [1, 0, 0, 0, 0, 0]⟩, ⟨1006, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1001, [1, 0, 0, 0, 0, 0]⟩, ⟨1005, [1, 0, 0, 0, 0, 0]⟩, ⟨1006, [1, 0, 0, 0, 0, 0]⟩, ⟨1007, [1, 0, 0, 0, 0, 0]⟩, ⟨1003, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1008, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1010, [1, 0, 0, 0, 0, 0]⟩, ⟨1011, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1002, [1, 0, 0, 0, 0, 0]⟩, ⟨1003, [1, 0, 0, 0, 0, 0]⟩, ⟨1004, [1, 0, 0, 0, 0, 0]⟩, ⟨1008, [1, 0, 0, 0, 0, 0]⟩, ⟨1009, [1, 0, 0, 0, 0, 0]⟩, ⟨1011, [1, 0, 0, 0, 0, 0]⟩]
 
 abbrev RouteRow093Check (j : Fin 357) : Prop :=
   let route := (RouteRow093[j.val]?).getD default
-  pagedRouteOK 450 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (93, 93 + j.val) = true
 
-theorem RouteRow093Section0 : ∀ j : Fin (indexSliceWidth 357 (0 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (0 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section1 : ∀ j : Fin (indexSliceWidth 357 (1 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (1 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section2 : ∀ j : Fin (indexSliceWidth 357 (2 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (2 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section3 : ∀ j : Fin (indexSliceWidth 357 (3 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (3 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section4 : ∀ j : Fin (indexSliceWidth 357 (4 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (4 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section5 : ∀ j : Fin (indexSliceWidth 357 (5 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (5 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section6 : ∀ j : Fin (indexSliceWidth 357 (6 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (6 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section7 : ∀ j : Fin (indexSliceWidth 357 (7 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (7 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section8 : ∀ j : Fin (indexSliceWidth 357 (8 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (8 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section9 : ∀ j : Fin (indexSliceWidth 357 (9 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (9 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section10 : ∀ j : Fin (indexSliceWidth 357 (10 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (10 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section11 : ∀ j : Fin (indexSliceWidth 357 (11 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (11 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section12 : ∀ j : Fin (indexSliceWidth 357 (12 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (12 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section13 : ∀ j : Fin (indexSliceWidth 357 (13 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (13 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section14 : ∀ j : Fin (indexSliceWidth 357 (14 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (14 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section15 : ∀ j : Fin (indexSliceWidth 357 (15 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (15 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section16 : ∀ j : Fin (indexSliceWidth 357 (16 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (16 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section17 : ∀ j : Fin (indexSliceWidth 357 (17 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (17 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section18 : ∀ j : Fin (indexSliceWidth 357 (18 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (18 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section19 : ∀ j : Fin (indexSliceWidth 357 (19 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (19 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section20 : ∀ j : Fin (indexSliceWidth 357 (20 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (20 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section21 : ∀ j : Fin (indexSliceWidth 357 (21 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (21 : Fin ((357 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow093Section22 : ∀ j : Fin (indexSliceWidth 357 (22 : Fin ((357 + 15) / 16))),
-    RouteRow093Check (indexFromSlice (22 : Fin ((357 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow093OK : ∀ j : Fin 357, RouteRow093Check j :=
+  Scan346_350.checkRow (w := 357) RouteRow093 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (93, 93 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow093OK : ∀ j : Fin 357, RouteRow093Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow093Section0
-  · exact RouteRow093Section1
-  · exact RouteRow093Section2
-  · exact RouteRow093Section3
-  · exact RouteRow093Section4
-  · exact RouteRow093Section5
-  · exact RouteRow093Section6
-  · exact RouteRow093Section7
-  · exact RouteRow093Section8
-  · exact RouteRow093Section9
-  · exact RouteRow093Section10
-  · exact RouteRow093Section11
-  · exact RouteRow093Section12
-  · exact RouteRow093Section13
-  · exact RouteRow093Section14
-  · exact RouteRow093Section15
-  · exact RouteRow093Section16
-  · exact RouteRow093Section17
-  · exact RouteRow093Section18
-  · exact RouteRow093Section19
-  · exact RouteRow093Section20
-  · exact RouteRow093Section21
-  · exact RouteRow093Section22
 
 theorem RouteRow093Valid (j : Fin 450) (h : 93 ≤ j.val) :
     let route := (RouteRow093[j.val - 93]?).getD default
@@ -201,90 +64,21 @@ theorem RouteRow093Valid (j : Fin 450) (h : 93 ≤ j.val) :
   unfold RouteRow093Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 9 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 93, j) hk
 
 def RouteRow094 : Array (Route 2) := #[⟨775, [1, 0]⟩, ⟨777, [1, 0]⟩, ⟨781, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨853, [1, 0]⟩, ⟨847, [1, 0]⟩, ⟨854, [1, 0]⟩, ⟨852, [1, 0]⟩, ⟨849, [1, 0]⟩, ⟨857, [1, 0]⟩, ⟨855, [1, 0]⟩, ⟨858, [1, 0]⟩, ⟨850, [1, 0]⟩, ⟨848, [1, 0]⟩, ⟨851, [1, 0]⟩, ⟨856, [1, 0]⟩, ⟨877, [1, 0]⟩, ⟨871, [1, 0]⟩, ⟨878, [1, 0]⟩, ⟨876, [1, 0]⟩, ⟨879, [1, 0]⟩, ⟨873, [1, 0]⟩, ⟨882, [1, 0]⟩, ⟨880, [1, 0]⟩, ⟨883, [1, 0]⟩, ⟨874, [1, 0]⟩, ⟨872, [1, 0]⟩, ⟨875, [1, 0]⟩, ⟨881, [1, 0]⟩, ⟨838, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨839, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨826, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨827, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨836, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨837, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨834, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨835, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨832, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨833, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨844, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨845, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨842, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨843, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨830, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨831, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨828, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨829, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨840, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨841, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨846, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨865, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨859, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨864, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨863, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨866, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨862, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨869, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨868, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨861, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨860, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨867, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨870, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨940, [1, 0]⟩, ⟨936, [1, 0]⟩, ⟨940, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨939, [1, 0]⟩, ⟨938, [1, 0]⟩, ⟨942, [1, 0]⟩, ⟨941, [1, 0]⟩, ⟨943, [1, 0]⟩, ⟨938, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨937, [1, 0]⟩, ⟨941, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨943, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨957, [1, 0]⟩, ⟨953, [1, 0]⟩, ⟨957, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨956, [1, 0]⟩, ⟨958, [1, 0]⟩, ⟨955, [1, 0]⟩, ⟨960, [1, 0]⟩, ⟨959, [1, 0]⟩, ⟨961, [1, 0]⟩, ⟨955, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨954, [1, 0]⟩, ⟨959, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨961, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨854, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨847, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨853, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨852, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨850, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨857, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨856, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨849, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨848, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨851, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨855, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨858, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨878, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨871, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨877, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨876, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨879, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨874, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨882, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨881, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨873, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨872, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨875, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨880, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨883, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨949, [1, 0]⟩, ⟨944, [1, 0]⟩, ⟨949, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨948, [1, 0]⟩, ⟨946, [1, 0]⟩, ⟨951, [1, 0]⟩, ⟨950, [1, 0]⟩, ⟨952, [1, 0]⟩, ⟨946, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨945, [1, 0]⟩, ⟨947, [1, 0]⟩, ⟨950, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨952, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨967, [1, 0]⟩, ⟨962, [1, 0]⟩, ⟨967, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨966, [1, 0]⟩, ⟨968, [1, 0]⟩, ⟨964, [1, 0]⟩, ⟨970, [1, 0]⟩, ⟨969, [1, 0]⟩, ⟨971, [1, 0]⟩, ⟨964, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨963, [1, 0]⟩, ⟨965, [1, 0]⟩, ⟨969, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨971, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨791, [1, 0]⟩, ⟨792, [1, 0]⟩, ⟨783, [1, 0]⟩, ⟨784, [1, 0]⟩, ⟨791, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨792, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨789, [1, 0]⟩, ⟨790, [1, 0]⟩, ⟨787, [1, 0]⟩, ⟨788, [1, 0]⟩, ⟨796, [1, 0]⟩, ⟨797, [1, 0]⟩, ⟨793, [1, 0]⟩, ⟨794, [1, 0]⟩, ⟨787, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨788, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨785, [1, 0]⟩, ⟨786, [1, 0]⟩, ⟨793, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨794, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨795, [1, 0]⟩, ⟨811, [1, 0]⟩, ⟨807, [1, 0]⟩, ⟨811, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨810, [1, 0]⟩, ⟨812, [1, 0]⟩, ⟨809, [1, 0]⟩, ⟨815, [1, 0]⟩, ⟨813, [1, 0]⟩, ⟨809, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨808, [1, 0]⟩, ⟨813, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨814, [1, 0]⟩, ⟨889, [1, 0]⟩, ⟨884, [1, 0]⟩, ⟨890, [1, 0]⟩, ⟨888, [1, 0]⟩, ⟨886, [1, 0]⟩, ⟨894, [1, 0]⟩, ⟨891, [1, 0]⟩, ⟨895, [1, 0]⟩, ⟨887, [1, 0]⟩, ⟨885, [1, 0]⟩, ⟨892, [1, 0]⟩, ⟨893, [1, 0]⟩, ⟨914, [1, 0]⟩, ⟨909, [1, 0]⟩, ⟨915, [1, 0]⟩, ⟨913, [1, 0]⟩, ⟨916, [1, 0]⟩, ⟨911, [1, 0]⟩, ⟨920, [1, 0]⟩, ⟨917, [1, 0]⟩, ⟨921, [1, 0]⟩, ⟨912, [1, 0]⟩, ⟨910, [1, 0]⟩, ⟨918, [1, 0]⟩, ⟨919, [1, 0]⟩, ⟨803, [1, 0]⟩, ⟨798, [1, 0]⟩, ⟨803, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨802, [1, 0]⟩, ⟨800, [1, 0]⟩, ⟨806, [1, 0]⟩, ⟨804, [1, 0]⟩, ⟨800, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨799, [1, 0]⟩, ⟨801, [1, 0]⟩, ⟨804, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨805, [1, 0]⟩, ⟨821, [1, 0]⟩, ⟨816, [1, 0]⟩, ⟨821, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨820, [1, 0]⟩, ⟨822, [1, 0]⟩, ⟨818, [1, 0]⟩, ⟨825, [1, 0]⟩, ⟨823, [1, 0]⟩, ⟨818, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨817, [1, 0]⟩, ⟨819, [1, 0]⟩, ⟨823, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨824, [1, 0]⟩, ⟨902, [1, 0]⟩, ⟨896, [1, 0]⟩, ⟨903, [1, 0]⟩, ⟨901, [1, 0]⟩, ⟨898, [1, 0]⟩, ⟨907, [1, 0]⟩, ⟨904, [1, 0]⟩, ⟨908, [1, 0]⟩, ⟨899, [1, 0]⟩, ⟨897, [1, 0]⟩, ⟨900, [1, 0]⟩, ⟨905, [1, 0]⟩, ⟨906, [1, 0]⟩, ⟨928, [1, 0]⟩, ⟨922, [1, 0]⟩, ⟨929, [1, 0]⟩, ⟨927, [1, 0]⟩, ⟨930, [1, 0]⟩, ⟨924, [1, 0]⟩, ⟨934, [1, 0]⟩, ⟨931, [1, 0]⟩, ⟨935, [1, 0]⟩, ⟨925, [1, 0]⟩, ⟨923, [1, 0]⟩, ⟨926, [1, 0]⟩, ⟨932, [1, 0]⟩, ⟨933, [1, 0]⟩, ⟨890, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨884, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨889, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨888, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨887, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨894, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨892, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨886, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨885, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨891, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨895, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨893, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨915, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨909, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨914, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨913, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨916, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨912, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨920, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨918, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨911, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨910, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨917, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨921, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨919, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨976, [1, 0]⟩, ⟨972, [1, 0]⟩, ⟨976, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨975, [1, 0]⟩, ⟨974, [1, 0]⟩, ⟨979, [1, 0]⟩, ⟨977, [1, 0]⟩, ⟨980, [1, 0]⟩, ⟨974, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨973, [1, 0]⟩, ⟨977, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨980, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨978, [1, 0]⟩, ⟨995, [1, 0]⟩, ⟨991, [1, 0]⟩, ⟨995, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨994, [1, 0]⟩, ⟨996, [1, 0]⟩, ⟨993, [1, 0]⟩, ⟨999, [1, 0]⟩, ⟨997, [1, 0]⟩, ⟨1000, [1, 0]⟩, ⟨993, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨992, [1, 0]⟩, ⟨997, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1000, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨998, [1, 0]⟩, ⟨903, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨896, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨902, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨901, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨899, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨907, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨905, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨898, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨897, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨900, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨904, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨908, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨906, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨929, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨922, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨928, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨927, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨930, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨925, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨934, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨932, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨924, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨923, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨926, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨931, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨935, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨933, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨986, [1, 0]⟩, ⟨981, [1, 0]⟩, ⟨986, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨985, [1, 0]⟩, ⟨983, [1, 0]⟩, ⟨989, [1, 0]⟩, ⟨987, [1, 0]⟩, ⟨990, [1, 0]⟩, ⟨983, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨982, [1, 0]⟩, ⟨984, [1, 0]⟩, ⟨987, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨990, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨988, [1, 0]⟩, ⟨1006, [1, 0]⟩, ⟨1001, [1, 0]⟩, ⟨1006, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1005, [1, 0]⟩, ⟨1007, [1, 0]⟩, ⟨1003, [1, 0]⟩, ⟨1010, [1, 0]⟩, ⟨1008, [1, 0]⟩, ⟨1011, [1, 0]⟩, ⟨1003, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1002, [1, 0]⟩, ⟨1004, [1, 0]⟩, ⟨1008, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1011, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1009, [1, 0]⟩]
 
 abbrev RouteRow094Check (j : Fin 356) : Prop :=
   let route := (RouteRow094[j.val]?).getD default
-  pagedRouteOK 450 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (94, 94 + j.val) = true
 
-theorem RouteRow094Section0 : ∀ j : Fin (indexSliceWidth 356 (0 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (0 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section1 : ∀ j : Fin (indexSliceWidth 356 (1 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (1 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section2 : ∀ j : Fin (indexSliceWidth 356 (2 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (2 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section3 : ∀ j : Fin (indexSliceWidth 356 (3 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (3 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section4 : ∀ j : Fin (indexSliceWidth 356 (4 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (4 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section5 : ∀ j : Fin (indexSliceWidth 356 (5 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (5 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section6 : ∀ j : Fin (indexSliceWidth 356 (6 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (6 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section7 : ∀ j : Fin (indexSliceWidth 356 (7 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (7 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section8 : ∀ j : Fin (indexSliceWidth 356 (8 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (8 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section9 : ∀ j : Fin (indexSliceWidth 356 (9 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (9 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section10 : ∀ j : Fin (indexSliceWidth 356 (10 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (10 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section11 : ∀ j : Fin (indexSliceWidth 356 (11 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (11 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section12 : ∀ j : Fin (indexSliceWidth 356 (12 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (12 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section13 : ∀ j : Fin (indexSliceWidth 356 (13 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (13 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section14 : ∀ j : Fin (indexSliceWidth 356 (14 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (14 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section15 : ∀ j : Fin (indexSliceWidth 356 (15 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (15 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section16 : ∀ j : Fin (indexSliceWidth 356 (16 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (16 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section17 : ∀ j : Fin (indexSliceWidth 356 (17 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (17 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section18 : ∀ j : Fin (indexSliceWidth 356 (18 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (18 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section19 : ∀ j : Fin (indexSliceWidth 356 (19 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (19 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section20 : ∀ j : Fin (indexSliceWidth 356 (20 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (20 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section21 : ∀ j : Fin (indexSliceWidth 356 (21 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (21 : Fin ((356 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow094Section22 : ∀ j : Fin (indexSliceWidth 356 (22 : Fin ((356 + 15) / 16))),
-    RouteRow094Check (indexFromSlice (22 : Fin ((356 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow094OK : ∀ j : Fin 356, RouteRow094Check j :=
+  Scan346_350.checkRow (w := 356) RouteRow094 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (94, 94 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow094OK : ∀ j : Fin 356, RouteRow094Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow094Section0
-  · exact RouteRow094Section1
-  · exact RouteRow094Section2
-  · exact RouteRow094Section3
-  · exact RouteRow094Section4
-  · exact RouteRow094Section5
-  · exact RouteRow094Section6
-  · exact RouteRow094Section7
-  · exact RouteRow094Section8
-  · exact RouteRow094Section9
-  · exact RouteRow094Section10
-  · exact RouteRow094Section11
-  · exact RouteRow094Section12
-  · exact RouteRow094Section13
-  · exact RouteRow094Section14
-  · exact RouteRow094Section15
-  · exact RouteRow094Section16
-  · exact RouteRow094Section17
-  · exact RouteRow094Section18
-  · exact RouteRow094Section19
-  · exact RouteRow094Section20
-  · exact RouteRow094Section21
-  · exact RouteRow094Section22
 
 theorem RouteRow094Valid (j : Fin 450) (h : 94 ≤ j.val) :
     let route := (RouteRow094[j.val - 94]?).getD default
@@ -297,90 +91,21 @@ theorem RouteRow094Valid (j : Fin 450) (h : 94 ≤ j.val) :
   unfold RouteRow094Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 9 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 94, j) hk
 
 def RouteRow095 : Array (Route 2) := #[⟨1012, [1, 0]⟩, ⟨1015, [1, 0, 0, 0, 0, 0]⟩, ⟨1035, [1, 0, 0, 0]⟩, ⟨1031, [1, 0, 0, 0]⟩, ⟨1036, [1, 0, 0, 0]⟩, ⟨1036, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1032, [1, 0, 0, 0]⟩, ⟨1037, [1, 0, 0, 0]⟩, ⟨1037, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1038, [1, 0, 0, 0]⟩, ⟨1033, [1, 0, 0, 0]⟩, ⟨1033, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1034, [1, 0, 0, 0]⟩, ⟨1039, [1, 0, 0, 0]⟩, ⟨1053, [1, 0, 0, 0]⟩, ⟨1049, [1, 0, 0, 0]⟩, ⟨1054, [1, 0, 0, 0]⟩, ⟨1054, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1055, [1, 0, 0, 0]⟩, ⟨1050, [1, 0, 0, 0]⟩, ⟨1056, [1, 0, 0, 0]⟩, ⟨1056, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1057, [1, 0, 0, 0]⟩, ⟨1051, [1, 0, 0, 0]⟩, ⟨1051, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1052, [1, 0, 0, 0]⟩, ⟨1058, [1, 0, 0, 0]⟩, ⟨1024, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1025, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1016, [1, 0, 0, 0, 0, 0]⟩, ⟨1017, [1, 0, 0, 0, 0, 0]⟩, ⟨1022, [1, 0, 0, 0, 0, 0]⟩, ⟨1023, [1, 0, 0, 0, 0, 0]⟩, ⟨1024, [1, 0, 0, 0, 0, 0]⟩, ⟨1025, [1, 0, 0, 0, 0, 0]⟩, ⟨1020, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1021, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1026, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1027, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1029, [1, 0, 0, 0, 0, 0]⟩, ⟨1030, [1, 0, 0, 0, 0, 0]⟩, ⟨1018, [1, 0, 0, 0, 0, 0]⟩, ⟨1019, [1, 0, 0, 0, 0, 0]⟩, ⟨1020, [1, 0, 0, 0, 0, 0]⟩, ⟨1021, [1, 0, 0, 0, 0, 0]⟩, ⟨1026, [1, 0, 0, 0, 0, 0]⟩, ⟨1027, [1, 0, 0, 0, 0, 0]⟩, ⟨1028, [1, 0, 0, 0, 0, 0]⟩, ⟨1044, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1040, [1, 0, 0, 0, 0, 0]⟩, ⟨1043, [1, 0, 0, 0, 0, 0]⟩, ⟨1044, [1, 0, 0, 0, 0, 0]⟩, ⟨1045, [1, 0, 0, 0, 0, 0]⟩, ⟨1042, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1046, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1048, [1, 0, 0, 0, 0, 0]⟩, ⟨1041, [1, 0, 0, 0, 0, 0]⟩, ⟨1042, [1, 0, 0, 0, 0, 0]⟩, ⟨1046, [1, 0, 0, 0, 0, 0]⟩, ⟨1047, [1, 0, 0, 0, 0, 0]⟩, ⟨1062, [1, 0, 0, 0]⟩, ⟨1059, [1, 0, 0, 0]⟩, ⟨1062, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1063, [1, 0, 0, 0]⟩, ⟨1060, [1, 0, 0, 0]⟩, ⟨1064, [1, 0, 0, 0]⟩, ⟨1065, [1, 0, 0, 0]⟩, ⟨1066, [1, 0, 0, 0]⟩, ⟨1060, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1061, [1, 0, 0, 0]⟩, ⟨1065, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1066, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1079, [1, 0, 0, 0]⟩, ⟨1076, [1, 0, 0, 0]⟩, ⟨1079, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1080, [1, 0, 0, 0]⟩, ⟨1081, [1, 0, 0, 0]⟩, ⟨1077, [1, 0, 0, 0]⟩, ⟨1082, [1, 0, 0, 0]⟩, ⟨1083, [1, 0, 0, 0]⟩, ⟨1084, [1, 0, 0, 0]⟩, ⟨1077, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1078, [1, 0, 0, 0]⟩, ⟨1083, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1084, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1036, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1031, [1, 0, 0, 0, 0, 0]⟩, ⟨1035, [1, 0, 0, 0, 0, 0]⟩, ⟨1036, [1, 0, 0, 0, 0, 0]⟩, ⟨1033, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1037, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1039, [1, 0, 0, 0, 0, 0]⟩, ⟨1032, [1, 0, 0, 0, 0, 0]⟩, ⟨1033, [1, 0, 0, 0, 0, 0]⟩, ⟨1034, [1, 0, 0, 0, 0, 0]⟩, ⟨1037, [1, 0, 0, 0, 0, 0]⟩, ⟨1038, [1, 0, 0, 0, 0, 0]⟩, ⟨1054, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1049, [1, 0, 0, 0, 0, 0]⟩, ⟨1053, [1, 0, 0, 0, 0, 0]⟩, ⟨1054, [1, 0, 0, 0, 0, 0]⟩, ⟨1055, [1, 0, 0, 0, 0, 0]⟩, ⟨1051, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1056, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1058, [1, 0, 0, 0, 0, 0]⟩, ⟨1050, [1, 0, 0, 0, 0, 0]⟩, ⟨1051, [1, 0, 0, 0, 0, 0]⟩, ⟨1052, [1, 0, 0, 0, 0, 0]⟩, ⟨1056, [1, 0, 0, 0, 0, 0]⟩, ⟨1057, [1, 0, 0, 0, 0, 0]⟩, ⟨1071, [1, 0, 0, 0]⟩, ⟨1067, [1, 0, 0, 0]⟩, ⟨1071, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1072, [1, 0, 0, 0]⟩, ⟨1068, [1, 0, 0, 0]⟩, ⟨1073, [1, 0, 0, 0]⟩, ⟨1074, [1, 0, 0, 0]⟩, ⟨1075, [1, 0, 0, 0]⟩, ⟨1068, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1069, [1, 0, 0, 0]⟩, ⟨1070, [1, 0, 0, 0]⟩, ⟨1074, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1075, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1089, [1, 0, 0, 0]⟩, ⟨1085, [1, 0, 0, 0]⟩, ⟨1089, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1090, [1, 0, 0, 0]⟩, ⟨1091, [1, 0, 0, 0]⟩, ⟨1086, [1, 0, 0, 0]⟩, ⟨1092, [1, 0, 0, 0]⟩, ⟨1093, [1, 0, 0, 0]⟩, ⟨1094, [1, 0, 0, 0]⟩, ⟨1086, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1087, [1, 0, 0, 0]⟩, ⟨1088, [1, 0, 0, 0]⟩, ⟨1093, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1094, [0, 0, 1, 0, 1, 0, 0, 0, 1]⟩, ⟨1024, [1, 0]⟩, ⟨1025, [1, 0]⟩, ⟨1016, [1, 0]⟩, ⟨1017, [1, 0]⟩, ⟨1024, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1025, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1022, [1, 0]⟩, ⟨1023, [1, 0]⟩, ⟨1020, [1, 0]⟩, ⟨1021, [1, 0]⟩, ⟨1029, [1, 0]⟩, ⟨1030, [1, 0]⟩, ⟨1026, [1, 0]⟩, ⟨1027, [1, 0]⟩, ⟨1020, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1021, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1018, [1, 0]⟩, ⟨1019, [1, 0]⟩, ⟨1026, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1027, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1028, [1, 0]⟩, ⟨1044, [1, 0]⟩, ⟨1040, [1, 0]⟩, ⟨1044, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1043, [1, 0]⟩, ⟨1045, [1, 0]⟩, ⟨1042, [1, 0]⟩, ⟨1048, [1, 0]⟩, ⟨1046, [1, 0]⟩, ⟨1042, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1041, [1, 0]⟩, ⟨1046, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1047, [1, 0]⟩, ⟨1062, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1059, [1, 0]⟩, ⟨1063, [1, 0]⟩, ⟨1062, [1, 0]⟩, ⟨1060, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1065, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1064, [1, 0]⟩, ⟨1066, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1061, [1, 0]⟩, ⟨1060, [1, 0]⟩, ⟨1065, [1, 0]⟩, ⟨1066, [1, 0]⟩, ⟨1079, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1076, [1, 0]⟩, ⟨1080, [1, 0]⟩, ⟨1079, [1, 0]⟩, ⟨1081, [1, 0]⟩, ⟨1077, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1083, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1082, [1, 0]⟩, ⟨1084, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1078, [1, 0]⟩, ⟨1077, [1, 0]⟩, ⟨1083, [1, 0]⟩, ⟨1084, [1, 0]⟩, ⟨1036, [1, 0]⟩, ⟨1031, [1, 0]⟩, ⟨1036, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1035, [1, 0]⟩, ⟨1033, [1, 0]⟩, ⟨1039, [1, 0]⟩, ⟨1037, [1, 0]⟩, ⟨1033, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1032, [1, 0]⟩, ⟨1034, [1, 0]⟩, ⟨1037, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1038, [1, 0]⟩, ⟨1054, [1, 0]⟩, ⟨1049, [1, 0]⟩, ⟨1054, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1053, [1, 0]⟩, ⟨1055, [1, 0]⟩, ⟨1051, [1, 0]⟩, ⟨1058, [1, 0]⟩, ⟨1056, [1, 0]⟩, ⟨1051, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1050, [1, 0]⟩, ⟨1052, [1, 0]⟩, ⟨1056, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1057, [1, 0]⟩, ⟨1071, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1067, [1, 0]⟩, ⟨1072, [1, 0]⟩, ⟨1071, [1, 0]⟩, ⟨1068, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1074, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1073, [1, 0]⟩, ⟨1075, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1069, [1, 0]⟩, ⟨1068, [1, 0]⟩, ⟨1070, [1, 0]⟩, ⟨1074, [1, 0]⟩, ⟨1075, [1, 0]⟩, ⟨1089, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1085, [1, 0]⟩, ⟨1090, [1, 0]⟩, ⟨1089, [1, 0]⟩, ⟨1091, [1, 0]⟩, ⟨1086, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1093, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1092, [1, 0]⟩, ⟨1094, [0, 1, 0, 0, 1, 0, 1]⟩, ⟨1087, [1, 0]⟩, ⟨1086, [1, 0]⟩, ⟨1088, [1, 0]⟩, ⟨1093, [1, 0]⟩, ⟨1094, [1, 0]⟩, ⟨1063, [1, 0, 0, 0, 0, 0]⟩, ⟨1059, [1, 0, 0, 0, 0, 0]⟩, ⟨1062, [1, 0, 0, 0, 0, 0]⟩, ⟨1062, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1061, [1, 0, 0, 0, 0, 0]⟩, ⟨1065, [1, 0, 0, 0, 0, 0]⟩, ⟨1065, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1060, [1, 0, 0, 0, 0, 0]⟩, ⟨1060, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1064, [1, 0, 0, 0, 0, 0]⟩, ⟨1066, [1, 0, 0, 0, 0, 0]⟩, ⟨1066, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1080, [1, 0, 0, 0, 0, 0]⟩, ⟨1076, [1, 0, 0, 0, 0, 0]⟩, ⟨1079, [1, 0, 0, 0, 0, 0]⟩, ⟨1079, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1081, [1, 0, 0, 0, 0, 0]⟩, ⟨1078, [1, 0, 0, 0, 0, 0]⟩, ⟨1083, [1, 0, 0, 0, 0, 0]⟩, ⟨1083, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1077, [1, 0, 0, 0, 0, 0]⟩, ⟨1077, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1082, [1, 0, 0, 0, 0, 0]⟩, ⟨1084, [1, 0, 0, 0, 0, 0]⟩, ⟨1084, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1097, [1, 0, 0, 0]⟩, ⟨1095, [1, 0]⟩, ⟨1097, [1, 0, 0, 0, 0, 0]⟩, ⟨1097, [1, 0]⟩, ⟨1096, [1, 0, 0, 0]⟩, ⟨1098, [1, 0, 0, 0]⟩, ⟨1098, [1, 0]⟩, ⟨1099, [1, 0, 0, 0]⟩, ⟨1096, [1, 0, 0, 0, 0, 0]⟩, ⟨1096, [1, 0]⟩, ⟨1098, [1, 0, 0, 0, 0, 0]⟩, ⟨1099, [1, 0, 0, 0, 0, 0]⟩, ⟨1099, [1, 0]⟩, ⟨1108, [1, 0, 0, 0]⟩, ⟨1106, [1, 0]⟩, ⟨1108, [1, 0, 0, 0, 0, 0]⟩, ⟨1108, [1, 0]⟩, ⟨1109, [1, 0]⟩, ⟨1107, [1, 0, 0, 0]⟩, ⟨1110, [1, 0, 0, 0]⟩, ⟨1110, [1, 0]⟩, ⟨1111, [1, 0, 0, 0]⟩, ⟨1107, [1, 0, 0, 0, 0, 0]⟩, ⟨1107, [1, 0]⟩, ⟨1110, [1, 0, 0, 0, 0, 0]⟩, ⟨1111, [1, 0, 0, 0, 0, 0]⟩, ⟨1111, [1, 0]⟩, ⟨1072, [1, 0, 0, 0, 0, 0]⟩, ⟨1067, [1, 0, 0, 0, 0, 0]⟩, ⟨1071, [1, 0, 0, 0, 0, 0]⟩, ⟨1071, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1069, [1, 0, 0, 0, 0, 0]⟩, ⟨1074, [1, 0, 0, 0, 0, 0]⟩, ⟨1074, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1068, [1, 0, 0, 0, 0, 0]⟩, ⟨1068, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1070, [1, 0, 0, 0, 0, 0]⟩, ⟨1073, [1, 0, 0, 0, 0, 0]⟩, ⟨1075, [1, 0, 0, 0, 0, 0]⟩, ⟨1075, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1090, [1, 0, 0, 0, 0, 0]⟩, ⟨1085, [1, 0, 0, 0, 0, 0]⟩, ⟨1089, [1, 0, 0, 0, 0, 0]⟩, ⟨1089, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1091, [1, 0, 0, 0, 0, 0]⟩, ⟨1087, [1, 0, 0, 0, 0, 0]⟩, ⟨1093, [1, 0, 0, 0, 0, 0]⟩, ⟨1093, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1086, [1, 0, 0, 0, 0, 0]⟩, ⟨1086, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1088, [1, 0, 0, 0, 0, 0]⟩, ⟨1092, [1, 0, 0, 0, 0, 0]⟩, ⟨1094, [1, 0, 0, 0, 0, 0]⟩, ⟨1094, [0, 1, 0, 0, 1, 0, 1, 0, 0]⟩, ⟨1103, [1, 0, 0, 0]⟩, ⟨1100, [1, 0]⟩, ⟨1103, [1, 0, 0, 0, 0, 0]⟩, ⟨1103, [1, 0]⟩, ⟨1101, [1, 0, 0, 0]⟩, ⟨1104, [1, 0, 0, 0]⟩, ⟨1104, [1, 0]⟩, ⟨1105, [1, 0, 0, 0]⟩, ⟨1101, [1, 0, 0, 0, 0, 0]⟩, ⟨1101, [1, 0]⟩, ⟨1102, [1, 0]⟩, ⟨1104, [1, 0, 0, 0, 0, 0]⟩, ⟨1105, [1, 0, 0, 0, 0, 0]⟩, ⟨1105, [1, 0]⟩, ⟨1115, [1, 0, 0, 0]⟩, ⟨1112, [1, 0]⟩, ⟨1115, [1, 0, 0, 0, 0, 0]⟩, ⟨1115, [1, 0]⟩, ⟨1116, [1, 0]⟩, ⟨1113, [1, 0, 0, 0]⟩, ⟨1117, [1, 0, 0, 0]⟩, ⟨1117, [1, 0]⟩, ⟨1118, [1, 0, 0, 0]⟩, ⟨1113, [1, 0, 0, 0, 0, 0]⟩, ⟨1113, [1, 0]⟩, ⟨1114, [1, 0]⟩, ⟨1117, [1, 0, 0, 0, 0, 0]⟩, ⟨1118, [1, 0, 0, 0, 0, 0]⟩, ⟨1118, [1, 0]⟩]
 
 abbrev RouteRow095Check (j : Fin 355) : Prop :=
   let route := (RouteRow095[j.val]?).getD default
-  pagedRouteOK 450 32 imageTable representativePages fallbackCoordinates route
+  packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (95, 95 + j.val) = true
 
-theorem RouteRow095Section0 : ∀ j : Fin (indexSliceWidth 355 (0 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (0 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section1 : ∀ j : Fin (indexSliceWidth 355 (1 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (1 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section2 : ∀ j : Fin (indexSliceWidth 355 (2 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (2 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section3 : ∀ j : Fin (indexSliceWidth 355 (3 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (3 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section4 : ∀ j : Fin (indexSliceWidth 355 (4 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (4 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section5 : ∀ j : Fin (indexSliceWidth 355 (5 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (5 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section6 : ∀ j : Fin (indexSliceWidth 355 (6 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (6 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section7 : ∀ j : Fin (indexSliceWidth 355 (7 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (7 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section8 : ∀ j : Fin (indexSliceWidth 355 (8 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (8 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section9 : ∀ j : Fin (indexSliceWidth 355 (9 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (9 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section10 : ∀ j : Fin (indexSliceWidth 355 (10 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (10 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section11 : ∀ j : Fin (indexSliceWidth 355 (11 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (11 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section12 : ∀ j : Fin (indexSliceWidth 355 (12 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (12 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section13 : ∀ j : Fin (indexSliceWidth 355 (13 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (13 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section14 : ∀ j : Fin (indexSliceWidth 355 (14 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (14 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section15 : ∀ j : Fin (indexSliceWidth 355 (15 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (15 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section16 : ∀ j : Fin (indexSliceWidth 355 (16 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (16 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section17 : ∀ j : Fin (indexSliceWidth 355 (17 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (17 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section18 : ∀ j : Fin (indexSliceWidth 355 (18 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (18 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section19 : ∀ j : Fin (indexSliceWidth 355 (19 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (19 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section20 : ∀ j : Fin (indexSliceWidth 355 (20 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (20 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section21 : ∀ j : Fin (indexSliceWidth 355 (21 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (21 : Fin ((355 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow095Section22 : ∀ j : Fin (indexSliceWidth 355 (22 : Fin ((355 + 15) / 16))),
-    RouteRow095Check (indexFromSlice (22 : Fin ((355 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow095OK : ∀ j : Fin 355, RouteRow095Check j :=
+  Scan346_350.checkRow (w := 355) RouteRow095 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (95, 95 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow095OK : ∀ j : Fin 355, RouteRow095Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow095Section0
-  · exact RouteRow095Section1
-  · exact RouteRow095Section2
-  · exact RouteRow095Section3
-  · exact RouteRow095Section4
-  · exact RouteRow095Section5
-  · exact RouteRow095Section6
-  · exact RouteRow095Section7
-  · exact RouteRow095Section8
-  · exact RouteRow095Section9
-  · exact RouteRow095Section10
-  · exact RouteRow095Section11
-  · exact RouteRow095Section12
-  · exact RouteRow095Section13
-  · exact RouteRow095Section14
-  · exact RouteRow095Section15
-  · exact RouteRow095Section16
-  · exact RouteRow095Section17
-  · exact RouteRow095Section18
-  · exact RouteRow095Section19
-  · exact RouteRow095Section20
-  · exact RouteRow095Section21
-  · exact RouteRow095Section22
 
 theorem RouteRow095Valid (j : Fin 450) (h : 95 ≤ j.val) :
     let route := (RouteRow095[j.val - 95]?).getD default
@@ -393,7 +118,7 @@ theorem RouteRow095Valid (j : Fin 450) (h : 95 ≤ j.val) :
   unfold RouteRow095Check at hk
   dsimp only [k] at hk
   rw [he, fallbackCoordinates_eq] at hk
-  exact pagedRoute_sound actions imageTable imageTable_eq 32 representativePages
+  exact packedRoute_sound actions imageTable imageTable_eq 9 packedImages packedImages_eq 32 representativePages
     fallbackRepresentative _ (blockIndex 95, j) hk
 
 end EN.Certificate.ReplayFlagActions.Block350

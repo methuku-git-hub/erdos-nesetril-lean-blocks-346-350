@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan346_350
 
 public import EN.Certificate.ReplayFlagActions.Block350.PackedCoordinates
 
@@ -19,56 +20,11 @@ abbrev RouteRow212Check (j : Fin 238) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (212, 212 + j.val) = true
 
-theorem RouteRow212Section0 : ∀ j : Fin (indexSliceWidth 238 (0 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (0 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section1 : ∀ j : Fin (indexSliceWidth 238 (1 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (1 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section2 : ∀ j : Fin (indexSliceWidth 238 (2 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (2 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section3 : ∀ j : Fin (indexSliceWidth 238 (3 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (3 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section4 : ∀ j : Fin (indexSliceWidth 238 (4 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (4 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section5 : ∀ j : Fin (indexSliceWidth 238 (5 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (5 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section6 : ∀ j : Fin (indexSliceWidth 238 (6 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (6 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section7 : ∀ j : Fin (indexSliceWidth 238 (7 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (7 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section8 : ∀ j : Fin (indexSliceWidth 238 (8 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (8 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section9 : ∀ j : Fin (indexSliceWidth 238 (9 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (9 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section10 : ∀ j : Fin (indexSliceWidth 238 (10 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (10 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section11 : ∀ j : Fin (indexSliceWidth 238 (11 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (11 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section12 : ∀ j : Fin (indexSliceWidth 238 (12 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (12 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section13 : ∀ j : Fin (indexSliceWidth 238 (13 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (13 : Fin ((238 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow212Section14 : ∀ j : Fin (indexSliceWidth 238 (14 : Fin ((238 + 15) / 16))),
-    RouteRow212Check (indexFromSlice (14 : Fin ((238 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow212OK : ∀ j : Fin 238, RouteRow212Check j :=
+  Scan346_350.checkRow (w := 238) RouteRow212 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (212, 212 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow212OK : ∀ j : Fin 238, RouteRow212Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow212Section0
-  · exact RouteRow212Section1
-  · exact RouteRow212Section2
-  · exact RouteRow212Section3
-  · exact RouteRow212Section4
-  · exact RouteRow212Section5
-  · exact RouteRow212Section6
-  · exact RouteRow212Section7
-  · exact RouteRow212Section8
-  · exact RouteRow212Section9
-  · exact RouteRow212Section10
-  · exact RouteRow212Section11
-  · exact RouteRow212Section12
-  · exact RouteRow212Section13
-  · exact RouteRow212Section14
 
 theorem RouteRow212Valid (j : Fin 450) (h : 212 ≤ j.val) :
     let route := (RouteRow212[j.val - 212]?).getD default
@@ -91,56 +47,11 @@ abbrev RouteRow213Check (j : Fin 237) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (213, 213 + j.val) = true
 
-theorem RouteRow213Section0 : ∀ j : Fin (indexSliceWidth 237 (0 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (0 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section1 : ∀ j : Fin (indexSliceWidth 237 (1 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (1 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section2 : ∀ j : Fin (indexSliceWidth 237 (2 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (2 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section3 : ∀ j : Fin (indexSliceWidth 237 (3 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (3 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section4 : ∀ j : Fin (indexSliceWidth 237 (4 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (4 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section5 : ∀ j : Fin (indexSliceWidth 237 (5 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (5 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section6 : ∀ j : Fin (indexSliceWidth 237 (6 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (6 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section7 : ∀ j : Fin (indexSliceWidth 237 (7 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (7 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section8 : ∀ j : Fin (indexSliceWidth 237 (8 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (8 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section9 : ∀ j : Fin (indexSliceWidth 237 (9 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (9 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section10 : ∀ j : Fin (indexSliceWidth 237 (10 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (10 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section11 : ∀ j : Fin (indexSliceWidth 237 (11 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (11 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section12 : ∀ j : Fin (indexSliceWidth 237 (12 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (12 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section13 : ∀ j : Fin (indexSliceWidth 237 (13 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (13 : Fin ((237 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow213Section14 : ∀ j : Fin (indexSliceWidth 237 (14 : Fin ((237 + 15) / 16))),
-    RouteRow213Check (indexFromSlice (14 : Fin ((237 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow213OK : ∀ j : Fin 237, RouteRow213Check j :=
+  Scan346_350.checkRow (w := 237) RouteRow213 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (213, 213 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow213OK : ∀ j : Fin 237, RouteRow213Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow213Section0
-  · exact RouteRow213Section1
-  · exact RouteRow213Section2
-  · exact RouteRow213Section3
-  · exact RouteRow213Section4
-  · exact RouteRow213Section5
-  · exact RouteRow213Section6
-  · exact RouteRow213Section7
-  · exact RouteRow213Section8
-  · exact RouteRow213Section9
-  · exact RouteRow213Section10
-  · exact RouteRow213Section11
-  · exact RouteRow213Section12
-  · exact RouteRow213Section13
-  · exact RouteRow213Section14
 
 theorem RouteRow213Valid (j : Fin 450) (h : 213 ≤ j.val) :
     let route := (RouteRow213[j.val - 213]?).getD default
@@ -163,56 +74,11 @@ abbrev RouteRow214Check (j : Fin 236) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (214, 214 + j.val) = true
 
-theorem RouteRow214Section0 : ∀ j : Fin (indexSliceWidth 236 (0 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (0 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section1 : ∀ j : Fin (indexSliceWidth 236 (1 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (1 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section2 : ∀ j : Fin (indexSliceWidth 236 (2 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (2 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section3 : ∀ j : Fin (indexSliceWidth 236 (3 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (3 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section4 : ∀ j : Fin (indexSliceWidth 236 (4 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (4 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section5 : ∀ j : Fin (indexSliceWidth 236 (5 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (5 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section6 : ∀ j : Fin (indexSliceWidth 236 (6 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (6 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section7 : ∀ j : Fin (indexSliceWidth 236 (7 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (7 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section8 : ∀ j : Fin (indexSliceWidth 236 (8 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (8 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section9 : ∀ j : Fin (indexSliceWidth 236 (9 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (9 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section10 : ∀ j : Fin (indexSliceWidth 236 (10 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (10 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section11 : ∀ j : Fin (indexSliceWidth 236 (11 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (11 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section12 : ∀ j : Fin (indexSliceWidth 236 (12 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (12 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section13 : ∀ j : Fin (indexSliceWidth 236 (13 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (13 : Fin ((236 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow214Section14 : ∀ j : Fin (indexSliceWidth 236 (14 : Fin ((236 + 15) / 16))),
-    RouteRow214Check (indexFromSlice (14 : Fin ((236 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow214OK : ∀ j : Fin 236, RouteRow214Check j :=
+  Scan346_350.checkRow (w := 236) RouteRow214 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (214, 214 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow214OK : ∀ j : Fin 236, RouteRow214Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow214Section0
-  · exact RouteRow214Section1
-  · exact RouteRow214Section2
-  · exact RouteRow214Section3
-  · exact RouteRow214Section4
-  · exact RouteRow214Section5
-  · exact RouteRow214Section6
-  · exact RouteRow214Section7
-  · exact RouteRow214Section8
-  · exact RouteRow214Section9
-  · exact RouteRow214Section10
-  · exact RouteRow214Section11
-  · exact RouteRow214Section12
-  · exact RouteRow214Section13
-  · exact RouteRow214Section14
 
 theorem RouteRow214Valid (j : Fin 450) (h : 214 ≤ j.val) :
     let route := (RouteRow214[j.val - 214]?).getD default
@@ -235,56 +101,11 @@ abbrev RouteRow215Check (j : Fin 235) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (215, 215 + j.val) = true
 
-theorem RouteRow215Section0 : ∀ j : Fin (indexSliceWidth 235 (0 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (0 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section1 : ∀ j : Fin (indexSliceWidth 235 (1 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (1 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section2 : ∀ j : Fin (indexSliceWidth 235 (2 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (2 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section3 : ∀ j : Fin (indexSliceWidth 235 (3 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (3 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section4 : ∀ j : Fin (indexSliceWidth 235 (4 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (4 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section5 : ∀ j : Fin (indexSliceWidth 235 (5 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (5 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section6 : ∀ j : Fin (indexSliceWidth 235 (6 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (6 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section7 : ∀ j : Fin (indexSliceWidth 235 (7 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (7 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section8 : ∀ j : Fin (indexSliceWidth 235 (8 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (8 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section9 : ∀ j : Fin (indexSliceWidth 235 (9 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (9 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section10 : ∀ j : Fin (indexSliceWidth 235 (10 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (10 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section11 : ∀ j : Fin (indexSliceWidth 235 (11 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (11 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section12 : ∀ j : Fin (indexSliceWidth 235 (12 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (12 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section13 : ∀ j : Fin (indexSliceWidth 235 (13 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (13 : Fin ((235 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow215Section14 : ∀ j : Fin (indexSliceWidth 235 (14 : Fin ((235 + 15) / 16))),
-    RouteRow215Check (indexFromSlice (14 : Fin ((235 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow215OK : ∀ j : Fin 235, RouteRow215Check j :=
+  Scan346_350.checkRow (w := 235) RouteRow215 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (215, 215 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow215OK : ∀ j : Fin 235, RouteRow215Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow215Section0
-  · exact RouteRow215Section1
-  · exact RouteRow215Section2
-  · exact RouteRow215Section3
-  · exact RouteRow215Section4
-  · exact RouteRow215Section5
-  · exact RouteRow215Section6
-  · exact RouteRow215Section7
-  · exact RouteRow215Section8
-  · exact RouteRow215Section9
-  · exact RouteRow215Section10
-  · exact RouteRow215Section11
-  · exact RouteRow215Section12
-  · exact RouteRow215Section13
-  · exact RouteRow215Section14
 
 theorem RouteRow215Valid (j : Fin 450) (h : 215 ≤ j.val) :
     let route := (RouteRow215[j.val - 215]?).getD default

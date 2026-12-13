@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan346_350
 
 public import EN.Certificate.ReplayFlagActions.Block346.PackedCoordinates
 public import EN.Certificate.ReplayEitherGluing
@@ -20,20 +21,11 @@ abbrev RouteRow295Check (j : Fin 44) : Prop :=
   numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow295Reversals j.val == 1)
     (295, 295 + j.val) = true
 
-theorem RouteRow295Section0 : ∀ j : Fin (indexSliceWidth 44 (0 : Fin ((44 + 15) / 16))),
-    RouteRow295Check (indexFromSlice (0 : Fin ((44 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow295Section1 : ∀ j : Fin (indexSliceWidth 44 (1 : Fin ((44 + 15) / 16))),
-    RouteRow295Check (indexFromSlice (1 : Fin ((44 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow295Section2 : ∀ j : Fin (indexSliceWidth 44 (2 : Fin ((44 + 15) / 16))),
-    RouteRow295Check (indexFromSlice (2 : Fin ((44 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow295OK : ∀ j : Fin 44, RouteRow295Check j :=
+  Scan346_350.checkRow (w := 44) RouteRow295 (fun j route =>
+    numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow295Reversals j == 1)
+    (295, 295 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow295OK : ∀ j : Fin 44, RouteRow295Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow295Section0
-  · exact RouteRow295Section1
-  · exact RouteRow295Section2
 
 
 
@@ -45,20 +37,11 @@ abbrev RouteRow297Check (j : Fin 42) : Prop :=
   numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow297Reversals j.val == 1)
     (297, 297 + j.val) = true
 
-theorem RouteRow297Section0 : ∀ j : Fin (indexSliceWidth 42 (0 : Fin ((42 + 15) / 16))),
-    RouteRow297Check (indexFromSlice (0 : Fin ((42 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow297Section1 : ∀ j : Fin (indexSliceWidth 42 (1 : Fin ((42 + 15) / 16))),
-    RouteRow297Check (indexFromSlice (1 : Fin ((42 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow297Section2 : ∀ j : Fin (indexSliceWidth 42 (2 : Fin ((42 + 15) / 16))),
-    RouteRow297Check (indexFromSlice (2 : Fin ((42 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow297OK : ∀ j : Fin 42, RouteRow297Check j :=
+  Scan346_350.checkRow (w := 42) RouteRow297 (fun j route =>
+    numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow297Reversals j == 1)
+    (297, 297 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow297OK : ∀ j : Fin 42, RouteRow297Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow297Section0
-  · exact RouteRow297Section1
-  · exact RouteRow297Section2
 
 
 
@@ -70,20 +53,11 @@ abbrev RouteRow301Check (j : Fin 38) : Prop :=
   numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow301Reversals j.val == 1)
     (301, 301 + j.val) = true
 
-theorem RouteRow301Section0 : ∀ j : Fin (indexSliceWidth 38 (0 : Fin ((38 + 15) / 16))),
-    RouteRow301Check (indexFromSlice (0 : Fin ((38 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow301Section1 : ∀ j : Fin (indexSliceWidth 38 (1 : Fin ((38 + 15) / 16))),
-    RouteRow301Check (indexFromSlice (1 : Fin ((38 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow301Section2 : ∀ j : Fin (indexSliceWidth 38 (2 : Fin ((38 + 15) / 16))),
-    RouteRow301Check (indexFromSlice (2 : Fin ((38 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow301OK : ∀ j : Fin 38, RouteRow301Check j :=
+  Scan346_350.checkRow (w := 38) RouteRow301 (fun j route =>
+    numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow301Reversals j == 1)
+    (301, 301 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow301OK : ∀ j : Fin 38, RouteRow301Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow301Section0
-  · exact RouteRow301Section1
-  · exact RouteRow301Section2
 
 
 
@@ -95,20 +69,11 @@ abbrev RouteRow302Check (j : Fin 37) : Prop :=
   numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow302Reversals j.val == 1)
     (302, 302 + j.val) = true
 
-theorem RouteRow302Section0 : ∀ j : Fin (indexSliceWidth 37 (0 : Fin ((37 + 15) / 16))),
-    RouteRow302Check (indexFromSlice (0 : Fin ((37 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow302Section1 : ∀ j : Fin (indexSliceWidth 37 (1 : Fin ((37 + 15) / 16))),
-    RouteRow302Check (indexFromSlice (1 : Fin ((37 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow302Section2 : ∀ j : Fin (indexSliceWidth 37 (2 : Fin ((37 + 15) / 16))),
-    RouteRow302Check (indexFromSlice (2 : Fin ((37 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow302OK : ∀ j : Fin 37, RouteRow302Check j :=
+  Scan346_350.checkRow (w := 37) RouteRow302 (fun j route =>
+    numericPackedEitherRouteOK 339 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow302Reversals j == 1)
+    (302, 302 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow302OK : ∀ j : Fin 37, RouteRow302Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow302Section0
-  · exact RouteRow302Section1
-  · exact RouteRow302Section2
 
 
 

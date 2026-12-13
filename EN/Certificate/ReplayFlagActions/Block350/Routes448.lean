@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan346_350
 
 public import EN.Certificate.ReplayFlagActions.Block350.PackedCoordinates
 
@@ -19,14 +20,11 @@ abbrev RouteRow448Check (j : Fin 2) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (448, 448 + j.val) = true
 
-theorem RouteRow448Section0 : ∀ j : Fin (indexSliceWidth 2 (0 : Fin ((2 + 15) / 16))),
-    RouteRow448Check (indexFromSlice (0 : Fin ((2 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow448OK : ∀ j : Fin 2, RouteRow448Check j :=
+  Scan346_350.checkRow (w := 2) RouteRow448 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (448, 448 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow448OK : ∀ j : Fin 2, RouteRow448Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow448Section0
 
 theorem RouteRow448Valid (j : Fin 450) (h : 448 ≤ j.val) :
     let route := (RouteRow448[j.val - 448]?).getD default
@@ -49,14 +47,11 @@ abbrev RouteRow449Check (j : Fin 1) : Prop :=
   packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
     (449, 449 + j.val) = true
 
-theorem RouteRow449Section0 : ∀ j : Fin (indexSliceWidth 1 (0 : Fin ((1 + 15) / 16))),
-    RouteRow449Check (indexFromSlice (0 : Fin ((1 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow449OK : ∀ j : Fin 1, RouteRow449Check j :=
+  Scan346_350.checkRow (w := 1) RouteRow449 (fun j route =>
+    packedRouteOK 450 9 32 packedImages representativePages fallbackCoordinates route
+    (449, 449 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow449OK : ∀ j : Fin 1, RouteRow449Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow449Section0
 
 theorem RouteRow449Valid (j : Fin 450) (h : 449 ≤ j.val) :
     let route := (RouteRow449[j.val - 449]?).getD default

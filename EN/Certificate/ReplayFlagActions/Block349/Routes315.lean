@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan346_350
 
 public import EN.Certificate.ReplayFlagActions.Block349.PackedCoordinates
 public import EN.Certificate.ReplayEitherGluing
@@ -20,32 +21,11 @@ abbrev RouteRow315Check (j : Fin 98) : Prop :=
   numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow315Reversals j.val == 1)
     (315, 315 + j.val) = true
 
-theorem RouteRow315Section0 : ∀ j : Fin (indexSliceWidth 98 (0 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (0 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section1 : ∀ j : Fin (indexSliceWidth 98 (1 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (1 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section2 : ∀ j : Fin (indexSliceWidth 98 (2 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (2 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section3 : ∀ j : Fin (indexSliceWidth 98 (3 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (3 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section4 : ∀ j : Fin (indexSliceWidth 98 (4 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (4 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section5 : ∀ j : Fin (indexSliceWidth 98 (5 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (5 : Fin ((98 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow315Section6 : ∀ j : Fin (indexSliceWidth 98 (6 : Fin ((98 + 15) / 16))),
-    RouteRow315Check (indexFromSlice (6 : Fin ((98 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow315OK : ∀ j : Fin 98, RouteRow315Check j :=
+  Scan346_350.checkRow (w := 98) RouteRow315 (fun j route =>
+    numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow315Reversals j == 1)
+    (315, 315 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow315OK : ∀ j : Fin 98, RouteRow315Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow315Section0
-  · exact RouteRow315Section1
-  · exact RouteRow315Section2
-  · exact RouteRow315Section3
-  · exact RouteRow315Section4
-  · exact RouteRow315Section5
-  · exact RouteRow315Section6
 
 
 
@@ -57,29 +37,11 @@ abbrev RouteRow322Check (j : Fin 91) : Prop :=
   numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow322Reversals j.val == 1)
     (322, 322 + j.val) = true
 
-theorem RouteRow322Section0 : ∀ j : Fin (indexSliceWidth 91 (0 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (0 : Fin ((91 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow322Section1 : ∀ j : Fin (indexSliceWidth 91 (1 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (1 : Fin ((91 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow322Section2 : ∀ j : Fin (indexSliceWidth 91 (2 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (2 : Fin ((91 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow322Section3 : ∀ j : Fin (indexSliceWidth 91 (3 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (3 : Fin ((91 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow322Section4 : ∀ j : Fin (indexSliceWidth 91 (4 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (4 : Fin ((91 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow322Section5 : ∀ j : Fin (indexSliceWidth 91 (5 : Fin ((91 + 15) / 16))),
-    RouteRow322Check (indexFromSlice (5 : Fin ((91 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow322OK : ∀ j : Fin 91, RouteRow322Check j :=
+  Scan346_350.checkRow (w := 91) RouteRow322 (fun j route =>
+    numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow322Reversals j == 1)
+    (322, 322 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow322OK : ∀ j : Fin 91, RouteRow322Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow322Section0
-  · exact RouteRow322Section1
-  · exact RouteRow322Section2
-  · exact RouteRow322Section3
-  · exact RouteRow322Section4
-  · exact RouteRow322Section5
 
 
 
@@ -91,29 +53,11 @@ abbrev RouteRow324Check (j : Fin 89) : Prop :=
   numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow324Reversals j.val == 1)
     (324, 324 + j.val) = true
 
-theorem RouteRow324Section0 : ∀ j : Fin (indexSliceWidth 89 (0 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (0 : Fin ((89 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow324Section1 : ∀ j : Fin (indexSliceWidth 89 (1 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (1 : Fin ((89 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow324Section2 : ∀ j : Fin (indexSliceWidth 89 (2 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (2 : Fin ((89 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow324Section3 : ∀ j : Fin (indexSliceWidth 89 (3 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (3 : Fin ((89 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow324Section4 : ∀ j : Fin (indexSliceWidth 89 (4 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (4 : Fin ((89 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow324Section5 : ∀ j : Fin (indexSliceWidth 89 (5 : Fin ((89 + 15) / 16))),
-    RouteRow324Check (indexFromSlice (5 : Fin ((89 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow324OK : ∀ j : Fin 89, RouteRow324Check j :=
+  Scan346_350.checkRow (w := 89) RouteRow324 (fun j route =>
+    numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow324Reversals j == 1)
+    (324, 324 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow324OK : ∀ j : Fin 89, RouteRow324Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow324Section0
-  · exact RouteRow324Section1
-  · exact RouteRow324Section2
-  · exact RouteRow324Section3
-  · exact RouteRow324Section4
-  · exact RouteRow324Section5
 
 
 
@@ -125,29 +69,11 @@ abbrev RouteRow326Check (j : Fin 87) : Prop :=
   numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow326Reversals j.val == 1)
     (326, 326 + j.val) = true
 
-theorem RouteRow326Section0 : ∀ j : Fin (indexSliceWidth 87 (0 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (0 : Fin ((87 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow326Section1 : ∀ j : Fin (indexSliceWidth 87 (1 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (1 : Fin ((87 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow326Section2 : ∀ j : Fin (indexSliceWidth 87 (2 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (2 : Fin ((87 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow326Section3 : ∀ j : Fin (indexSliceWidth 87 (3 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (3 : Fin ((87 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow326Section4 : ∀ j : Fin (indexSliceWidth 87 (4 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (4 : Fin ((87 + 15) / 16)) j) := by decide +kernel
-theorem RouteRow326Section5 : ∀ j : Fin (indexSliceWidth 87 (5 : Fin ((87 + 15) / 16))),
-    RouteRow326Check (indexFromSlice (5 : Fin ((87 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow326OK : ∀ j : Fin 87, RouteRow326Check j :=
+  Scan346_350.checkRow (w := 87) RouteRow326 (fun j route =>
+    numericPackedEitherRouteOK 413 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow326Reversals j == 1)
+    (326, 326 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow326OK : ∀ j : Fin 87, RouteRow326Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow326Section0
-  · exact RouteRow326Section1
-  · exact RouteRow326Section2
-  · exact RouteRow326Section3
-  · exact RouteRow326Section4
-  · exact RouteRow326Section5
 
 
 

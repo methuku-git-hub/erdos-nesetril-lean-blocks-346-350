@@ -1,4 +1,6 @@
 module
+meta import ENReplay.KernelRfl
+public import EN.Certificate.ReplayRepresentativeBuilders
 public import EN.Certificate.ReplayGluingRows.Block346.Flags
 public import EN.Certificate.ReplayFlagActions
 public import EN.Certificate.ReplayObjectiveWitness
@@ -152,389 +154,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8736 : List PatternKey := [⟨6, 2046, 2, 4, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8736 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11539, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8736 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 176) =
-    some keys8736 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 176)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark176 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8736 keys8736 (by decide +kernel)
-
 noncomputable def representative8736 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 176), keys8736, rep8736⟩
-
-noncomputable def keys8737 : List PatternKey := [⟨7, 59126, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8737 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8737 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 177) =
-    some keys8737 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 177)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark177 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8737 keys8737 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 176)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark176 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11539, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8737 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 177), keys8737, rep8737⟩
-
-noncomputable def keys8738 : List PatternKey := [⟨6, 2046, 1, 6, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8738 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11506, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)]
-
-theorem rep8738 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 178) =
-    some keys8738 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 178)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark178 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8738 keys8738 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 177)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark177 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8738 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 178), keys8738, rep8738⟩
-
-noncomputable def keys8739 : List PatternKey := [⟨7, 59126, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 12, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8739 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35143, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40408, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove936)]
-
-theorem rep8739 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 179) =
-    some keys8739 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 179)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark179 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8739 keys8739 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 178)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark178 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11506, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)] (by checked_rfl)
 
 noncomputable def representative8739 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 179), keys8739, rep8739⟩
-
-noncomputable def keys8740 : List PatternKey := [⟨6, 2046, 2, 6, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8740 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11546, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8740 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 180) =
-    some keys8740 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 180)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark180 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8740 keys8740 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 179)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark179 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35143, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40408, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove936)] (by checked_rfl)
 
 noncomputable def representative8740 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 180), keys8740, rep8740⟩
-
-noncomputable def keys8741 : List PatternKey := [⟨7, 59126, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 15, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8741 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35154, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40410, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8741 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 181) =
-    some keys8741 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 181)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark181 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8741 keys8741 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 180)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark180 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11546, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8741 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 181), keys8741, rep8741⟩
-
-noncomputable def keys8742 : List PatternKey := [⟨6, 2046, 2, 8, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8742 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11557, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8742 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 182) =
-    some keys8742 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 182)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark182 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8742 keys8742 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 181)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark181 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35154, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40410, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8742 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 182), keys8742, rep8742⟩
-
-noncomputable def keys8743 : List PatternKey := [⟨7, 59126, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8743 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40397, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove936)]
-
-theorem rep8743 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 183) =
-    some keys8743 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 183)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark183 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8743 keys8743 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 182)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark182 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11557, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8743 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 183), keys8743, rep8743⟩
-
-noncomputable def keys8744 : List PatternKey := [⟨6, 2046, 2, 9, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8744 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8744 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 184) =
-    some keys8744 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 184)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark184 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8744 keys8744 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 183)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark183 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40397, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove936)] (by checked_rfl)
 
 noncomputable def representative8744 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 184), keys8744, rep8744⟩
-
-noncomputable def keys8745 : List PatternKey := [⟨7, 59126, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 11, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8745 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35156, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40404, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8745 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 185) =
-    some keys8745 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 185)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark185 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8745 keys8745 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 184)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark184 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8745 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 185), keys8745, rep8745⟩
-
-noncomputable def keys8746 : List PatternKey := [⟨7, 59126, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8746 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35158, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40401, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8746 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 186) =
-    some keys8746 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 186)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark186 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8746 keys8746 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 185)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark185 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35156, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40404, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8746 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 186), keys8746, rep8746⟩
-
-noncomputable def keys8747 : List PatternKey := [⟨7, 59134, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8747 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35346, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41641, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8747 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 187) =
-    some keys8747 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 187)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark187 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8747 keys8747 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 186)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark186 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35158, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40401, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8747 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 187), keys8747, rep8747⟩
-
-noncomputable def keys8748 : List PatternKey := [⟨7, 59134, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8748 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35367, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41683, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8748 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 188) =
-    some keys8748 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 188)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark188 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8748 keys8748 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 187)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark187 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35346, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41641, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8748 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 188), keys8748, rep8748⟩
-
-noncomputable def keys8749 : List PatternKey := [⟨7, 59134, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8749 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41674, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8749 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 189) =
-    some keys8749 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 189)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark189 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8749 keys8749 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 188)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark188 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35367, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41683, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8749 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 189), keys8749, rep8749⟩
-
-noncomputable def keys8750 : List PatternKey := [⟨7, 59134, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8750 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35361, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41653, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8750 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 190) =
-    some keys8750 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 190)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark190 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8750 keys8750 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 189)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark189 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41674, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8750 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 190), keys8750, rep8750⟩
-
-noncomputable def keys8751 : List PatternKey := [⟨7, 59134, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8751 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35369, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41684, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8751 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 191) =
-    some keys8751 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 191)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark191 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8751 keys8751 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 190)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark190 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35361, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41653, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8751 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 191), keys8751, rep8751⟩
-
-noncomputable def keys8752 : List PatternKey := [⟨7, 59134, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8752 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41687, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8752 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 192) =
-    some keys8752 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 192)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark192 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8752 keys8752 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 191)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark191 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35369, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41684, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8752 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 192), keys8752, rep8752⟩
-
-noncomputable def keys8753 : List PatternKey := [⟨7, 59134, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8753 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35370, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41686, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8753 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 193) =
-    some keys8753 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 193)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark193 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8753 keys8753 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 192)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark192 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41687, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8753 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 193), keys8753, rep8753⟩
-
-noncomputable def keys8754 : List PatternKey := [⟨7, 59134, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8754 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41689, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8754 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 194) =
-    some keys8754 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 194)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark194 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8754 keys8754 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 193)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark193 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35370, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41686, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8754 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 194), keys8754, rep8754⟩
-
-noncomputable def keys8755 : List PatternKey := [⟨7, 59134, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8755 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35375, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41691, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8755 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 195) =
-    some keys8755 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 195)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark195 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8755 keys8755 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 194)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark194 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41689, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8755 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 195), keys8755, rep8755⟩
-
-noncomputable def keys8756 : List PatternKey := [⟨7, 59134, 6, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8756 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35378, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41695, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8756 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 196) =
-    some keys8756 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 196)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark196 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8756 keys8756 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 195)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark195 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35375, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41691, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8756 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 196), keys8756, rep8756⟩
-
-noncomputable def keys8757 : List PatternKey := [⟨7, 59134, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8757 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35385, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41713, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8757 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 197) =
-    some keys8757 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 197)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark197 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8757 keys8757 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 196)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark196 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35378, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41695, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8757 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 197), keys8757, rep8757⟩
-
-noncomputable def keys8758 : List PatternKey := [⟨7, 59134, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8758 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35382, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8758 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 198) =
-    some keys8758 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 198)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark198 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8758 keys8758 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 197)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark197 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35385, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41713, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8758 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 198), keys8758, rep8758⟩
-
-noncomputable def keys8759 : List PatternKey := [⟨7, 59134, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8759 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35349, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41645, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8759 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 199) =
-    some keys8759 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 199)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark199 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8759 keys8759 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 198)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark198 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35382, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8759 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 199), keys8759, rep8759⟩
-
-noncomputable def keys8760 : List PatternKey := [⟨7, 59134, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8760 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41687, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8760 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 200) =
-    some keys8760 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 200)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark200 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8760 keys8760 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 199)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark199 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35349, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41645, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8760 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 200), keys8760, rep8760⟩
-
-noncomputable def keys8761 : List PatternKey := [⟨7, 59134, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8761 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41678, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8761 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 201) =
-    some keys8761 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 201)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark201 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8761 keys8761 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 200)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark200 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41687, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8761 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 201), keys8761, rep8761⟩
-
-noncomputable def keys8762 : List PatternKey := [⟨7, 59134, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8762 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35364, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41657, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8762 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 202) =
-    some keys8762 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 202)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark202 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8762 keys8762 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 201)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark201 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41678, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8762 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 202), keys8762, rep8762⟩
-
-noncomputable def keys8763 : List PatternKey := [⟨7, 59134, 9, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8763 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35387, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41715, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8763 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 203) =
-    some keys8763 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 203)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark203 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8763 keys8763 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 202)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark202 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35364, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41657, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8763 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 203), keys8763, rep8763⟩
-
-noncomputable def keys8764 : List PatternKey := [⟨7, 59134, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8764 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35389, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41717, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8764 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 204) =
-    some keys8764 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 204)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark204 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8764 keys8764 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 203)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark203 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35387, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41715, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8764 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 204), keys8764, rep8764⟩
-
-noncomputable def keys8765 : List PatternKey := [⟨7, 59390, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8765 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35582, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8765 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 205) =
-    some keys8765 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 205)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark205 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8765 keys8765 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 204)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark204 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35389, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41717, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8765 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 205), keys8765, rep8765⟩
-
-noncomputable def keys8766 : List PatternKey := [⟨7, 59390, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8766 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35596, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41853, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8766 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 206) =
-    some keys8766 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 206)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark206 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8766 keys8766 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 205)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark205 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35582, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8766 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 206), keys8766, rep8766⟩
-
-noncomputable def keys8767 : List PatternKey := [⟨7, 59390, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8767 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8767 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 207) =
-    some keys8767 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 207)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark207 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8767 keys8767 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 206)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark206 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35596, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41853, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8767 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 207), keys8767, rep8767⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 207)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark207 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -551,389 +297,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8768 : List PatternKey := [⟨7, 59390, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8768 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove319), (EN.Certificate.SharedKeys.v41836, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8768 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 208) =
-    some keys8768 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 208)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark208 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8768 keys8768 (by decide +kernel)
-
 noncomputable def representative8768 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 208), keys8768, rep8768⟩
-
-noncomputable def keys8769 : List PatternKey := [⟨7, 59390, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8769 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35585, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41842, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove949)]
-
-theorem rep8769 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 209) =
-    some keys8769 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 209)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark209 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8769 keys8769 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 208)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark208 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove319), (EN.Certificate.SharedKeys.v41836, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8769 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 209), keys8769, rep8769⟩
-
-noncomputable def keys8770 : List PatternKey := [⟨7, 59390, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8770 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35598, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8770 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 210) =
-    some keys8770 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 210)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark210 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8770 keys8770 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 209)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark209 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35585, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41842, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove949)] (by checked_rfl)
 
 noncomputable def representative8770 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 210), keys8770, rep8770⟩
-
-noncomputable def keys8771 : List PatternKey := [⟨7, 59390, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8771 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8771 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 211) =
-    some keys8771 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 211)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark211 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8771 keys8771 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 210)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark210 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35598, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8771 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 211), keys8771, rep8771⟩
-
-noncomputable def keys8772 : List PatternKey := [⟨7, 59390, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8772 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove323), (EN.Certificate.SharedKeys.v41841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove950)]
-
-theorem rep8772 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 212) =
-    some keys8772 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 212)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark212 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8772 keys8772 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 211)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark211 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8772 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 212), keys8772, rep8772⟩
-
-noncomputable def keys8773 : List PatternKey := [⟨7, 59390, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8773 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41860, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8773 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 213) =
-    some keys8773 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 213)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark213 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8773 keys8773 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 212)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark212 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove323), (EN.Certificate.SharedKeys.v41841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove950)] (by checked_rfl)
 
 noncomputable def representative8773 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 213), keys8773, rep8773⟩
-
-noncomputable def keys8774 : List PatternKey := [⟨7, 59390, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8774 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35602, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41858, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8774 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 214) =
-    some keys8774 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 214)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark214 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8774 keys8774 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 213)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark213 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41860, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8774 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 214), keys8774, rep8774⟩
-
-noncomputable def keys8775 : List PatternKey := [⟨7, 61115, 0, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8775 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35731, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42337, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8775 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 215) =
-    some keys8775 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 215)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark215 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8775 keys8775 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 214)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark214 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35602, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41858, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8775 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 215), keys8775, rep8775⟩
-
-noncomputable def keys8776 : List PatternKey := [⟨7, 61115, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8776 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35751, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42367, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8776 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 216) =
-    some keys8776 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 216)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark216 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8776 keys8776 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 215)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark215 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35731, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42337, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8776 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 216), keys8776, rep8776⟩
-
-noncomputable def keys8777 : List PatternKey := [⟨7, 61115, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8777 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35747, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42359, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8777 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 217) =
-    some keys8777 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 217)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark217 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8777 keys8777 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 216)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark216 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35751, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42367, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8777 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 217), keys8777, rep8777⟩
-
-noncomputable def keys8778 : List PatternKey := [⟨7, 61115, 0, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8778 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35733, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove347), (EN.Certificate.SharedKeys.v42341, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove974)]
-
-theorem rep8778 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 218) =
-    some keys8778 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 218)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark218 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8778 keys8778 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 217)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark217 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35747, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42359, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8778 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 218), keys8778, rep8778⟩
-
-noncomputable def keys8779 : List PatternKey := [⟨7, 61115, 9, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8779 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35753, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42368, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8779 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 219) =
-    some keys8779 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 219)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark219 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8779 keys8779 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 218)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark218 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35733, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove347), (EN.Certificate.SharedKeys.v42341, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove974)] (by checked_rfl)
 
 noncomputable def representative8779 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 219), keys8779, rep8779⟩
-
-noncomputable def keys8780 : List PatternKey := [⟨7, 61115, 7, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8780 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35749, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove347), (EN.Certificate.SharedKeys.v42361, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove974)]
-
-theorem rep8780 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 220) =
-    some keys8780 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 220)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark220 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8780 keys8780 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 219)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark219 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35753, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42368, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8780 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 220), keys8780, rep8780⟩
-
-noncomputable def keys8781 : List PatternKey := [⟨7, 61115, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8781 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35743, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8781 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 221) =
-    some keys8781 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 221)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark221 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8781 keys8781 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 220)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark220 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35749, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove347), (EN.Certificate.SharedKeys.v42361, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove974)] (by checked_rfl)
 
 noncomputable def representative8781 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 221), keys8781, rep8781⟩
-
-noncomputable def keys8782 : List PatternKey := [⟨7, 61115, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8782 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35738, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42369, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8782 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 222) =
-    some keys8782 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 222)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark222 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8782 keys8782 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 221)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark221 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35743, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8782 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 222), keys8782, rep8782⟩
-
-noncomputable def keys8783 : List PatternKey := [⟨7, 61115, 9, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122746, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8783 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35755, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)]
-
-theorem rep8783 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 223) =
-    some keys8783 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 223)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark223 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 witnesses8783 keys8783 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 222)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark222 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35738, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42369, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8783 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 223), keys8783, rep8783⟩
-
-noncomputable def keys8784 : List PatternKey := [⟨7, 61309, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8784 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36285, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8784 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 224) =
-    some keys8784 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 224)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark224 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8784 keys8784 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 223)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark223 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template241 [(EN.Certificate.SharedKeys.v35755, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove345), (EN.Certificate.SharedKeys.v42373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove973)] (by checked_rfl)
 
 noncomputable def representative8784 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 224), keys8784, rep8784⟩
-
-noncomputable def keys8785 : List PatternKey := [⟨7, 61309, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8785 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36309, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42610, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8785 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 225) =
-    some keys8785 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 225)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark225 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8785 keys8785 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 224)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark224 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36285, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8785 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 225), keys8785, rep8785⟩
-
-noncomputable def keys8786 : List PatternKey := [⟨7, 61309, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8786 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36294, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8786 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 226) =
-    some keys8786 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 226)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark226 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8786 keys8786 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 225)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark225 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36309, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42610, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8786 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 226), keys8786, rep8786⟩
-
-noncomputable def keys8787 : List PatternKey := [⟨7, 61309, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8787 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36302, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42577, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8787 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 227) =
-    some keys8787 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 227)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark227 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8787 keys8787 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 226)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark226 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36294, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8787 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 227), keys8787, rep8787⟩
-
-noncomputable def keys8788 : List PatternKey := [⟨7, 61309, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8788 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36311, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8788 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 228) =
-    some keys8788 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 228)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark228 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8788 keys8788 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 227)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark227 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36302, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42577, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8788 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 228), keys8788, rep8788⟩
-
-noncomputable def keys8789 : List PatternKey := [⟨7, 61309, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8789 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36316, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8789 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 229) =
-    some keys8789 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 229)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark229 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8789 keys8789 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 228)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark228 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36311, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8789 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 229), keys8789, rep8789⟩
-
-noncomputable def keys8790 : List PatternKey := [⟨7, 61309, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8790 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36315, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42613, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8790 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 230) =
-    some keys8790 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 230)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark230 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8790 keys8790 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 229)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark229 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36316, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8790 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 230), keys8790, rep8790⟩
-
-noncomputable def keys8791 : List PatternKey := [⟨7, 61309, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8791 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36313, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42617, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8791 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 231) =
-    some keys8791 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 231)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark231 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8791 keys8791 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 230)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark230 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36315, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42613, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8791 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 231), keys8791, rep8791⟩
-
-noncomputable def keys8792 : List PatternKey := [⟨7, 61309, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8792 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36312, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42615, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8792 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 232) =
-    some keys8792 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 232)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark232 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8792 keys8792 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 231)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark231 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36313, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42617, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8792 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 232), keys8792, rep8792⟩
-
-noncomputable def keys8793 : List PatternKey := [⟨7, 61309, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8793 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36318, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42619, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)]
-
-theorem rep8793 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 233) =
-    some keys8793 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 233)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark233 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 witnesses8793 keys8793 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 232)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark232 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36312, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42615, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8793 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 233), keys8793, rep8793⟩
-
-noncomputable def keys8794 : List PatternKey := [⟨7, 61309, 6, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8794 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36323, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8794 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 234) =
-    some keys8794 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 234)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark234 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8794 keys8794 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 233)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark233 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template242 [(EN.Certificate.SharedKeys.v36318, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove349), (EN.Certificate.SharedKeys.v42619, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove975)] (by checked_rfl)
 
 noncomputable def representative8794 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 234), keys8794, rep8794⟩
-
-noncomputable def keys8795 : List PatternKey := [⟨7, 61309, 13, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8795 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36339, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42644, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8795 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 235) =
-    some keys8795 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 235)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark235 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8795 keys8795 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 234)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark234 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36323, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8795 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 235), keys8795, rep8795⟩
-
-noncomputable def keys8796 : List PatternKey := [⟨7, 61309, 11, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8796 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36337, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42638, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8796 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 236) =
-    some keys8796 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 236)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark236 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8796 keys8796 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 235)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark235 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36339, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42644, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8796 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 236), keys8796, rep8796⟩
-
-noncomputable def keys8797 : List PatternKey := [⟨7, 61309, 0, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8797 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36290, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42568, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8797 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 237) =
-    some keys8797 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 237)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark237 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8797 keys8797 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 236)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark236 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36337, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42638, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8797 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 237), keys8797, rep8797⟩
-
-noncomputable def keys8798 : List PatternKey := [⟨7, 61309, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8798 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36316, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8798 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 238) =
-    some keys8798 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 238)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark238 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8798 keys8798 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 237)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark237 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36290, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42568, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8798 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 238), keys8798, rep8798⟩
-
-noncomputable def keys8799 : List PatternKey := [⟨7, 61309, 2, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8799 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36299, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42604, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8799 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 239) =
-    some keys8799 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 239)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark239 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8799 keys8799 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 238)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark238 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36316, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8799 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 239), keys8799, rep8799⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 239)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part009.mark239 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36299, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42604, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -950,389 +440,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8800 : List PatternKey := [⟨7, 61309, 3, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8800 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36307, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42581, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8800 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 240) =
-    some keys8800 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 240)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark240 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8800 keys8800 (by decide +kernel)
-
 noncomputable def representative8800 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 240), keys8800, rep8800⟩
-
-noncomputable def keys8801 : List PatternKey := [⟨7, 61309, 9, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 10, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8801 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36333, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42647, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8801 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 241) =
-    some keys8801 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 241)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark241 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8801 keys8801 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 240)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark240 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36307, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42581, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8801 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 241), keys8801, rep8801⟩
-
-noncomputable def keys8802 : List PatternKey := [⟨7, 61309, 8, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 10, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8802 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36328, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42645, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8802 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 242) =
-    some keys8802 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 242)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark242 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8802 keys8802 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 241)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark241 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36333, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42647, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8802 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 242), keys8802, rep8802⟩
-
-noncomputable def keys8803 : List PatternKey := [⟨7, 61309, 13, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122750, 10, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8803 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36341, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42649, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)]
-
-theorem rep8803 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 243) =
-    some keys8803 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 243)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark243 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 witnesses8803 keys8803 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 242)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark242 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36328, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42645, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8803 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 243), keys8803, rep8803⟩
-
-noncomputable def keys8804 : List PatternKey := [⟨7, 61438, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8804 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42789, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove986)]
-
-theorem rep8804 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 244) =
-    some keys8804 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 244)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark244 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8804 keys8804 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 243)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark243 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template243 [(EN.Certificate.SharedKeys.v36341, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove356), (EN.Certificate.SharedKeys.v42649, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove985)] (by checked_rfl)
 
 noncomputable def representative8804 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 244), keys8804, rep8804⟩
-
-noncomputable def keys8805 : List PatternKey := [⟨7, 61438, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8805 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42807, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8805 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 245) =
-    some keys8805 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 245)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark245 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8805 keys8805 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 244)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark244 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42789, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove986)] (by checked_rfl)
 
 noncomputable def representative8805 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 245), keys8805, rep8805⟩
-
-noncomputable def keys8806 : List PatternKey := [⟨7, 61438, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8806 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36608, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42808, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove986)]
-
-theorem rep8806 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 246) =
-    some keys8806 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 246)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark246 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8806 keys8806 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 245)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark245 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36614, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42807, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8806 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 246), keys8806, rep8806⟩
-
-noncomputable def keys8807 : List PatternKey := [⟨7, 61438, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8807 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42788, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8807 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 247) =
-    some keys8807 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 247)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark247 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8807 keys8807 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 246)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark246 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36608, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42808, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove986)] (by checked_rfl)
 
 noncomputable def representative8807 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 247), keys8807, rep8807⟩
-
-noncomputable def keys8808 : List PatternKey := [⟨7, 61438, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8808 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36594, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42794, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove988)]
-
-theorem rep8808 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 248) =
-    some keys8808 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 248)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark248 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8808 keys8808 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 247)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark247 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42788, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8808 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 248), keys8808, rep8808⟩
-
-noncomputable def keys8809 : List PatternKey := [⟨7, 61438, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8809 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36616, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42809, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8809 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 249) =
-    some keys8809 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 249)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark249 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8809 keys8809 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 248)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark248 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36594, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42794, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove988)] (by checked_rfl)
 
 noncomputable def representative8809 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 249), keys8809, rep8809⟩
-
-noncomputable def keys8810 : List PatternKey := [⟨7, 61438, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8810 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36610, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42810, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8810 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 250) =
-    some keys8810 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 250)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark250 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8810 keys8810 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 249)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark249 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36616, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42809, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8810 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 250), keys8810, rep8810⟩
-
-noncomputable def keys8811 : List PatternKey := [⟨7, 61438, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8811 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36603, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42793, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove989)]
-
-theorem rep8811 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 251) =
-    some keys8811 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 251)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark251 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8811 keys8811 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 250)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark250 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36610, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42810, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8811 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 251), keys8811, rep8811⟩
-
-noncomputable def keys8812 : List PatternKey := [⟨7, 61438, 4, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8812 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36619, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42815, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8812 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 252) =
-    some keys8812 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 252)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark252 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8812 keys8812 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 251)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark251 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36603, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove360), (EN.Certificate.SharedKeys.v42793, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove989)] (by checked_rfl)
 
 noncomputable def representative8812 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 252), keys8812, rep8812⟩
-
-noncomputable def keys8813 : List PatternKey := [⟨7, 61438, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8813 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36618, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42811, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8813 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 253) =
-    some keys8813 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 253)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark253 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8813 keys8813 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 252)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark252 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36619, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42815, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8813 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 253), keys8813, rep8813⟩
-
-noncomputable def keys8814 : List PatternKey := [⟨7, 61438, 4, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 122878, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8814 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v36621, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42813, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)]
-
-theorem rep8814 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 254) =
-    some keys8814 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 254)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark254 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 witnesses8814 keys8814 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 253)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark253 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36618, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42811, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8814 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 254), keys8814, rep8814⟩
-
-noncomputable def keys8815 : List PatternKey := [⟨7, 114490, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8815 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40380, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43068, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)]
-
-theorem rep8815 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 255) =
-    some keys8815 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 255)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark255 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8815 keys8815 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 254)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark254 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template244 [(EN.Certificate.SharedKeys.v36621, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove358), (EN.Certificate.SharedKeys.v42813, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove987)] (by checked_rfl)
 
 noncomputable def representative8815 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 255), keys8815, rep8815⟩
-
-noncomputable def keys8816 : List PatternKey := [⟨7, 114490, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8816 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43076, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)]
-
-theorem rep8816 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 256) =
-    some keys8816 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 256)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark256 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8816 keys8816 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 255)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark255 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40380, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43068, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)] (by checked_rfl)
 
 noncomputable def representative8816 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 256), keys8816, rep8816⟩
-
-noncomputable def keys8817 : List PatternKey := [⟨7, 114490, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8817 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40376, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43078, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)]
-
-theorem rep8817 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 257) =
-    some keys8817 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 257)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark257 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8817 keys8817 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 256)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark256 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40373, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43076, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)] (by checked_rfl)
 
 noncomputable def representative8817 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 257), keys8817, rep8817⟩
-
-noncomputable def keys8818 : List PatternKey := [⟨7, 114490, 3, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8818 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40381, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43071, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1061)]
-
-theorem rep8818 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 258) =
-    some keys8818 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 258)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark258 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8818 keys8818 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 257)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark257 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40376, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43078, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)] (by checked_rfl)
 
 noncomputable def representative8818 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 258), keys8818, rep8818⟩
-
-noncomputable def keys8819 : List PatternKey := [⟨7, 114490, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8819 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40374, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43077, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)]
-
-theorem rep8819 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 259) =
-    some keys8819 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 259)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark259 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8819 keys8819 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 258)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark258 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40381, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43071, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1061)] (by checked_rfl)
 
 noncomputable def representative8819 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 259), keys8819, rep8819⟩
-
-noncomputable def keys8820 : List PatternKey := [⟨7, 114490, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8820 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43080, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)]
-
-theorem rep8820 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 260) =
-    some keys8820 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 260)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark260 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8820 keys8820 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 259)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark259 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40374, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43077, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)] (by checked_rfl)
 
 noncomputable def representative8820 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 260), keys8820, rep8820⟩
-
-noncomputable def keys8821 : List PatternKey := [⟨7, 114490, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8821 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40366, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43068, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)]
-
-theorem rep8821 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 261) =
-    some keys8821 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 261)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark261 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8821 keys8821 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 260)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark260 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43080, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)] (by checked_rfl)
 
 noncomputable def representative8821 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 261), keys8821, rep8821⟩
-
-noncomputable def keys8822 : List PatternKey := [⟨7, 114490, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8822 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40375, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43078, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)]
-
-theorem rep8822 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 262) =
-    some keys8822 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 262)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark262 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8822 keys8822 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 261)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark261 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40366, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43068, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)] (by checked_rfl)
 
 noncomputable def representative8822 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 262), keys8822, rep8822⟩
-
-noncomputable def keys8823 : List PatternKey := [⟨7, 114490, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128956, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8823 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v40378, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43081, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)]
-
-theorem rep8823 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 263) =
-    some keys8823 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 263)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark263 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 witnesses8823 keys8823 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 262)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark262 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40375, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43078, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1063)] (by checked_rfl)
 
 noncomputable def representative8823 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 263), keys8823, rep8823⟩
-
-noncomputable def keys8824 : List PatternKey := [⟨7, 120702, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8824 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41639, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43139, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8824 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 264) =
-    some keys8824 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 264)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark264 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8824 keys8824 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 263)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part010.mark263 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template245 [(EN.Certificate.SharedKeys.v40378, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove447), (EN.Certificate.SharedKeys.v43081, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1059)] (by checked_rfl)
 
 noncomputable def representative8824 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 264), keys8824, rep8824⟩
-
-noncomputable def keys8825 : List PatternKey := [⟨7, 120702, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8825 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41662, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8825 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 265) =
-    some keys8825 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 265)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark265 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8825 keys8825 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 264)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark264 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41639, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43139, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8825 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 265), keys8825, rep8825⟩
-
-noncomputable def keys8826 : List PatternKey := [⟨7, 120702, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8826 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41663, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8826 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 266) =
-    some keys8826 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 266)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark266 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8826 keys8826 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 265)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark265 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41662, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8826 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 266), keys8826, rep8826⟩
-
-noncomputable def keys8827 : List PatternKey := [⟨7, 120702, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8827 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41651, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43130, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8827 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 267) =
-    some keys8827 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 267)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark267 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8827 keys8827 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 266)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark266 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41663, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8827 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 267), keys8827, rep8827⟩
-
-noncomputable def keys8828 : List PatternKey := [⟨7, 120702, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8828 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41665, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43150, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8828 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 268) =
-    some keys8828 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 268)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark268 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8828 keys8828 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 267)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark267 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41651, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43130, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8828 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 268), keys8828, rep8828⟩
-
-noncomputable def keys8829 : List PatternKey := [⟨7, 120702, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8829 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41666, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8829 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 269) =
-    some keys8829 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 269)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark269 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8829 keys8829 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 268)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark268 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41665, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43150, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8829 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 269), keys8829, rep8829⟩
-
-noncomputable def keys8830 : List PatternKey := [⟨7, 120702, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8830 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41667, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43153, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8830 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 270) =
-    some keys8830 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 270)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark270 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8830 keys8830 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 269)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark269 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41666, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8830 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 270), keys8830, rep8830⟩
-
-noncomputable def keys8831 : List PatternKey := [⟨7, 120702, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8831 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41669, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43157, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8831 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 271) =
-    some keys8831 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 271)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark271 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8831 keys8831 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 270)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark270 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41667, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43153, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8831 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 271), keys8831, rep8831⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 271)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark271 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41669, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43157, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -1349,389 +583,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8832 : List PatternKey := [⟨7, 120702, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8832 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41671, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43154, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8832 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 272) =
-    some keys8832 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 272)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark272 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8832 keys8832 (by decide +kernel)
-
 noncomputable def representative8832 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 272), keys8832, rep8832⟩
-
-noncomputable def keys8833 : List PatternKey := [⟨7, 120702, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8833 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41672, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43156, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)]
-
-theorem rep8833 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 273) =
-    some keys8833 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 273)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark273 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 witnesses8833 keys8833 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 272)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark272 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41671, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43154, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8833 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 273), keys8833, rep8833⟩
-
-noncomputable def keys8834 : List PatternKey := [⟨7, 120702, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8834 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41693, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43167, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8834 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 274) =
-    some keys8834 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 274)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark274 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8834 keys8834 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 273)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark273 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template246 [(EN.Certificate.SharedKeys.v41672, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove449), (EN.Certificate.SharedKeys.v43156, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1065)] (by checked_rfl)
 
 noncomputable def representative8834 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 274), keys8834, rep8834⟩
-
-noncomputable def keys8835 : List PatternKey := [⟨7, 120702, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8835 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41700, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43172, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8835 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 275) =
-    some keys8835 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 275)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark275 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8835 keys8835 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 274)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark274 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41693, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43167, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8835 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 275), keys8835, rep8835⟩
-
-noncomputable def keys8836 : List PatternKey := [⟨7, 120702, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 8, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8836 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41701, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43174, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8836 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 276) =
-    some keys8836 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 276)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark276 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8836 keys8836 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 275)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark275 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41700, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43172, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8836 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 276), keys8836, rep8836⟩
-
-noncomputable def keys8837 : List PatternKey := [⟨7, 120702, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8837 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41643, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43142, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8837 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 277) =
-    some keys8837 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 277)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark277 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8837 keys8837 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 276)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark276 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41701, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43174, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8837 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 277), keys8837, rep8837⟩
-
-noncomputable def keys8838 : List PatternKey := [⟨7, 120702, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8838 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41666, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8838 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 278) =
-    some keys8838 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 278)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark278 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8838 keys8838 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 277)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark277 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41643, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43142, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8838 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 278), keys8838, rep8838⟩
-
-noncomputable def keys8839 : List PatternKey := [⟨7, 120702, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8839 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41676, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43161, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8839 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 279) =
-    some keys8839 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 279)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark279 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8839 keys8839 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 278)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark278 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41666, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8839 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 279), keys8839, rep8839⟩
-
-noncomputable def keys8840 : List PatternKey := [⟨7, 120702, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8840 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41655, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43133, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8840 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 280) =
-    some keys8840 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 280)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark280 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8840 keys8840 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 279)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark279 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41676, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43161, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8840 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 280), keys8840, rep8840⟩
-
-noncomputable def keys8841 : List PatternKey := [⟨7, 120702, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8841 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41703, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43178, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8841 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 281) =
-    some keys8841 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 281)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark281 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8841 keys8841 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 280)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark280 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41655, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43133, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8841 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 281), keys8841, rep8841⟩
-
-noncomputable def keys8842 : List PatternKey := [⟨7, 120702, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8842 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41705, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43175, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8842 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 282) =
-    some keys8842 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 282)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark282 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8842 keys8842 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 281)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark281 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41703, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43178, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8842 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 282), keys8842, rep8842⟩
-
-noncomputable def keys8843 : List PatternKey := [⟨7, 120702, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 128958, 8, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8843 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41706, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43177, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)]
-
-theorem rep8843 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 283) =
-    some keys8843 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 283)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark283 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 witnesses8843 keys8843 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 282)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark282 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41705, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43175, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8843 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 283), keys8843, rep8843⟩
-
-noncomputable def keys8844 : List PatternKey := [⟨7, 120830, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8844 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41835, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43281, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8844 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 284) =
-    some keys8844 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 284)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark284 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8844 keys8844 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 283)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark283 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template247 [(EN.Certificate.SharedKeys.v41706, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove455), (EN.Certificate.SharedKeys.v43177, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1075)] (by checked_rfl)
 
 noncomputable def representative8844 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 284), keys8844, rep8844⟩
-
-noncomputable def keys8845 : List PatternKey := [⟨7, 120830, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8845 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41847, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43289, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8845 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 285) =
-    some keys8845 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 285)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark285 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8845 keys8845 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 284)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark284 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41835, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43281, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8845 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 285), keys8845, rep8845⟩
-
-noncomputable def keys8846 : List PatternKey := [⟨7, 120830, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8846 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41848, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43291, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8846 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 286) =
-    some keys8846 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 286)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark286 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8846 keys8846 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 285)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark285 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41847, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43289, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8846 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 286), keys8846, rep8846⟩
-
-noncomputable def keys8847 : List PatternKey := [⟨7, 120830, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8847 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41835, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43271, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8847 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 287) =
-    some keys8847 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 287)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark287 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8847 keys8847 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 286)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark286 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41848, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43291, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8847 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 287), keys8847, rep8847⟩
-
-noncomputable def keys8848 : List PatternKey := [⟨7, 120830, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8848 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41840, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove458), (EN.Certificate.SharedKeys.v43284, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1079)]
-
-theorem rep8848 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 288) =
-    some keys8848 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 288)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark288 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8848 keys8848 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 287)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part011.mark287 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41835, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43271, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8848 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 288), keys8848, rep8848⟩
-
-noncomputable def keys8849 : List PatternKey := [⟨7, 120830, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8849 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41849, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43292, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8849 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 289) =
-    some keys8849 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 289)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark289 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8849 keys8849 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 288)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark288 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41840, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove458), (EN.Certificate.SharedKeys.v43284, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1079)] (by checked_rfl)
 
 noncomputable def representative8849 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 289), keys8849, rep8849⟩
-
-noncomputable def keys8850 : List PatternKey := [⟨7, 120830, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8850 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41850, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43294, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8850 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 290) =
-    some keys8850 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 290)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark290 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8850 keys8850 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 289)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark289 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41849, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43292, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8850 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 290), keys8850, rep8850⟩
-
-noncomputable def keys8851 : List PatternKey := [⟨7, 120830, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8851 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41840, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove459), (EN.Certificate.SharedKeys.v43275, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1079)]
-
-theorem rep8851 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 291) =
-    some keys8851 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 291)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark291 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8851 keys8851 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 290)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark290 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41850, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43294, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8851 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 291), keys8851, rep8851⟩
-
-noncomputable def keys8852 : List PatternKey := [⟨7, 120830, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8852 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41851, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43298, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8852 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 292) =
-    some keys8852 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 292)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark292 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8852 keys8852 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 291)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark291 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41840, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove459), (EN.Certificate.SharedKeys.v43275, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1079)] (by checked_rfl)
 
 noncomputable def representative8852 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 292), keys8852, rep8852⟩
-
-noncomputable def keys8853 : List PatternKey := [⟨7, 120830, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8853 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41851, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43295, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8853 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 293) =
-    some keys8853 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 293)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark293 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8853 keys8853 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 292)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark292 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41851, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove456), (EN.Certificate.SharedKeys.v43298, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8853 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 293), keys8853, rep8853⟩
-
-noncomputable def keys8854 : List PatternKey := [⟨7, 120830, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 129022, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8854 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v41852, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43297, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)]
-
-theorem rep8854 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 294) =
-    some keys8854 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 294)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark294 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 witnesses8854 keys8854 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 293)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark293 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41851, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43295, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8854 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 294), keys8854, rep8854⟩
-
-noncomputable def keys8855 : List PatternKey := [⟨7, 122746, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8855 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42335, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43368, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8855 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 295) =
-    some keys8855 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 295)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark295 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8855 keys8855 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 294)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark294 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template248 [(EN.Certificate.SharedKeys.v41852, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove457), (EN.Certificate.SharedKeys.v43297, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1077)] (by checked_rfl)
 
 noncomputable def representative8855 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 295), keys8855, rep8855⟩
-
-noncomputable def keys8856 : List PatternKey := [⟨7, 122746, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8856 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42347, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43374, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8856 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 296) =
-    some keys8856 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 296)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark296 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8856 keys8856 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 295)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark295 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42335, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43368, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8856 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 296), keys8856, rep8856⟩
-
-noncomputable def keys8857 : List PatternKey := [⟨7, 122746, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8857 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42348, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43376, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8857 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 297) =
-    some keys8857 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 297)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark297 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8857 keys8857 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 296)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark296 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42347, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43374, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8857 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 297), keys8857, rep8857⟩
-
-noncomputable def keys8858 : List PatternKey := [⟨7, 122746, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8858 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42339, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove488), (EN.Certificate.SharedKeys.v43371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1128)]
-
-theorem rep8858 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 298) =
-    some keys8858 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 298)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark298 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8858 keys8858 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 297)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark297 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42348, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43376, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8858 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 298), keys8858, rep8858⟩
-
-noncomputable def keys8859 : List PatternKey := [⟨7, 122746, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8859 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42350, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8859 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 299) =
-    some keys8859 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 299)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark299 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8859 keys8859 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 298)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark298 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42339, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove488), (EN.Certificate.SharedKeys.v43371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1128)] (by checked_rfl)
 
 noncomputable def representative8859 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 299), keys8859, rep8859⟩
-
-noncomputable def keys8860 : List PatternKey := [⟨7, 122746, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8860 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42351, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43379, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8860 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 300) =
-    some keys8860 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 300)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark300 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8860 keys8860 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 299)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark299 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42350, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8860 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 300), keys8860, rep8860⟩
-
-noncomputable def keys8861 : List PatternKey := [⟨7, 122746, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8861 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43380, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)]
-
-theorem rep8861 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 301) =
-    some keys8861 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 301)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark301 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8861 keys8861 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 300)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark300 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42351, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43379, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8861 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 301), keys8861, rep8861⟩
-
-noncomputable def keys8862 : List PatternKey := [⟨7, 122746, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8862 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42353, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1130)]
-
-theorem rep8862 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 302) =
-    some keys8862 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 302)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark302 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8862 keys8862 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 301)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark301 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43380, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1124)] (by checked_rfl)
 
 noncomputable def representative8862 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 302), keys8862, rep8862⟩
-
-noncomputable def keys8863 : List PatternKey := [⟨7, 122746, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8863 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1126)]
-
-theorem rep8863 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 303) =
-    some keys8863 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 303)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark303 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8863 keys8863 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 302)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark302 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42353, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43371, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1130)] (by checked_rfl)
 
 noncomputable def representative8863 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 303), keys8863, rep8863⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 303)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark303 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1126)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -1748,389 +726,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8864 : List PatternKey := [⟨7, 122746, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131004, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8864 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43379, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1126)]
-
-theorem rep8864 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 304) =
-    some keys8864 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 304)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark304 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 witnesses8864 keys8864 (by decide +kernel)
-
 noncomputable def representative8864 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 304), keys8864, rep8864⟩
-
-noncomputable def keys8865 : List PatternKey := [⟨7, 122750, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8865 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42562, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8865 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 305) =
-    some keys8865 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 305)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark305 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8865 keys8865 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 304)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark304 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template249 [(EN.Certificate.SharedKeys.v42357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove487), (EN.Certificate.SharedKeys.v43379, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1126)] (by checked_rfl)
 
 noncomputable def representative8865 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 305), keys8865, rep8865⟩
-
-noncomputable def keys8866 : List PatternKey := [⟨7, 122750, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8866 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42587, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43405, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8866 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 306) =
-    some keys8866 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 306)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark306 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8866 keys8866 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 305)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark305 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42562, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8866 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 306), keys8866, rep8866⟩
-
-noncomputable def keys8867 : List PatternKey := [⟨7, 122750, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8867 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42588, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43407, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8867 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 307) =
-    some keys8867 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 307)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark307 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8867 keys8867 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 306)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark306 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42587, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43405, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8867 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 307), keys8867, rep8867⟩
-
-noncomputable def keys8868 : List PatternKey := [⟨7, 122750, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8868 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42575, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43389, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8868 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 308) =
-    some keys8868 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 308)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark308 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8868 keys8868 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 307)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark307 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42588, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43407, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8868 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 308), keys8868, rep8868⟩
-
-noncomputable def keys8869 : List PatternKey := [⟨7, 122750, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8869 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43411, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8869 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 309) =
-    some keys8869 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 309)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark309 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8869 keys8869 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 308)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark308 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42575, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43389, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8869 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 309), keys8869, rep8869⟩
-
-noncomputable def keys8870 : List PatternKey := [⟨7, 122750, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8870 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8870 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 310) =
-    some keys8870 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 310)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark310 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8870 keys8870 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 309)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark309 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43411, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8870 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 310), keys8870, rep8870⟩
-
-noncomputable def keys8871 : List PatternKey := [⟨7, 122750, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8871 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42592, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43414, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8871 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 311) =
-    some keys8871 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 311)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark311 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8871 keys8871 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 310)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark310 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8871 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 311), keys8871, rep8871⟩
-
-noncomputable def keys8872 : List PatternKey := [⟨7, 122750, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8872 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42595, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43415, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8872 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 312) =
-    some keys8872 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 312)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark312 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8872 keys8872 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 311)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part012.mark311 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42592, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43414, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8872 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 312), keys8872, rep8872⟩
-
-noncomputable def keys8873 : List PatternKey := [⟨7, 122750, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8873 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42594, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43399, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1134)]
-
-theorem rep8873 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 313) =
-    some keys8873 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 313)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark313 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8873 keys8873 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 312)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark312 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42595, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43415, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8873 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 313), keys8873, rep8873⟩
-
-noncomputable def keys8874 : List PatternKey := [⟨7, 122750, 3, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8874 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42597, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43408, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8874 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 314) =
-    some keys8874 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 314)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark314 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8874 keys8874 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 313)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark313 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42594, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43399, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1134)] (by checked_rfl)
 
 noncomputable def representative8874 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 314), keys8874, rep8874⟩
-
-noncomputable def keys8875 : List PatternKey := [⟨7, 122750, 3, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8875 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42598, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43410, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)]
-
-theorem rep8875 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 315) =
-    some keys8875 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 315)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark315 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 witnesses8875 keys8875 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 314)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark314 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42597, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43408, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8875 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 315), keys8875, rep8875⟩
-
-noncomputable def keys8876 : List PatternKey := [⟨7, 122750, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8876 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42621, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43424, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8876 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 316) =
-    some keys8876 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 316)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark316 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8876 keys8876 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 315)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark315 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template250 [(EN.Certificate.SharedKeys.v42598, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove489), (EN.Certificate.SharedKeys.v43410, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1132)] (by checked_rfl)
 
 noncomputable def representative8876 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 316), keys8876, rep8876⟩
-
-noncomputable def keys8877 : List PatternKey := [⟨7, 122750, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8877 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42629, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43427, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8877 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 317) =
-    some keys8877 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 317)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark317 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8877 keys8877 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 316)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark316 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42621, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43424, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8877 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 317), keys8877, rep8877⟩
-
-noncomputable def keys8878 : List PatternKey := [⟨7, 122750, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 12, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8878 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42630, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43429, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8878 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 318) =
-    some keys8878 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 318)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark318 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8878 keys8878 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 317)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark317 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42629, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43427, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8878 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 318), keys8878, rep8878⟩
-
-noncomputable def keys8879 : List PatternKey := [⟨7, 122750, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8879 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42566, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43402, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8879 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 319) =
-    some keys8879 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 319)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark319 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8879 keys8879 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 318)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark318 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42630, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43429, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8879 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 319), keys8879, rep8879⟩
-
-noncomputable def keys8880 : List PatternKey := [⟨7, 122750, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8880 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8880 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 320) =
-    some keys8880 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 320)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark320 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8880 keys8880 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 319)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark319 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42566, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43402, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8880 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 320), keys8880, rep8880⟩
-
-noncomputable def keys8881 : List PatternKey := [⟨7, 122750, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8881 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42602, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43420, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8881 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 321) =
-    some keys8881 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 321)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark321 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8881 keys8881 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 320)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark320 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8881 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 321), keys8881, rep8881⟩
-
-noncomputable def keys8882 : List PatternKey := [⟨7, 122750, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8882 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42579, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43392, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8882 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 322) =
-    some keys8882 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 322)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark322 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8882 keys8882 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 321)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark321 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42602, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43420, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8882 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 322), keys8882, rep8882⟩
-
-noncomputable def keys8883 : List PatternKey := [⟨7, 122750, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 12, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8883 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42633, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43430, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)]
-
-theorem rep8883 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 323) =
-    some keys8883 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 323)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark323 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8883 keys8883 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 322)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark322 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42579, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43392, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8883 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 323), keys8883, rep8883⟩
-
-noncomputable def keys8884 : List PatternKey := [⟨7, 122750, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8884 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42632, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43402, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)]
-
-theorem rep8884 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 324) =
-    some keys8884 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 324)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark324 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8884 keys8884 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 323)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark323 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42633, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43430, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1142)] (by checked_rfl)
 
 noncomputable def representative8884 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 324), keys8884, rep8884⟩
-
-noncomputable def keys8885 : List PatternKey := [⟨7, 122750, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8885 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42635, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)]
-
-theorem rep8885 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 325) =
-    some keys8885 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 325)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark325 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8885 keys8885 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 324)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark324 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42632, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43402, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)] (by checked_rfl)
 
 noncomputable def representative8885 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 325), keys8885, rep8885⟩
-
-noncomputable def keys8886 : List PatternKey := [⟨7, 122750, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131005, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8886 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42636, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43420, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)]
-
-theorem rep8886 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 326) =
-    some keys8886 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 326)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark326 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 witnesses8886 keys8886 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 325)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark325 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42635, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43412, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)] (by checked_rfl)
 
 noncomputable def representative8886 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 326), keys8886, rep8886⟩
-
-noncomputable def keys8887 : List PatternKey := [⟨7, 122878, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8887 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42787, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43470, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8887 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 327) =
-    some keys8887 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 327)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark327 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8887 keys8887 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 326)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark326 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template251 [(EN.Certificate.SharedKeys.v42636, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove497), (EN.Certificate.SharedKeys.v43420, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1144)] (by checked_rfl)
 
 noncomputable def representative8887 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 327), keys8887, rep8887⟩
-
-noncomputable def keys8888 : List PatternKey := [⟨7, 122878, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8888 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42800, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43476, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8888 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 328) =
-    some keys8888 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 328)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark328 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8888 keys8888 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 327)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark327 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42787, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43470, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8888 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 328), keys8888, rep8888⟩
-
-noncomputable def keys8889 : List PatternKey := [⟨7, 122878, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 8, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8889 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42801, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43478, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8889 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 329) =
-    some keys8889 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 329)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark329 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8889 keys8889 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 328)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark328 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42800, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43476, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8889 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 329), keys8889, rep8889⟩
-
-noncomputable def keys8890 : List PatternKey := [⟨7, 122878, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8890 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42787, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43442, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8890 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 330) =
-    some keys8890 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 330)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark330 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8890 keys8890 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 329)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark329 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42801, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43478, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8890 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 330), keys8890, rep8890⟩
-
-noncomputable def keys8891 : List PatternKey := [⟨7, 122878, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8891 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42792, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove500), (EN.Certificate.SharedKeys.v43473, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1148)]
-
-theorem rep8891 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 331) =
-    some keys8891 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 331)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark331 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8891 keys8891 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 330)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark330 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42787, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43442, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8891 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 331), keys8891, rep8891⟩
-
-noncomputable def keys8892 : List PatternKey := [⟨7, 122878, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8892 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42802, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43479, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8892 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 332) =
-    some keys8892 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 332)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark332 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8892 keys8892 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 331)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark331 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42792, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove500), (EN.Certificate.SharedKeys.v43473, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1148)] (by checked_rfl)
 
 noncomputable def representative8892 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 332), keys8892, rep8892⟩
-
-noncomputable def keys8893 : List PatternKey := [⟨7, 122878, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 8, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8893 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42803, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43481, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8893 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 333) =
-    some keys8893 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 333)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark333 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8893 keys8893 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 332)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark332 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42802, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43479, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8893 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 333), keys8893, rep8893⟩
-
-noncomputable def keys8894 : List PatternKey := [⟨7, 122878, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8894 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42792, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove501), (EN.Certificate.SharedKeys.v43445, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1148)]
-
-theorem rep8894 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 334) =
-    some keys8894 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 334)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark334 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8894 keys8894 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 333)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark333 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42803, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43481, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8894 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 334), keys8894, rep8894⟩
-
-noncomputable def keys8895 : List PatternKey := [⟨7, 122878, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8895 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42805, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43482, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8895 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 335) =
-    some keys8895 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 335)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark335 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8895 keys8895 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 334)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark334 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42792, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove501), (EN.Certificate.SharedKeys.v43445, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1148)] (by checked_rfl)
 
 noncomputable def representative8895 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 335), keys8895, rep8895⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 335)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part013.mark335 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42805, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43482, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -2147,389 +869,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8896 : List PatternKey := [⟨7, 122878, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8896 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42804, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43452, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8896 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 336) =
-    some keys8896 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 336)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark336 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8896 keys8896 (by decide +kernel)
-
 noncomputable def representative8896 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 336), keys8896, rep8896⟩
-
-noncomputable def keys8897 : List PatternKey := [⟨7, 122878, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8897 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42805, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43459, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8897 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 337) =
-    some keys8897 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 337)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark337 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8897 keys8897 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 336)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark336 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42804, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove498), (EN.Certificate.SharedKeys.v43452, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8897 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 337), keys8897, rep8897⟩
-
-noncomputable def keys8898 : List PatternKey := [⟨7, 122878, 3, 14, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 131007, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8898 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v42806, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43466, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)]
-
-theorem rep8898 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 80, blockIndex 338) =
-    some keys8898 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 80) (blockIndex 338)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark338 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 witnesses8898 keys8898 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 337)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark337 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42805, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43459, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8898 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 80, blockIndex 338), keys8898, rep8898⟩
-
-noncomputable def keys8899 : List PatternKey := [⟨7, 16382, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8899 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21492, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)]
-
-theorem rep8899 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 81) =
-    some keys8899 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 81)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8899 keys8899 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 80) (blockIndex 338)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark80 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part014.mark338 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template252 [(EN.Certificate.SharedKeys.v42806, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0003.maskMove499), (EN.Certificate.SharedKeys.v43466, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0008.maskMove1146)] (by checked_rfl)
 
 noncomputable def representative8899 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 81), keys8899, rep8899⟩
-
-noncomputable def keys8900 : List PatternKey := [⟨7, 16382, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8900 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21486, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove175), (EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove789)]
-
-theorem rep8900 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 82) =
-    some keys8900 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 82)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark82 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8900 keys8900 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 81)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21492, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)] (by checked_rfl)
 
 noncomputable def representative8900 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 82), keys8900, rep8900⟩
-
-noncomputable def keys8901 : List PatternKey := [⟨7, 16382, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8901 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21493, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34624, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)]
-
-theorem rep8901 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 85) =
-    some keys8901 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 85)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark85 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8901 keys8901 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 82)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark82 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21486, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove175), (EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove789)] (by checked_rfl)
 
 noncomputable def representative8901 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 85), keys8901, rep8901⟩
-
-noncomputable def keys8902 : List PatternKey := [⟨7, 16382, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8902 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21489, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove178), (EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove790)]
-
-theorem rep8902 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 86) =
-    some keys8902 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 86)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark86 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8902 keys8902 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 85)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark85 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21493, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34624, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)] (by checked_rfl)
 
 noncomputable def representative8902 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 86), keys8902, rep8902⟩
-
-noncomputable def keys8903 : List PatternKey := [⟨7, 16382, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 5, 13, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8903 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21494, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34626, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)]
-
-theorem rep8903 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 87) =
-    some keys8903 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 87)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark87 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8903 keys8903 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 86)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark86 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21489, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove178), (EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove790)] (by checked_rfl)
 
 noncomputable def representative8903 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 87), keys8903, rep8903⟩
-
-noncomputable def keys8904 : List PatternKey := [⟨7, 16382, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 49150, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8904 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v21494, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove175), (EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove789)]
-
-theorem rep8904 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 88) =
-    some keys8904 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 88)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark88 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 witnesses8904 keys8904 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 87)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark87 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21494, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove172), (EN.Certificate.SharedKeys.v34626, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove788)] (by checked_rfl)
 
 noncomputable def representative8904 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 88), keys8904, rep8904⟩
-
-noncomputable def keys8905 : List PatternKey := [⟨7, 45054, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8905 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30258, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37826, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)]
-
-theorem rep8905 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 124) =
-    some keys8905 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 124)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark124 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8905 keys8905 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 88)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark88 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template230 [(EN.Certificate.SharedKeys.v21494, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove175), (EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove789)] (by checked_rfl)
 
 noncomputable def representative8905 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 124), keys8905, rep8905⟩
-
-noncomputable def keys8906 : List PatternKey := [⟨7, 45054, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8906 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30251, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37819, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove823)]
-
-theorem rep8906 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 125) =
-    some keys8906 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 125)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark125 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8906 keys8906 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 124)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark124 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30258, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37826, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)] (by checked_rfl)
 
 noncomputable def representative8906 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 125), keys8906, rep8906⟩
-
-noncomputable def keys8907 : List PatternKey := [⟨7, 45054, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8907 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30259, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37827, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)]
-
-theorem rep8907 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 128) =
-    some keys8907 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 128)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark128 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8907 keys8907 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 125)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark125 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30251, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37819, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove823)] (by checked_rfl)
 
 noncomputable def representative8907 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 128), keys8907, rep8907⟩
-
-noncomputable def keys8908 : List PatternKey := [⟨7, 45054, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8908 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30254, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove204), (EN.Certificate.SharedKeys.v37823, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove828)]
-
-theorem rep8908 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 129) =
-    some keys8908 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 129)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark129 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8908 keys8908 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 128)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark128 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30259, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37827, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)] (by checked_rfl)
 
 noncomputable def representative8908 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 129), keys8908, rep8908⟩
-
-noncomputable def keys8909 : List PatternKey := [⟨7, 45054, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8909 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30260, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37828, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)]
-
-theorem rep8909 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 130) =
-    some keys8909 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 130)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark130 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8909 keys8909 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 129)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark129 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30254, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove204), (EN.Certificate.SharedKeys.v37823, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove828)] (by checked_rfl)
 
 noncomputable def representative8909 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 130), keys8909, rep8909⟩
-
-noncomputable def keys8910 : List PatternKey := [⟨7, 45054, 5, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 112638, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8910 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v30261, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove203), (EN.Certificate.SharedKeys.v37828, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove826)]
-
-theorem rep8910 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 131) =
-    some keys8910 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 131)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark131 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 witnesses8910 keys8910 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 130)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark130 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30260, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove202), (EN.Certificate.SharedKeys.v37828, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove824)] (by checked_rfl)
 
 noncomputable def representative8910 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 131), keys8910, rep8910⟩
-
-noncomputable def keys8911 : List PatternKey := [⟨7, 48886, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8911 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33834, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40552, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8911 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 132) =
-    some keys8911 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 132)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark132 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8911 keys8911 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 131)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark131 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template231 [(EN.Certificate.SharedKeys.v30261, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove203), (EN.Certificate.SharedKeys.v37828, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove826)] (by checked_rfl)
 
 noncomputable def representative8911 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 132), keys8911, rep8911⟩
-
-noncomputable def keys8912 : List PatternKey := [⟨7, 48886, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8912 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33845, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40561, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8912 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 133) =
-    some keys8912 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 133)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark133 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8912 keys8912 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 132)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark132 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33834, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40552, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8912 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 133), keys8912, rep8912⟩
-
-noncomputable def keys8913 : List PatternKey := [⟨7, 48886, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8913 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33861, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40570, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8913 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 134) =
-    some keys8913 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 134)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark134 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8913 keys8913 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 133)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark133 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33845, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40561, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8913 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 134), keys8913, rep8913⟩
-
-noncomputable def keys8914 : List PatternKey := [⟨7, 48886, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8914 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33838, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove240), (EN.Certificate.SharedKeys.v40555, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove853)]
-
-theorem rep8914 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 135) =
-    some keys8914 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 135)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark135 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8914 keys8914 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 134)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark134 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33861, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40570, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8914 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 135), keys8914, rep8914⟩
-
-noncomputable def keys8915 : List PatternKey := [⟨7, 48886, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8915 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33848, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove240), (EN.Certificate.SharedKeys.v40564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove853)]
-
-theorem rep8915 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 136) =
-    some keys8915 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 136)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark136 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8915 keys8915 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 135)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark135 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33838, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove240), (EN.Certificate.SharedKeys.v40555, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove853)] (by checked_rfl)
 
 noncomputable def representative8915 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 136), keys8915, rep8915⟩
-
-noncomputable def keys8916 : List PatternKey := [⟨7, 48886, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8916 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33862, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40571, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8916 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 137) =
-    some keys8916 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 137)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark137 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8916 keys8916 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 136)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark136 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33848, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove240), (EN.Certificate.SharedKeys.v40564, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove853)] (by checked_rfl)
 
 noncomputable def representative8916 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 137), keys8916, rep8916⟩
-
-noncomputable def keys8917 : List PatternKey := [⟨7, 48886, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8917 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33863, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40573, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8917 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 138) =
-    some keys8917 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 138)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark138 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8917 keys8917 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 137)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark137 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33862, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40571, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8917 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 138), keys8917, rep8917⟩
-
-noncomputable def keys8918 : List PatternKey := [⟨7, 48886, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8918 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33864, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40572, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8918 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 139) =
-    some keys8918 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 139)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark139 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8918 keys8918 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 138)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark138 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33863, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40573, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8918 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 139), keys8918, rep8918⟩
-
-noncomputable def keys8919 : List PatternKey := [⟨7, 48886, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114554, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8919 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v33866, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40574, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)]
-
-theorem rep8919 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 140) =
-    some keys8919 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 140)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark140 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 witnesses8919 keys8919 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 139)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark139 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33864, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40572, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8919 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 140), keys8919, rep8919⟩
-
-noncomputable def keys8920 : List PatternKey := [⟨7, 48894, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8920 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34199, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40696, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8920 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 141) =
-    some keys8920 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 141)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark141 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8920 keys8920 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 140)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark140 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template232 [(EN.Certificate.SharedKeys.v33866, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove239), (EN.Certificate.SharedKeys.v40574, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove851)] (by checked_rfl)
 
 noncomputable def representative8920 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 141), keys8920, rep8920⟩
-
-noncomputable def keys8921 : List PatternKey := [⟨7, 48894, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8921 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34211, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40714, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8921 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 142) =
-    some keys8921 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 142)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark142 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8921 keys8921 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 141)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark141 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34199, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40696, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8921 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 142), keys8921, rep8921⟩
-
-noncomputable def keys8922 : List PatternKey := [⟨7, 48894, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8922 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34241, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40724, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8922 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 143) =
-    some keys8922 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 143)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark143 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8922 keys8922 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 142)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark142 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34211, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40714, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8922 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 143), keys8922, rep8922⟩
-
-noncomputable def keys8923 : List PatternKey := [⟨7, 48894, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8923 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34222, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40705, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8923 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 144) =
-    some keys8923 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 144)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark144 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8923 keys8923 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 143)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part005.mark143 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34241, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40724, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8923 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 144), keys8923, rep8923⟩
-
-noncomputable def keys8924 : List PatternKey := [⟨7, 48894, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8924 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34242, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40725, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8924 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 145) =
-    some keys8924 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 145)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark145 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8924 keys8924 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 144)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark144 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34222, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40705, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8924 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 145), keys8924, rep8924⟩
-
-noncomputable def keys8925 : List PatternKey := [⟨7, 48894, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8925 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34243, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40726, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8925 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 146) =
-    some keys8925 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 146)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark146 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8925 keys8925 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 145)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark145 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34242, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40725, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8925 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 146), keys8925, rep8925⟩
-
-noncomputable def keys8926 : List PatternKey := [⟨7, 48894, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8926 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34245, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40727, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8926 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 147) =
-    some keys8926 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 147)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark147 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8926 keys8926 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 146)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark146 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34243, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40726, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8926 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 147), keys8926, rep8926⟩
-
-noncomputable def keys8927 : List PatternKey := [⟨7, 48894, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8927 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34246, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40729, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8927 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 148) =
-    some keys8927 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 148)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark148 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8927 keys8927 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 147)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark147 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34245, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40727, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8927 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 148), keys8927, rep8927⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 148)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark148 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34246, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40729, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -2546,389 +1012,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8928 : List PatternKey := [⟨7, 48894, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8928 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34247, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40728, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8928 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 149) =
-    some keys8928 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 149)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark149 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8928 keys8928 (by decide +kernel)
-
 noncomputable def representative8928 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 149), keys8928, rep8928⟩
-
-noncomputable def keys8929 : List PatternKey := [⟨7, 48894, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8929 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34249, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40730, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)]
-
-theorem rep8929 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 150) =
-    some keys8929 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 150)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark150 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 witnesses8929 keys8929 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 149)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark149 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34247, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40728, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8929 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 150), keys8929, rep8929⟩
-
-noncomputable def keys8930 : List PatternKey := [⟨7, 48894, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 6, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8930 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34253, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40733, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8930 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 151) =
-    some keys8930 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 151)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark151 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8930 keys8930 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 150)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark150 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template233 [(EN.Certificate.SharedKeys.v34249, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove241), (EN.Certificate.SharedKeys.v40730, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove855)] (by checked_rfl)
 
 noncomputable def representative8930 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 151), keys8930, rep8930⟩
-
-noncomputable def keys8931 : List PatternKey := [⟨7, 48894, 7, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 8, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8931 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34260, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40739, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8931 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 152) =
-    some keys8931 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 152)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark152 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8931 keys8931 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 151)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark151 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34253, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40733, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8931 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 152), keys8931, rep8931⟩
-
-noncomputable def keys8932 : List PatternKey := [⟨7, 48894, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 10, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8932 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34271, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40745, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8932 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 153) =
-    some keys8932 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 153)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark153 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8932 keys8932 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 152)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark152 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34260, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40739, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8932 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 153), keys8932, rep8932⟩
-
-noncomputable def keys8933 : List PatternKey := [⟨7, 48894, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8933 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34203, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40699, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8933 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 154) =
-    some keys8933 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 154)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark154 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8933 keys8933 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 153)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark153 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34271, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40745, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8933 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 154), keys8933, rep8933⟩
-
-noncomputable def keys8934 : List PatternKey := [⟨7, 48894, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8934 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34215, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40718, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8934 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 155) =
-    some keys8934 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 155)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark155 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8934 keys8934 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 154)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark154 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34203, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40699, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8934 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 155), keys8934, rep8934⟩
-
-noncomputable def keys8935 : List PatternKey := [⟨7, 48894, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8935 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34245, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40727, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8935 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 156) =
-    some keys8935 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 156)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark156 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8935 keys8935 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 155)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark155 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34215, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40718, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8935 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 156), keys8935, rep8935⟩
-
-noncomputable def keys8936 : List PatternKey := [⟨7, 48894, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8936 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34226, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8936 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 157) =
-    some keys8936 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 157)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark157 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8936 keys8936 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 156)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark156 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34245, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40727, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8936 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 157), keys8936, rep8936⟩
-
-noncomputable def keys8937 : List PatternKey := [⟨7, 48894, 10, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8937 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34272, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40747, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8937 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 158) =
-    some keys8937 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 158)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark158 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8937 keys8937 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 157)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark157 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34226, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8937 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 158), keys8937, rep8937⟩
-
-noncomputable def keys8938 : List PatternKey := [⟨7, 48894, 10, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 10, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8938 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34273, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40746, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8938 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 159) =
-    some keys8938 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 159)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark159 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8938 keys8938 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 158)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark158 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34272, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40747, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8938 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 159), keys8938, rep8938⟩
-
-noncomputable def keys8939 : List PatternKey := [⟨7, 48894, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114558, 10, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8939 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34275, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40748, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)]
-
-theorem rep8939 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 160) =
-    some keys8939 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 160)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark160 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 witnesses8939 keys8939 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 159)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark159 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34273, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40746, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8939 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 160), keys8939, rep8939⟩
-
-noncomputable def keys8940 : List PatternKey := [⟨7, 49150, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8940 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34596, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8940 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 161) =
-    some keys8940 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 161)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark161 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8940 keys8940 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 160)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark160 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template234 [(EN.Certificate.SharedKeys.v34275, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove250), (EN.Certificate.SharedKeys.v40748, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove865)] (by checked_rfl)
 
 noncomputable def representative8940 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 161), keys8940, rep8940⟩
-
-noncomputable def keys8941 : List PatternKey := [⟨7, 49150, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8941 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40847, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8941 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 162) =
-    some keys8941 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 162)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark162 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8941 keys8941 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 161)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark161 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34596, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8941 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 162), keys8941, rep8941⟩
-
-noncomputable def keys8942 : List PatternKey := [⟨7, 49150, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8942 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8942 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 163) =
-    some keys8942 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 163)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark163 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8942 keys8942 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 162)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark162 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40847, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8942 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 163), keys8942, rep8942⟩
-
-noncomputable def keys8943 : List PatternKey := [⟨7, 49150, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8943 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove252), (EN.Certificate.SharedKeys.v40837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove869)]
-
-theorem rep8943 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 164) =
-    some keys8943 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 164)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark164 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8943 keys8943 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 163)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark163 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34623, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8943 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 164), keys8943, rep8943⟩
-
-noncomputable def keys8944 : List PatternKey := [⟨7, 49150, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8944 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove253), (EN.Certificate.SharedKeys.v40841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove871)]
-
-theorem rep8944 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 165) =
-    some keys8944 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 165)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark165 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8944 keys8944 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 164)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark164 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34607, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove252), (EN.Certificate.SharedKeys.v40837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove869)] (by checked_rfl)
 
 noncomputable def representative8944 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 165), keys8944, rep8944⟩
-
-noncomputable def keys8945 : List PatternKey := [⟨7, 49150, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 3, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8945 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove253), (EN.Certificate.SharedKeys.v40850, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove871)]
-
-theorem rep8945 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 166) =
-    some keys8945 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 166)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark166 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8945 keys8945 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 165)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark165 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34600, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove253), (EN.Certificate.SharedKeys.v40841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove871)] (by checked_rfl)
 
 noncomputable def representative8945 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 166), keys8945, rep8945⟩
-
-noncomputable def keys8946 : List PatternKey := [⟨7, 49150, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 5, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8946 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34624, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8946 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 167) =
-    some keys8946 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 167)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark167 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8946 keys8946 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 166)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark166 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove253), (EN.Certificate.SharedKeys.v40850, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove871)] (by checked_rfl)
 
 noncomputable def representative8946 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 167), keys8946, rep8946⟩
-
-noncomputable def keys8947 : List PatternKey := [⟨7, 49150, 2, 10, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8947 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove254), (EN.Certificate.SharedKeys.v40841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove873)]
-
-theorem rep8947 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 168) =
-    some keys8947 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 168)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark168 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8947 keys8947 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 167)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part006.mark167 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34624, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8947 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 168), keys8947, rep8947⟩
-
-noncomputable def keys8948 : List PatternKey := [⟨7, 49150, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8948 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40857, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8948 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 169) =
-    some keys8948 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 169)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark169 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8948 keys8948 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 168)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark168 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34611, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove254), (EN.Certificate.SharedKeys.v40841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove873)] (by checked_rfl)
 
 noncomputable def representative8948 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 169), keys8948, rep8948⟩
-
-noncomputable def keys8949 : List PatternKey := [⟨7, 49150, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8949 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove252), (EN.Certificate.SharedKeys.v40856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)]
-
-theorem rep8949 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 170) =
-    some keys8949 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 170)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark170 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8949 keys8949 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 169)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark169 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40857, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8949 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 170), keys8949, rep8949⟩
-
-noncomputable def keys8950 : List PatternKey := [⟨7, 49150, 5, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114686, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8950 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v34627, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40857, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove869)]
-
-theorem rep8950 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 171) =
-    some keys8950 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 171)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark171 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 witnesses8950 keys8950 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 170)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark170 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34625, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove252), (EN.Certificate.SharedKeys.v40856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove867)] (by checked_rfl)
 
 noncomputable def representative8950 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 171), keys8950, rep8950⟩
-
-noncomputable def keys8951 : List PatternKey := [⟨6, 2046, 1, 4, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8951 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11495, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8951 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 172) =
-    some keys8951 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 172)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark172 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8951 keys8951 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 171)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark171 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template235 [(EN.Certificate.SharedKeys.v34627, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0001.maskMove251), (EN.Certificate.SharedKeys.v40857, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0006.maskMove869)] (by checked_rfl)
 
 noncomputable def representative8951 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 172), keys8951, rep8951⟩
-
-noncomputable def keys8952 : List PatternKey := [⟨7, 59126, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8952 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35139, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40394, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8952 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 173) =
-    some keys8952 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 173)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark173 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8952 keys8952 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 172)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark172 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11495, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8952 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 173), keys8952, rep8952⟩
-
-noncomputable def keys8953 : List PatternKey := [⟨6, 2046, 2, 4, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8953 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11539, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8953 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 174) =
-    some keys8953 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 174)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark174 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8953 keys8953 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 173)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark173 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35139, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40394, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8953 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 174), keys8953, rep8953⟩
-
-noncomputable def keys8954 : List PatternKey := [⟨7, 59126, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 15, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8954 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8954 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 175) =
-    some keys8954 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 175)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark175 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8954 keys8954 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 174)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark174 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11539, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8954 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 175), keys8954, rep8954⟩
-
-noncomputable def keys8955 : List PatternKey := [⟨6, 2046, 4, 4, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8955 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11578, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8955 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 176) =
-    some keys8955 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 176)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark176 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8955 keys8955 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 175)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark175 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35147, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40396, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8955 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 176), keys8955, rep8955⟩
-
-noncomputable def keys8956 : List PatternKey := [⟨7, 59126, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8956 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35146, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40390, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8956 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 177) =
-    some keys8956 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 177)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark177 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8956 keys8956 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 176)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark176 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11578, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8956 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 177), keys8956, rep8956⟩
-
-noncomputable def keys8957 : List PatternKey := [⟨6, 2046, 1, 8, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8957 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11513, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)]
-
-theorem rep8957 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 178) =
-    some keys8957 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 178)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark178 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8957 keys8957 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 177)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark177 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35146, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40390, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8957 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 178), keys8957, rep8957⟩
-
-noncomputable def keys8958 : List PatternKey := [⟨7, 59126, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 13, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8958 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35142, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40395, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8958 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 179) =
-    some keys8958 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 179)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark179 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8958 keys8958 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 178)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark178 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11513, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)] (by checked_rfl)
 
 noncomputable def representative8958 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 179), keys8958, rep8958⟩
-
-noncomputable def keys8959 : List PatternKey := [⟨6, 2046, 2, 8, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8959 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11557, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)]
-
-theorem rep8959 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 180) =
-    some keys8959 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 180)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark180 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8959 keys8959 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 179)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark179 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35142, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove304), (EN.Certificate.SharedKeys.v40395, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8959 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 180), keys8959, rep8959⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 180)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark180 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11557, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove22)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=
@@ -2945,389 +1155,133 @@ set_option maxHeartbeats 20000000
 
 open EN.Certificate.ReplayGluingRows.Block346
 
-noncomputable def keys8960 : List PatternKey := [⟨7, 59126, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8960 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40397, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8960 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 181) =
-    some keys8960 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 181)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark181 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8960 keys8960 (by decide +kernel)
-
 noncomputable def representative8960 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 181), keys8960, rep8960⟩
-
-noncomputable def keys8961 : List PatternKey := [⟨6, 2046, 4, 8, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8961 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11584, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8961 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 182) =
-    some keys8961 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 182)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark182 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8961 keys8961 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 181)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark181 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35149, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40397, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8961 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 182), keys8961, rep8961⟩
-
-noncomputable def keys8962 : List PatternKey := [⟨7, 59126, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8962 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35148, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40391, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8962 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 183) =
-    some keys8962 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 183)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark183 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8962 keys8962 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 182)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark182 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11584, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8962 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 183), keys8962, rep8962⟩
-
-noncomputable def keys8963 : List PatternKey := [⟨6, 2046, 4, 9, #[0, 0, 0, 0, 0, 1]⟩]
-
-noncomputable def witnesses8963 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v11589, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)]
-
-theorem rep8963 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 184) =
-    some keys8963 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 184)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark184 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 witnesses8963 keys8963 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 183)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark183 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35148, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40391, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8963 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 184), keys8963, rep8963⟩
-
-noncomputable def keys8964 : List PatternKey := [⟨7, 59126, 2, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8964 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35150, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40393, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8964 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 185) =
-    some keys8964 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 185)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark185 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8964 keys8964 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 184)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark184 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template236 [(EN.Certificate.SharedKeys.v11589, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0000.maskMove20)] (by checked_rfl)
 
 noncomputable def representative8964 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 185), keys8964, rep8964⟩
-
-noncomputable def keys8965 : List PatternKey := [⟨7, 59126, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 114490, 8, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8965 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40392, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)]
-
-theorem rep8965 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 186) =
-    some keys8965 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 186)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark186 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 witnesses8965 keys8965 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 185)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark185 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35150, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40393, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8965 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 186), keys8965, rep8965⟩
-
-noncomputable def keys8966 : List PatternKey := [⟨7, 59134, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8966 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35344, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41640, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8966 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 187) =
-    some keys8966 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 187)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark187 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8966 keys8966 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 186)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark186 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template237 [(EN.Certificate.SharedKeys.v35151, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove302), (EN.Certificate.SharedKeys.v40392, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove935)] (by checked_rfl)
 
 noncomputable def representative8966 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 187), keys8966, rep8966⟩
-
-noncomputable def keys8967 : List PatternKey := [⟨7, 59134, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8967 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41674, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8967 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 188) =
-    some keys8967 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 188)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark188 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8967 keys8967 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 187)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark187 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35344, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41640, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8967 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 188), keys8967, rep8967⟩
-
-noncomputable def keys8968 : List PatternKey := [⟨7, 59134, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8968 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35352, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41673, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8968 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 189) =
-    some keys8968 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 189)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark189 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8968 keys8968 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 188)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark188 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35354, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41674, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8968 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 189), keys8968, rep8968⟩
-
-noncomputable def keys8969 : List PatternKey := [⟨7, 59134, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8969 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35353, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41652, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8969 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 190) =
-    some keys8969 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 190)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark190 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8969 keys8969 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 189)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark189 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35352, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41673, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8969 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 190), keys8969, rep8969⟩
-
-noncomputable def keys8970 : List PatternKey := [⟨7, 59134, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8970 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35355, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41675, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8970 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 191) =
-    some keys8970 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 191)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark191 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8970 keys8970 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 190)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark190 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35353, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41652, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8970 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 191), keys8970, rep8970⟩
-
-noncomputable def keys8971 : List PatternKey := [⟨7, 59134, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8971 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41678, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8971 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 192) =
-    some keys8971 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 192)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark192 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8971 keys8971 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 191)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part007.mark191 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35355, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41675, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8971 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 192), keys8971, rep8971⟩
-
-noncomputable def keys8972 : List PatternKey := [⟨7, 59134, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8972 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41677, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8972 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 193) =
-    some keys8972 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 193)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark193 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8972 keys8972 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 192)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark192 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35357, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41678, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8972 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 193), keys8972, rep8972⟩
-
-noncomputable def keys8973 : List PatternKey := [⟨7, 59134, 2, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8973 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35358, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41680, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8973 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 194) =
-    some keys8973 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 194)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark194 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8973 keys8973 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 193)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark193 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41677, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8973 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 194), keys8973, rep8973⟩
-
-noncomputable def keys8974 : List PatternKey := [⟨7, 59134, 2, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8974 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35359, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41682, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)]
-
-theorem rep8974 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 195) =
-    some keys8974 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 195)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark195 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 witnesses8974 keys8974 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 194)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark194 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35358, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41680, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8974 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 195), keys8974, rep8974⟩
-
-noncomputable def keys8975 : List PatternKey := [⟨7, 59134, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 6, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8975 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41694, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8975 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 196) =
-    some keys8975 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 196)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark196 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8975 keys8975 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 195)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark195 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template238 [(EN.Certificate.SharedKeys.v35359, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove306), (EN.Certificate.SharedKeys.v41682, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove937)] (by checked_rfl)
 
 noncomputable def representative8975 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 196), keys8975, rep8975⟩
-
-noncomputable def keys8976 : List PatternKey := [⟨7, 59134, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8976 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35382, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8976 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 197) =
-    some keys8976 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 197)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark197 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8976 keys8976 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 196)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark196 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35377, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41694, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8976 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 197), keys8976, rep8976⟩
-
-noncomputable def keys8977 : List PatternKey := [⟨7, 59134, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8977 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35381, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41707, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8977 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 198) =
-    some keys8977 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 198)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark198 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8977 keys8977 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 197)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark197 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35382, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41708, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8977 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 198), keys8977, rep8977⟩
-
-noncomputable def keys8978 : List PatternKey := [⟨7, 59134, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8978 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35348, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41644, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8978 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 199) =
-    some keys8978 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 199)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark199 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8978 keys8978 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 198)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark198 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35381, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41707, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8978 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 199), keys8978, rep8978⟩
-
-noncomputable def keys8979 : List PatternKey := [⟨7, 59134, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8979 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35370, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41686, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8979 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 200) =
-    some keys8979 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 200)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark200 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8979 keys8979 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 199)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark199 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35348, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41644, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8979 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 200), keys8979, rep8979⟩
-
-noncomputable def keys8980 : List PatternKey := [⟨7, 59134, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8980 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41677, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8980 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 201) =
-    some keys8980 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 201)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark201 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8980 keys8980 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 200)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark200 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35370, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41686, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8980 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 201), keys8980, rep8980⟩
-
-noncomputable def keys8981 : List PatternKey := [⟨7, 59134, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8981 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35363, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41656, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8981 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 202) =
-    some keys8981 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 202)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark202 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8981 keys8981 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 201)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark201 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35356, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41677, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8981 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 202), keys8981, rep8981⟩
-
-noncomputable def keys8982 : List PatternKey := [⟨7, 59134, 7, 13, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 14, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8982 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35383, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41710, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8982 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 203) =
-    some keys8982 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 203)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark203 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8982 keys8982 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 202)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark202 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35363, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41656, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8982 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 203), keys8982, rep8982⟩
-
-noncomputable def keys8983 : List PatternKey := [⟨7, 59134, 7, 15, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120702, 9, 16, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8983 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35384, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41712, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)]
-
-theorem rep8983 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 204) =
-    some keys8983 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 204)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark204 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 witnesses8983 keys8983 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 203)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark203 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35383, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41710, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8983 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 204), keys8983, rep8983⟩
-
-noncomputable def keys8984 : List PatternKey := [⟨7, 59390, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8984 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35581, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41836, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8984 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 205) =
-    some keys8984 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 205)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark205 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8984 keys8984 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 204)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark204 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template239 [(EN.Certificate.SharedKeys.v35384, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove316), (EN.Certificate.SharedKeys.v41712, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove946)] (by checked_rfl)
 
 noncomputable def representative8984 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 205), keys8984, rep8984⟩
-
-noncomputable def keys8985 : List PatternKey := [⟨7, 59390, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8985 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8985 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 206) =
-    some keys8985 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 206)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark206 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8985 keys8985 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 205)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark205 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35581, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41836, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8985 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 206), keys8985, rep8985⟩
-
-noncomputable def keys8986 : List PatternKey := [⟨7, 59390, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8986 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35588, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41853, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8986 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 207) =
-    some keys8986 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 207)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark207 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8986 keys8986 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 206)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark206 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35590, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41854, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8986 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 207), keys8986, rep8986⟩
-
-noncomputable def keys8987 : List PatternKey := [⟨7, 59390, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8987 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35589, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)]
-
-theorem rep8987 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 208) =
-    some keys8987 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 208)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark208 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8987 keys8987 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 207)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark207 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35588, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41853, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8987 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 208), keys8987, rep8987⟩
-
-noncomputable def keys8988 : List PatternKey := [⟨7, 59390, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8988 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35584, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove949)]
-
-theorem rep8988 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 209) =
-    some keys8988 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 209)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark209 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8988 keys8988 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 208)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark208 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35589, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41837, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove948)] (by checked_rfl)
 
 noncomputable def representative8988 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 209), keys8988, rep8988⟩
-
-noncomputable def keys8989 : List PatternKey := [⟨7, 59390, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8989 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8989 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 210) =
-    some keys8989 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 210)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark210 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8989 keys8989 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 209)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark209 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35584, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove322), (EN.Certificate.SharedKeys.v41841, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove949)] (by checked_rfl)
 
 noncomputable def representative8989 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 210), keys8989, rep8989⟩
-
-noncomputable def keys8990 : List PatternKey := [⟨7, 59390, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8990 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)]
-
-theorem rep8990 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 211) =
-    some keys8990 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 211)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark211 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8990 keys8990 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 210)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark210 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35593, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41856, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8990 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 211), keys8990, rep8990⟩
-
-noncomputable def keys8991 : List PatternKey := [⟨7, 59390, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 120830, 1, 10, #[0, 0, 0, 0, 0, 0, 0]⟩]
-
-noncomputable def witnesses8991 : List (VerifiedReplayKey × CheckedMaskMove) := [(EN.Certificate.SharedKeys.v35592, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41842, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove950)]
-
-theorem rep8991 : VerifiedFlagAction.gluing (present := flagsPresent) (blockIndex 81, blockIndex 212) =
-    some keys8991 :=
-  gluingOfCheckedMarks block root rootTree flagsPresent (blockIndex 81) (blockIndex 212)
-    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark212 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 witnesses8991 keys8991 (by decide +kernel)
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 211)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark211 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35591, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41855, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove947)] (by checked_rfl)
 
 noncomputable def representative8991 : VerifiedFlagAction.Representative block root flagsPresent :=
-  ⟨(blockIndex 81, blockIndex 212), keys8991, rep8991⟩
+  checkedMarkRepresentative block root rootTree flagsPresent (blockIndex 81) (blockIndex 212)
+    EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part003.mark81 EN.Certificate.ReplayFlagActions.Block346.FlagMarks.Part008.mark212 EN.Certificate.ReplayFlagActions.Block346.Templates.Part0007.template240 [(EN.Certificate.SharedKeys.v35592, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0002.maskMove318), (EN.Certificate.SharedKeys.v41842, EN.Certificate.ReplayFlagActions.Block346.MaskMoves.Part0007.maskMove950)] (by checked_rfl)
 
 noncomputable def representativesPart :
     Array (VerifiedFlagAction.Representative block root flagsPresent) :=

@@ -1,4 +1,5 @@
 module
+public import ENReplay.RouteScan346_350
 
 public import EN.Certificate.ReplayFlagActions.Block348.PackedCoordinates
 public import EN.Certificate.ReplayEitherGluing
@@ -20,14 +21,11 @@ abbrev RouteRow370Check (j : Fin 6) : Prop :=
   numericPackedEitherRouteOK 376 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow370Reversals j.val == 1)
     (370, 370 + j.val) = true
 
-theorem RouteRow370Section0 : ∀ j : Fin (indexSliceWidth 6 (0 : Fin ((6 + 15) / 16))),
-    RouteRow370Check (indexFromSlice (0 : Fin ((6 + 15) / 16)) j) := by decide +kernel
+theorem RouteRow370OK : ∀ j : Fin 6, RouteRow370Check j :=
+  Scan346_350.checkRow (w := 6) RouteRow370 (fun j route =>
+    numericPackedEitherRouteOK 376 9 32 packedImages numericPages fallbackCoordinates route (packedImage 1 RouteRow370Reversals j == 1)
+    (370, 370 + j)) (by decide +kernel) (by decide +kernel)
 
-theorem RouteRow370OK : ∀ j : Fin 6, RouteRow370Check j := by
-  apply forallFin_of_slices
-  intro part
-  fin_cases part
-  · exact RouteRow370Section0
 
 
 
