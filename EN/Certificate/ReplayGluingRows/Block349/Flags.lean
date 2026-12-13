@@ -1,31 +1,31 @@
 module
 
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent000
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent001
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent002
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent003
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent004
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent005
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent006
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent007
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent008
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent009
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent010
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent011
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent012
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent013
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent014
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent015
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent016
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent017
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent018
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent019
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent020
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent021
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent022
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent023
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent024
-public import EN.Certificate.ReplayGluingRows.Block349.FlagPresent025
+public import ENReplay.Batches.PresentBlock349.B0000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+public import ENReplay.Batches.PresentBlock349.B0001
+
 
 @[expose] public section
 

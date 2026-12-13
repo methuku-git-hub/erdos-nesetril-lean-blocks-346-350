@@ -4,6 +4,7 @@ public import EN.Certificate.ReplayFlagActions.Block350.Representatives
 public import EN.Certificate.ReplayNumericRoutes
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block350
 

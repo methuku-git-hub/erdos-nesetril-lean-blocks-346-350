@@ -3,6 +3,7 @@ module
 public import EN.Certificate.ReplayFlagActions.Block350.RouteCoordinates
 
 @[expose] public section
+noncomputable section
 
 namespace EN.Certificate.ReplayFlagActions.Block350
 

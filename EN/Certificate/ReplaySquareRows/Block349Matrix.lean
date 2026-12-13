@@ -1,74 +1,39 @@
 module
-
 public import EN.Certificate.ReplaySquareRows.Block349Input
 public import EN.Certificate.ReplayMatrixTiles
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart000
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart008
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart016
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart024
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart032
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart040
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart048
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart056
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart064
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart072
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart080
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart088
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart096
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart104
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart112
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart120
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart128
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart136
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart144
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart152
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart160
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart168
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart176
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart184
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart192
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart200
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart208
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart216
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart224
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart232
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart240
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart248
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart256
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart264
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart272
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart280
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart288
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart296
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart304
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart312
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart320
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart328
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart336
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart344
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart352
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart360
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart368
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart376
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart384
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart392
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart400
-public import EN.Certificate.ReplaySquareRows.Block349MatrixPart408
+public import ENReplay.Matrix.Block349.B000
+public import ENReplay.Matrix.Block349.B001
+public import ENReplay.Matrix.Block349.B002
+public import ENReplay.Matrix.Block349.B003
+public import ENReplay.Matrix.Block349.B004
+public import ENReplay.Matrix.Block349.B005
+public import ENReplay.Matrix.Block349.B006
+public import ENReplay.Matrix.Block349.B007
+public import ENReplay.Matrix.Block349.B008
+public import ENReplay.Matrix.Block349.B009
+public import ENReplay.Matrix.Block349.B010
+public import ENReplay.Matrix.Block349.B011
+public import ENReplay.Matrix.Block349.B012
+public import ENReplay.Matrix.Block349.B013
+public import ENReplay.Matrix.Block349.B014
+public import ENReplay.Matrix.Block349.B015
+public import ENReplay.Matrix.Block349.B016
 
 @[expose] public section
 
+section
 namespace EN.Certificate.ReplaySquareRows.Block349
 
 set_option maxRecDepth 500000
 set_option maxHeartbeats 120000000
 
-def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104, matrixPart112, matrixPart120, matrixPart128, matrixPart136, matrixPart144, matrixPart152, matrixPart160, matrixPart168, matrixPart176, matrixPart184, matrixPart192, matrixPart200, matrixPart208, matrixPart216, matrixPart224, matrixPart232, matrixPart240, matrixPart248, matrixPart256, matrixPart264, matrixPart272, matrixPart280, matrixPart288, matrixPart296, matrixPart304, matrixPart312, matrixPart320, matrixPart328, matrixPart336, matrixPart344, matrixPart352, matrixPart360, matrixPart368, matrixPart376, matrixPart384, matrixPart392, matrixPart400, matrixPart408]
+noncomputable def matrixParts : List (List (List Int)) := [matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104, matrixPart112, matrixPart120, matrixPart128, matrixPart136, matrixPart144, matrixPart152, matrixPart160, matrixPart168, matrixPart176, matrixPart184, matrixPart192, matrixPart200, matrixPart208, matrixPart216, matrixPart224, matrixPart232, matrixPart240, matrixPart248, matrixPart256, matrixPart264, matrixPart272, matrixPart280, matrixPart288, matrixPart296, matrixPart304, matrixPart312, matrixPart320, matrixPart328, matrixPart336, matrixPart344, matrixPart352, matrixPart360, matrixPart368, matrixPart376, matrixPart384, matrixPart392, matrixPart400, matrixPart408]
 
-def matrixRows : List (List Int) := matrixParts.flatten
+noncomputable def matrixRows : List (List Int) := matrixParts.flatten
 
-def tileWidth (tile : Fin 52) : ℕ := min 8 (413 - 8 * tile.val)
+noncomputable def tileWidth (tile : Fin 52) : ℕ := min 8 (413 - 8 * tile.val)
 
-def tileRows (tile : Fin 52) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104, matrixPart112, matrixPart120, matrixPart128, matrixPart136, matrixPart144, matrixPart152, matrixPart160, matrixPart168, matrixPart176, matrixPart184, matrixPart192, matrixPart200, matrixPart208, matrixPart216, matrixPart224, matrixPart232, matrixPart240, matrixPart248, matrixPart256, matrixPart264, matrixPart272, matrixPart280, matrixPart288, matrixPart296, matrixPart304, matrixPart312, matrixPart320, matrixPart328, matrixPart336, matrixPart344, matrixPart352, matrixPart360, matrixPart368, matrixPart376, matrixPart384, matrixPart392, matrixPart400, matrixPart408][tile.val]!
+noncomputable def tileRows (tile : Fin 52) : List (List Int) := #[matrixPart0, matrixPart8, matrixPart16, matrixPart24, matrixPart32, matrixPart40, matrixPart48, matrixPart56, matrixPart64, matrixPart72, matrixPart80, matrixPart88, matrixPart96, matrixPart104, matrixPart112, matrixPart120, matrixPart128, matrixPart136, matrixPart144, matrixPart152, matrixPart160, matrixPart168, matrixPart176, matrixPart184, matrixPart192, matrixPart200, matrixPart208, matrixPart216, matrixPart224, matrixPart232, matrixPart240, matrixPart248, matrixPart256, matrixPart264, matrixPart272, matrixPart280, matrixPart288, matrixPart296, matrixPart304, matrixPart312, matrixPart320, matrixPart328, matrixPart336, matrixPart344, matrixPart352, matrixPart360, matrixPart368, matrixPart376, matrixPart384, matrixPart392, matrixPart400, matrixPart408][tile.val]!
 
 theorem tileRows_eq (tile : Fin 52) : tileRows tile =
     squareRowsFrom block 413 4503599627370496 (8 * tile.val) (tileWidth tile) := by
@@ -126,9 +91,9 @@ theorem tileRows_eq (tile : Fin 52) : tileRows tile =
   · exact matrixPartChecked400
   · exact matrixPartChecked408
 
-def tileFor (i : Fin 413) : Fin 52 := ⟨i.val / 8, by have := i.isLt; omega⟩
+noncomputable def tileFor (i : Fin 413) : Fin 52 := ⟨i.val / 8, by have := i.isLt; omega⟩
 
-def matrixRow (i : Fin 413) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
+noncomputable def matrixRow (i : Fin 413) : List Int := ((tileRows (tileFor i))[i.val % 8]?).getD []
 
 theorem matrixRow_eq (i : Fin 413) : matrixRow i = List.ofFn (fun j : Fin 413 =>
     replaySquareNumerator block 4503599627370496 i.val j.val) := by
@@ -142,10 +107,11 @@ theorem matrixRow_eq (i : Fin 413) : matrixRow i = List.ofFn (fun j : Fin 413 =>
   rw [matrixRow, tileRows_eq, squareRowsFrom, List.getElem?_ofFn, dite_eq_left hlt, Option.getD_some]
   simp only [hi]
 
-def matrixQ (i j : Fin 413) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
+noncomputable def matrixQ (i j : Fin 413) : ℚ := (((matrixRow i)[j.val]?.getD 0 : Int) : ℚ) / 4503599627370496
 
 theorem matrixQ_eq (i j : Fin 413) : matrixQ i j = replaySquareCoefficient block i.val j.val :=
   replaySquareCoefficient_of_row block 413 4503599627370496 i.val _ (matrixRow_eq i) denOK (by decide) j
 
 
 end EN.Certificate.ReplaySquareRows.Block349
+end
