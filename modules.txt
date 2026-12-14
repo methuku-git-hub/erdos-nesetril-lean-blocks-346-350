@@ -1,8 +1,4 @@
 EN.Certificate.ReplayCertifiedSupport.Block346
-EN.Certificate.ReplayCertifiedSupport.Block347
-EN.Certificate.ReplayCertifiedSupport.Block348
-EN.Certificate.ReplayCertifiedSupport.Block349
-EN.Certificate.ReplayCertifiedSupport.Block350
 EN.Certificate.ReplayFlagActions.Block346.ActionData
 EN.Certificate.ReplayFlagActions.Block346.Actions
 EN.Certificate.ReplayFlagActions.Block346.PackedCoordinates
