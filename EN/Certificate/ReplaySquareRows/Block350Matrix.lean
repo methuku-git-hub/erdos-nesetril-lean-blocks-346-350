@@ -7,7 +7,6 @@ public import ENReplay.Matrix.Block350.B006
 public import ENReplay.Matrix.Block350.B009
 public import ENReplay.Matrix.Block350.B012
 public import ENReplay.Matrix.Block350.B015
-public import ENReplay.Matrix.Block350.B018
 
 @[expose] public section
 
