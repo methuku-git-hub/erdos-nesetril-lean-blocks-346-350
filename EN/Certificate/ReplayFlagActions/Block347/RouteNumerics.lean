@@ -1,10 +1,877 @@
 module
-public import ENReplay.Batches.FlagBlock347Action0Part.B0000
+public import EN.Certificate.ReplayGluingRows.Block347.Flags
+public import EN.Certificate.ReplayFlagActions
+public import EN.Certificate.ReplayFinSlices
 meta import ENReplay.KernelRfl
 public import EN.Certificate.ReplayNumericRoutes
 
 @[expose] public section
 
+/- EN.Certificate.ReplayFlagActions.Block347.ActionData -/
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+def action0Witness : ReplayPermutation :=
+  ⟨#[0, 1, 3, 2, 4], #[0, 1, 3, 2, 4]⟩
+
+def action0Perm : Equiv.Perm (Fin root.size) := replayRootPerm _ action0Witness (by decide +kernel)
+
+def action0Images : Array ℕ := #[0, 2, 1, 3, 5, 4, 6, 7, 8, 9, 12, 13, 10, 11, 14, 15, 16, 19, 20, 17, 18, 21, 22, 23, 24, 25, 26, 29, 30, 27, 28, 31, 32, 35, 36, 33, 34, 37, 38, 39, 40, 41, 42, 44, 43, 45, 46, 48, 47, 49, 50, 51, 100, 101, 104, 105, 102, 103, 106, 107, 110, 111, 108, 109, 112, 113, 114, 115, 116, 117, 119, 118, 120, 121, 123, 122, 124, 125, 126, 127, 129, 128, 130, 132, 131, 133, 134, 135, 136, 137, 139, 138, 140, 141, 143, 142, 144, 145, 146, 147, 52, 53, 56, 57, 54, 55, 58, 59, 62, 63, 60, 61, 64, 65, 66, 67, 68, 69, 71, 70, 72, 73, 75, 74, 76, 77, 78, 79, 81, 80, 82, 84, 83, 85, 86, 87, 88, 89, 91, 90, 92, 93, 95, 94, 96, 97, 98, 99, 148, 150, 149, 151, 153, 152, 154, 155, 157, 156, 158, 160, 159, 161, 162, 164, 163, 165, 166, 168, 167, 169, 171, 170, 172, 174, 173, 175, 176, 177, 179, 178, 180, 182, 181, 183, 184, 186, 185, 187, 188, 189, 191, 190, 192, 193, 196, 197, 194, 195, 198, 199, 202, 203, 200, 201, 204, 205, 206, 207, 208, 209, 211, 210, 212, 213, 215, 214, 216, 217, 218, 219, 221, 220, 222, 224, 223, 225, 226, 227, 228, 229, 231, 230, 232, 233, 235, 234, 236, 237, 238, 239, 284, 286, 285, 287, 289, 288, 290, 291, 292, 293, 294, 296, 295, 297, 298, 300, 299, 301, 302, 303, 304, 305, 307, 306, 308, 310, 309, 311, 312, 313, 314, 315, 316, 318, 317, 319, 320, 322, 321, 323, 324, 325, 326, 327, 240, 242, 241, 243, 245, 244, 246, 247, 248, 249, 250, 252, 251, 253, 254, 256, 255, 257, 258, 259, 260, 261, 263, 262, 264, 266, 265, 267, 268, 269, 270, 271, 272, 274, 273, 275, 276, 278, 277, 279, 280, 281, 282, 283, 328, 330, 329, 331, 333, 332, 334, 335, 337, 336, 338, 339, 341, 340, 342, 343, 345, 344, 346, 347, 349, 348, 350, 351, 353, 352, 354, 356, 355, 357, 358, 359, 361, 360, 362, 363, 365, 364, 366, 367, 369, 368, 370, 371, 372, 374, 373, 375]
+
+abbrev action0Check (i : Fin block.flags.size) : Prop :=
+  flagRootMoveOK root action0Perm block.flags[i.val]
+    block.flags[(replayFinImage action0Images i).val] (flagsPresent i)
+    (flagsPresent (replayFinImage action0Images i)) = true
+
+def action1Witness : ReplayPermutation :=
+  ⟨#[1, 0, 2, 3, 4], #[1, 0, 2, 3, 4]⟩
+
+def action1Perm : Equiv.Perm (Fin root.size) := replayRootPerm _ action1Witness (by decide +kernel)
+
+def action1Images : Array ℕ := #[0, 4, 5, 6, 1, 2, 3, 7, 25, 26, 33, 34, 35, 36, 37, 38, 39, 27, 28, 29, 30, 31, 32, 40, 41, 8, 9, 17, 18, 19, 20, 21, 22, 10, 11, 12, 13, 14, 15, 16, 23, 24, 42, 47, 48, 49, 50, 43, 44, 45, 46, 51, 52, 53, 60, 61, 62, 63, 64, 65, 54, 55, 56, 57, 58, 59, 66, 67, 68, 79, 83, 84, 85, 86, 80, 81, 82, 87, 88, 69, 74, 75, 76, 70, 71, 72, 73, 77, 78, 89, 94, 95, 96, 97, 90, 91, 92, 93, 98, 99, 100, 101, 108, 109, 110, 111, 112, 113, 102, 103, 104, 105, 106, 107, 114, 115, 116, 127, 131, 132, 133, 134, 128, 129, 130, 135, 136, 117, 122, 123, 124, 118, 119, 120, 121, 125, 126, 137, 142, 143, 144, 145, 138, 139, 140, 141, 146, 147, 148, 152, 153, 154, 149, 150, 151, 155, 156, 157, 169, 173, 174, 175, 176, 170, 171, 172, 177, 178, 179, 158, 163, 164, 165, 159, 160, 161, 162, 166, 167, 168, 180, 185, 186, 187, 188, 181, 182, 183, 184, 189, 190, 191, 192, 193, 200, 201, 202, 203, 204, 205, 194, 195, 196, 197, 198, 199, 206, 207, 208, 219, 223, 224, 225, 226, 220, 221, 222, 227, 228, 209, 214, 215, 216, 210, 211, 212, 213, 217, 218, 229, 234, 235, 236, 237, 230, 231, 232, 233, 238, 239, 240, 244, 245, 246, 241, 242, 243, 247, 248, 249, 261, 265, 266, 267, 268, 262, 263, 264, 269, 270, 271, 250, 255, 256, 257, 251, 252, 253, 254, 258, 259, 260, 272, 277, 278, 279, 280, 273, 274, 275, 276, 281, 282, 283, 284, 288, 289, 290, 285, 286, 287, 291, 292, 293, 305, 309, 310, 311, 312, 306, 307, 308, 313, 314, 315, 294, 299, 300, 301, 295, 296, 297, 298, 302, 303, 304, 316, 321, 322, 323, 324, 317, 318, 319, 320, 325, 326, 327, 328, 332, 333, 334, 329, 330, 331, 335, 336, 337, 338, 351, 355, 356, 357, 358, 352, 353, 354, 359, 360, 361, 362, 339, 344, 345, 346, 340, 341, 342, 343, 347, 348, 349, 350, 363, 368, 369, 370, 371, 364, 365, 366, 367, 372, 373, 374, 375]
+
+abbrev action1Check (i : Fin block.flags.size) : Prop :=
+  flagRootMoveOK root action1Perm block.flags[i.val]
+    block.flags[(replayFinImage action1Images i).val] (flagsPresent i)
+    (flagsPresent (replayFinImage action1Images i)) = true
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+/- ENReplay.Batches.FlagBlock347Action0Part.B0000 -/
+section
+section
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part0 (i : Fin (indexSliceWidth 376 (0 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (0 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (0 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (0 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part1 (i : Fin (indexSliceWidth 376 (1 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (1 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (1 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (1 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part2 (i : Fin (indexSliceWidth 376 (2 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (2 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (2 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (2 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part3 (i : Fin (indexSliceWidth 376 (3 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (3 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (3 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (3 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part4 (i : Fin (indexSliceWidth 376 (4 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (4 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (4 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (4 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part5 (i : Fin (indexSliceWidth 376 (5 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (5 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (5 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (5 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part6 (i : Fin (indexSliceWidth 376 (6 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (6 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (6 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (6 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part7 (i : Fin (indexSliceWidth 376 (7 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (7 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (7 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (7 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part8 (i : Fin (indexSliceWidth 376 (8 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (8 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (8 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (8 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part9 (i : Fin (indexSliceWidth 376 (9 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (9 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (9 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (9 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part10 (i : Fin (indexSliceWidth 376 (10 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (10 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (10 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (10 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part11 (i : Fin (indexSliceWidth 376 (11 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (11 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (11 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (11 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part12 (i : Fin (indexSliceWidth 376 (12 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (12 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (12 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (12 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part13 (i : Fin (indexSliceWidth 376 (13 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (13 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (13 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (13 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part14 (i : Fin (indexSliceWidth 376 (14 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (14 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (14 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (14 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part15 (i : Fin (indexSliceWidth 376 (15 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (15 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (15 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (15 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part16 (i : Fin (indexSliceWidth 376 (16 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (16 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (16 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (16 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part17 (i : Fin (indexSliceWidth 376 (17 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (17 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (17 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (17 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part18 (i : Fin (indexSliceWidth 376 (18 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (18 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (18 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (18 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part19 (i : Fin (indexSliceWidth 376 (19 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (19 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (19 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (19 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part20 (i : Fin (indexSliceWidth 376 (20 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (20 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (20 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (20 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part21 (i : Fin (indexSliceWidth 376 (21 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (21 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (21 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (21 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part22 (i : Fin (indexSliceWidth 376 (22 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (22 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (22 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (22 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action0Part23 (i : Fin (indexSliceWidth 376 (23 : Fin ((376 + 15) / 16)))) :
+    action0Check (indexFromSlice (23 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (23 : Fin ((376 + 15) / 16))),
+      action0Check (indexFromSlice (23 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part0 (i : Fin (indexSliceWidth 376 (0 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (0 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (0 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (0 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part1 (i : Fin (indexSliceWidth 376 (1 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (1 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (1 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (1 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part2 (i : Fin (indexSliceWidth 376 (2 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (2 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (2 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (2 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part3 (i : Fin (indexSliceWidth 376 (3 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (3 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (3 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (3 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part4 (i : Fin (indexSliceWidth 376 (4 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (4 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (4 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (4 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part5 (i : Fin (indexSliceWidth 376 (5 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (5 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (5 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (5 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part6 (i : Fin (indexSliceWidth 376 (6 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (6 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (6 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (6 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part7 (i : Fin (indexSliceWidth 376 (7 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (7 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (7 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (7 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part8 (i : Fin (indexSliceWidth 376 (8 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (8 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (8 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (8 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part9 (i : Fin (indexSliceWidth 376 (9 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (9 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (9 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (9 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part10 (i : Fin (indexSliceWidth 376 (10 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (10 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (10 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (10 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part11 (i : Fin (indexSliceWidth 376 (11 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (11 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (11 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (11 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+end
+
+section
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part12 (i : Fin (indexSliceWidth 376 (12 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (12 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (12 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (12 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part13 (i : Fin (indexSliceWidth 376 (13 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (13 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (13 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (13 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part14 (i : Fin (indexSliceWidth 376 (14 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (14 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (14 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (14 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part15 (i : Fin (indexSliceWidth 376 (15 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (15 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (15 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (15 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part16 (i : Fin (indexSliceWidth 376 (16 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (16 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (16 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (16 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part17 (i : Fin (indexSliceWidth 376 (17 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (17 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (17 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (17 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part18 (i : Fin (indexSliceWidth 376 (18 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (18 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (18 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (18 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part19 (i : Fin (indexSliceWidth 376 (19 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (19 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (19 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (19 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part20 (i : Fin (indexSliceWidth 376 (20 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (20 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (20 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (20 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part21 (i : Fin (indexSliceWidth 376 (21 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (21 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (21 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (21 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part22 (i : Fin (indexSliceWidth 376 (22 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (22 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (22 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (22 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+
+section
+namespace EN.Certificate.ReplayFlagActions.Block347
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 20000000
+
+open EN.Certificate.ReplayGluingRows.Block347
+
+theorem action1Part23 (i : Fin (indexSliceWidth 376 (23 : Fin ((376 + 15) / 16)))) :
+    action1Check (indexFromSlice (23 : Fin ((376 + 15) / 16)) i) := by
+  have h : ∀ j : Fin (indexSliceWidth 376 (23 : Fin ((376 + 15) / 16))),
+      action1Check (indexFromSlice (23 : Fin ((376 + 15) / 16)) j) := by decide +kernel
+  exact h i
+
+end EN.Certificate.ReplayFlagActions.Block347
+end
+end
+end
+
+/- EN.Certificate.ReplayFlagActions.Block347.RouteNumerics -/
+section
 /- EN.Certificate.ReplayFlagActions.Block347.Actions -/
 section
 namespace EN.Certificate.ReplayFlagActions.Block347
@@ -1362,4 +2229,5 @@ theorem coordinateLookup_eq (q : ℕ) : numericPages[q]? = coordinateLookup q :=
     exact h.symm.trans (by rw [ite_eq_right hi]; rfl)
 
 end EN.Certificate.ReplayFlagActions.Block347
+end
 end

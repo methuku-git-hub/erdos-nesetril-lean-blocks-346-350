@@ -18,8 +18,8 @@ set_option maxRecDepth 150000
 set_option maxHeartbeats 80000000
 
 
-noncomputable def rows : ReplayTerms := packedPatterns% "-2012143096513 -50 134217200;-2289492181387 -49 134217199;-1685432171125 -50 134216879;-34039093105025 -51 134216816;886900503035 -50 134216815;1704074526651 -50 134216810;-2846906632689 -49 134216809;-4119382695575 -51 134216808;1394959643239 -49 134216805;-6060561775739 -49 134216804;-153770084159 -50 134216803;-17635427962387 -51 134216783;6575394720679 -50 134216778;30120703054109 -51 134216776;-10420339519347 -51 134216775;7879696884427 -51 134216773;1312420398929 -49 134216771;13844708485 -50 134216770;-10095254707 -43 134216719;-2446723241285 -49 134216718;17775971301651 -50 134216716;-2253074824513 -50 134216715;-407003181301 -48 134216709;-24283796047307 -50 134216707;6624049737681 -50 134216706;255553994007 -51 134216705;1137983862953 -48 134216704;-58199128723 -48 134151664;11060307007779 -51 134151663;2823509092213 -49 134151503;26165174890695 -51 134151440;-32579896321431 -51 134151439;-274602874981 -48 134151438;-1844674644777 -51 134151437;28617951325801 -51 134151436;839053586863 -49 134151434;-3562767067015 -50 134151433;11855578476377 -51 134151432;-1605479405645 -49 134151407;958240137721 -50 134151406;-12847042613201 -51 134151404;232999369909 -51 134151403;-8064198238919 -51 134151402;-8019142645077 -50 134151400;-217578162557 -46 134151399;-137906483701 -50 134151343;-5195442978823 -49 134151336;-15774087683701 -51 134151335;-4407981827487 -50 134151280;6317235272351 -51 134151279;-7044022108703 -50 134151274;3284817938113 -48 134151273;-451250472167 -45 134151272;31116640881915 -51 134151271;-959895985591 -51 134151269;2951596095413 -48 134151268;2980402396139 -51 134151267;3398575873301 -50 134151247;-16978767374119 -51 134151242;-18555365982577 -50 134151240;186404662009 -48 134151239;-1551637136561 -50 134151237;3975132114313 -49 134151235;7180855663481 -51 134151234;-7325001275645 -51 134151183;1857236244213 -49 134151182;-14846830589237 -51 134151180;-2005199815855 -49 134151179;-11578253410117 -51 134151178;-42224315030063 -51 134151176;4107957742189 -51 134151175;11241260233621 -51 134151173;1637913346729 -46 134151171;9785499359891 -51 134151170;-16707689180949 -51 134151169;657584054341 -47 134151168;2556339382827 -49 134149616;-20949634515 -42 134149615;-29555891295 -51 134149520;519608808869 -51 134149519;8351346741291 -51 134149487;12875592232897 -51 134149295;6078631633151 -50 134149292;9766801513085 -51 134149291;1911162070991 -50 134149232;2860125715663 -51 134149231;11853396400967 -50 134149229;-7254521356923 -49 134149228;4945485434717 -49 134149227;621134380667 -48 134149226;-15692246805771 -51 134149225;-8185636622421 -50 134149224;-27312097981 -51 134149221;-2307766795421 -50 134149220;14386550720859 -51 134149219;-24609608618837 -51 134149199;-12073563466959 -50 134149196;-5142664809721 -51 134149195;-733334003721 -51 134149194;17745724993041 -51 134149192;5128723996515 -50 134149191;-9958045743701 -51 134149189;-6064429900309 -49 134149187;2725064045117 -49 134149186;-668678633455 -48 134149135;-14903469909919 -51 134149132;-491585961125 -48 134149131;-3080441310233 -49 134149125;-4103382144845 -51 134149123;3302370413515 -48 134149122;13423792902859 -51 134149120;14349078095657 -51 132120048;14332508371609 -51 132120047;5342523334749 -50 132119952;-6440770143061 -51 132119951;-1433878532507 -51 132119727;992583526043 -49 132119724;14761018885731 -51 132119664;705910825621 -51 132119663;5730482494041 -51 132119661;-5539987353673 -51 132119660;-7720806858401 -50 132119658;-27763412092157 -51 132119657;-5652756053647 -50 132119656;16838514926913 -51 132119653;703226159673 -50 132119652;-7211870128943 -51 132119651;8566421923971 -50 132119631;-13491738357973 -51 132119628;18772007325 -42 132119626;1215779433693 -48 132119624;-4304677205169 -51 132119623;1854315281091 -50 132119621;1351516244745 -49 132119619;282496931957 -50 132119618;7260689675651 -50 132119599;6715716518407 -51 132119594;-17001614010449 -50 132119592;-3685244838267 -50 132119591;-3663238647821 -51 132119589;13748837026767 -51 132119587;1211627011457 -50 132119586;4581957185633 -50 132119567;-6868519523261 -51 132119564;-486929435363 -48 132119557;6967398169267 -50 132119555;-1031620631975 -49 132119554;-98809812645 -45 132119553;-822475914035 -50 132119552;28014051251763 -51 132054512;8893877775761 -50 132054511;8007237473691 -51 132054416;-12939242835253 -51 132054415;6381511413197 -51 132054351;10104431596927 -51 132054348;-6264348090849 -49 132054288;-3049223927573 -48 132054287;1703987376813 -48 132054285;3062050441697 -51 132054284;-5474491610899 -50 132054282;491018999543 -49 132054281;-8793345024209 -49 132054280;-2592104284317 -49 132054255;-2299523780441 -51 132054252;-4847798051693 -51 132054250;-30423277510003 -51 132054248;-176615725039 -46 132054247;-20578047803669 -51 132054191;-19566252731273 -51 132054188;14944821092435 -51 132054184;3269099659245 -51 132054183;2260235515183 -51 132054128;1041333142723 -50 132054127;-6572096917777 -50 132054125;-8563690450269 -51 132054124;7834278794563 -49 132054122;11324463634307 -51 132054121;-19430951099823 -51 132054120;9013872738211 -51 132054119;2943314565957 -51 132054117;10115648918147 -51 132054116;4590719241227 -50 132054115;-3818183492375 -51 132054095;-1149897368645 -49 132054092;-1981317859317 -51 132054090;-7586527415785 -50 132054088;-3123235302839 -51 132054087;685635774719 -48 132054085;4078291087775 -50 132054083;-2656925253039 -50 132054082;9672497565219 -50 132054063;-2042571189537 -49 132054058;-1119740417697 -47 132054056;4344131934651 -51 132054055;-3903312855167 -50 132054053;-2961348288149 -50 132054051;958072017485 -50 132054050;9818166185901 -50 132054031;2091236427695 -49 132054028;-278093496133 -47 132054026;-20329043267419 -51 132054024;13003598560393 -51 132054023;3815587940407 -51 132054021;4618802718703 -49 132054019;-1093694925813 -47 132054018;2780400017263 -50 132054017;-5921791943995 -50 132054016;-8115579320667 -50 132052464;-5350263167691 -51 132052463;-7000128606513 -51 132052368;-1515040863437 -51 132052367;-1187658208039 -51 132052143;10956038516723 -51 132052140;-18994307936749 -51 132052080;377208365207 -45 132052079;4560974847501 -51 132052077;-8863919519171 -51 132052076;-7208805411009 -51 132052074;-5715519907703 -51 132052073;760787665397 -46 132052072;-17707026790153 -51 132052069;-6505737730321 -51 132052068;-4842815098303 -49 132052067;9108072284901 -50 132052047;-1134545461163 -51 132052044;-990638707151 -49 132052042;-17010499889695 -51 132052040;3981163940891 -50 132052039;-2144142154257 -51 132052037;14997941768765 -51 132052035;-17498234907647 -51 132052034;-326766997383 -48 132051983;1434933257885 -50 132051980;-1676019726081 -50 132051973;-11880826208785 -50 132051971;944669519405 -47 132051970;-402346088599 -50 132051968;-2831654159023 -48 125828558;2524991989233 -50 125828496;898677116989 -51 125828495;-6846517218025 -50 125828494;5934372912177 -51 125828492;3118424013259 -51 125828462;10051062437545 -51 125828460;9877836972115 -50 125828240;-4568424514917 -49 125828239;9469821509285 -51 125828238;27688458241131 -51 125828236;-28518114556911 -51 125828235;-9050320892941 -51 125828234;-5744006446051 -50 125828233;-1127981255103 -51 125828229;198824918625 -51 125828228;37678264947551 -51 125828206;3076331519835 -50 125828204;6243280825875 -50 125828203;16816145076353 -50 125828201;3167422018259 -49 125828200;-419443297033 -50 125828196;13109893775 -51 125828195;3470201685011 -50 125828144;721470021509 -51 125828143;-1187074246727 -49 125828142;-509850657163 -49 125828140;-1675306034139 -50 125828139;18254561716715 -50 125828138;-6311016185303 -50 125828137;-9459230829899 -50 125828136;3265386862817 -50 125828135;1918092646011 -48 125828134;-4716894009233 -51 125828133;-5192815664399 -51 125828132;-13559084727159 -51 125828131;-10969260974563 -51 125828130;6497223809519 -51 125828129;-10787431517997 -51 125828110;241457358817 -46 125828108;-767030069217 -51 125828107;1012019688281 -51 125828100;-7959596484973 -51 125828099;-485795823261 -49 125828097;-828580934813 -51 125828096;-1132305163057 -48 125697487;-7499462910455 -50 125697486;-21215339303193 -51 125697423;6047466564915 -50 125697422;15026850428177 -51 125697420;-7138842798109 -51 125697390;-1722185954739 -51 125697388;5892078899481 -49 125697359;7659359459931 -49 125697358;-22355430539605 -51 125697356;19927341200741 -51 125697355;5095775304689 -49 125697354;-7336826410865 -50 125697327;4313317776751 -50 125697326;17844558070407 -51 125697324;-3093574514937 -50 125697323;22397158181849 -51 125697322;1347502380249 -50 125697295;-6117267503641 -49 125697294;15041490567117 -51 125697292;2970811593035 -49 125697291;1614999653523 -49 125697290;105933065081 -46 125697289;-10122736383533 -51 125697288;4517009662993 -50 125697231;10596384332527 -50 125697230;23688273268941 -51 125697228;1033652223035 -48 125697227;1357808312153 -49 125697226;23772857029339 -51 125697225;5013800808401 -48 125697224;17347416483853 -51 125697222;4062353698181 -51 125697199;9002931735585 -51 125697198;1152879297437 -48 125697196;-11802066618687 -50 125697195;5587323273645 -50 125697194;-11474584061981 -51 125697193;-8351679352991 -49 125697192;4404634234439 -51 125697190;-14362955207573 -50 125697189;84056693517 -45 125697167;355092643047 -51 125697166;-2660097137097 -49 125697164;-298804442113 -46 125697163;-6838307895219 -51 125697162;4874977362967 -50 125697160;-24533390148111 -51 125697158;-18219000612149 -51 125697157;-280652699977 -47 125697135;4131885993921 -49 125697134;-10813560696359 -51 125697132;-14159007587209 -50 125697131;-4436184122581 -50 125697130;318388940455 -48 125697129;4083615834485 -49 125697128;10859954964891 -51 125697126;-1988029384809 -51 125697125;-4271870622731 -51 125697124;9092566726165 -51 125697123;-6701186193363 -50 125697102;-2031493571937 -49 125697100;-11463673502053 -51 125697098;-7910070030667 -50 125697097;-334746516231 -50 125697096;255425867147 -48 125697094;-27436798251341 -51 125697093;-2979077595205 -49 125697092;1563318284961 -47 125697091;14258399539231 -51 125697071;25138972616647 -51 125697070;9723100467049 -50 125697068;10704652951619 -51 125697067;33416055058313 -51 125697066;10016514544643 -50 125697065;4854050222075 -50 125697064;-11207308733315 -51 125697062;2934673406531 -49 125697061;29736184933437 -51 125697060;-12068990005193 -50 125697059;10991317751931 -51 125697058;-2049321651435 -48 125697057;-718263888797 -49 125697039;4759324491025 -50 125697038;-23867771990449 -51 125697036;-12297608591727 -51 125697035;60106415031 -45 125697034;-8368452012853 -51 125697033;-188439035785 -49 125697032;-62183056364075 -51 125697030;1944698315713 -49 125697029;360083870359 -51 125697028;-3984081286063 -49 125697027;35705877899445 -51 125697026;-28193090807035 -50 125697025;9835550454505 -50 125697024;-1412087998805 -47 125693391;343909827621 -49 125693390;-493630864399 -51 125693327;-6830465593903 -51 125693326;2522740984613 -50 125693324;799925003595 -51 125693294;4154713131713 -51 125693292;-15484506680601 -51 125693103;-35341912778707 -51 125693102;-3402263859309 -48 125693100;6302044187797 -50 125693099;10547768367177 -51 125693098;-1551609970189 -51 125693093;3701114653777 -49 125693071;-23963011212895 -51 125693070;1934273816867 -49 125693068;20524413437445 -51 125693067;8297516161519 -50 125693066;18567302523307 -51 125693061;23602452159097 -51 125693039;9843941908379 -51 125693038;-495054955107 -47 125693036;2328151074431 -50 125693035;54313649733977 -51 125693034;1531980714711 -50 125693033;3416348151515 -49 125693032;-8074992493355 -50 125693029;-2047033089319 -47 125693028;-10206689303721 -51 125693027;3010455600263 -49 125692975;-33185592547477 -51 125692974;-29130672692631 -51 125692972;7400929583825 -51 125692971;-16267072722089 -50 125692970;26354063827669 -51 125692969;-7570280950899 -50 125692968;47517555352755 -51 125692966;35540627529459 -51 125692965;64170483069 -48 125692964;-11480043842895 -51 125692963;1863322913153 -48 125692961;1439924957845 -48 125692943;-12511016206285 -51 125692942;-96169392259 -43 125692940;541352439697 -51 125692939;2394843398455 -48 125692933;6293804351231 -49 125692932;-4245435944071 -50 125692931;6852006416653 -49 125692929;820735508757 -50 125692928;-10403805502227 -51 123731406;7217228838183 -51 123731344;1767964548305 -51 123731343;531623161003 -51 123731342;7292021361907 -50 123731340;-11222189648215 -51 123731088;1047967526797 -51 123731087;-25544702576071 -51 123731086;13493525369025 -50 123731084;-241987193443 -45 123731082;1891644970395 -50 123731081;-9733865470007 -50 123731077;-15757088226083 -51 123731076;6327697405745 -50 123731054;10226699565935 -49 123731052;-37533310931259 -51 123731049;5629936817735 -50 123731048;-332026100141 -47 123731044;7238419067819 -51 123731043;11363209718741 -50 123730992;4775478395315 -50 123730991;6692807166931 -49 123730990;23709366339621 -51 123730988;33158988622999 -51 123730986;-43483534402529 -51 123730985;11566376642823 -50 123730984;18629670129683 -51 123730983;-12509294217445 -51 123730982;-20019699436915 -50 123730981;8303241514293 -50 123730980;-2333928846683 -47 123730979;-21135933529509 -51 123730978;18261507078611 -51 123730977;11622262473005 -51 123730958;14207583669953 -51 123730956;24541712581213 -51 123730948;-1963494786053 -49 123730947;-2007472283967 -49 123730945;-679379240413 -49 123730944;11841557557757 -51 123600335;-1268205293655 -51 123600334;-154593332555 -50 123600271;-16552692878475 -50 123600270;4647621576259 -51 123600268;-2768178378985 -50 123600207;15053462150315 -50 123600206;52567668479399 -51 123600204;-23490229419053 -51 123600202;2257484957367 -50 123600175;-5608413847377 -51 123600174;979665708361 -47 123600172;-26902914321893 -51 123600170;2641657162213 -49 123600143;18400873601055 -50 123600142;7089718752383 -50 123600140;-28743101664473 -51 123600138;-1668474439823 -51 123600137;-1673443732783 -48 123600136;6135770821429 -51 123600079;-20685810956561 -51 123600078;-15105311139915 -51 123600076;5296380459451 -51 123600074;6877617781945 -51 123600073;18852075127251 -51 123600072;-369720609573 -51 123600070;4411280117917 -50 123600047;11314145852773 -51 123600046;-457527565177 -50 123600044;-3780930408877 -49 123600042;32493749501667 -51 123600041;-2378683362697 -50 123600040;17008458100191 -50 123600038;39807646074399 -51 123600037;-3974504153467 -50 123600015;7304559504581 -51 123600014;4057489017233 -51 123600012;-31677338009965 -51 123600010;-22747674340071 -51 123600008;-2313599162567 -50 123600006;1322469309685 -47 123600005;-1566332873407 -47 123599983;-10474182124193 -50 123599982;-1206105919589 -51 123599980;2060513159209 -48 123599978"
-theorem prefixPageLength : rows.length = 512 := by decide +kernel
+noncomputable def rows : ReplayTerms := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice000.rows -- repeated ordered page
+theorem prefixPageLength : rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice000.prefixPageLength
 
 theorem checked : ReplayPlan346_350.merge 512 0
     [] (EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.take 512) = rows := by
@@ -41,8 +41,8 @@ noncomputable def rows : ReplayTerms := packedPatterns% "1118598360439 -50 12359
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice000.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice001.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice000.prefixPageLength
+private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice001.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 512).take 512) =
@@ -77,7 +77,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "6320087331257 -49 11678
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice002.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice002.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 1024).take 512) =
@@ -112,8 +112,8 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-69420712199505 -51 626
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice000.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice001.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice000.prefixPageLength
+private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice001.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000.rows.drop 715).take 294) =
@@ -125,7 +125,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice003.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice003.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 1536).take 510) =
@@ -160,7 +160,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-18652304006955 -51 492
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice002.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice002.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000.rows.drop 1009).take 274) =
@@ -171,7 +171,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice004.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice004.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice004.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 2046).take 512) =
@@ -205,7 +205,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-7439190906865 -51 8387
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice003.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice003.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000.rows.drop 1283).take 508) =
@@ -216,7 +216,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice005.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice005.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice005.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 2558).take 398) =
@@ -250,7 +250,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "64666358304837 -51 2703
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.rows.length = 221 := by decide +kernel
+private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.rows.length = 221 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000Slice004.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0000.rows.drop 1791).take 476) =
@@ -261,7 +261,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0000Slice005.leftWindowLength3 EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0000Slice006.leftWindowLength4 (by decide)
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength6 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice006.rows.length = 257 := by decide +kernel
+private theorem rightWindowLength6 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice006.rows.length = 257 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001Slice006.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0001.rows.drop 2956).take 373) =
@@ -402,9 +402,9 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-18408004268407 -51 123
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice000.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice001.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice002.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice000.prefixPageLength
+private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice001.prefixPageLength
+private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice002.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002.rows.drop 515).take 512) =
@@ -416,8 +416,8 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice000.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice001.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice000.prefixPageLength
+private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice001.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003.rows.drop 857).take 128) =
@@ -462,7 +462,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice002.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice002.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003.rows.drop 985).take 205) =
@@ -494,7 +494,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-7017136961259 -51 6291
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice003.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice003.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002.rows.drop 1444).take 425) =
@@ -538,7 +538,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "2941264856689 -49 49273
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice004.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice004.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice004.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002.rows.drop 1869).take 405) =
@@ -550,7 +550,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice003.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice003.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003.rows.drop 1474).take 243) =
@@ -582,7 +582,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-3147648819811 -50 4063
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.rows.length = 480 := by decide +kernel
+private theorem leftWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.rows.length = 480 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002Slice005.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0002.rows.drop 2274).take 377) =
@@ -638,7 +638,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0001Slice006.leftWindowLength5 (by decide)
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice004.rows.length = 110 := by decide +kernel
+private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice004.rows.length = 110 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003Slice004.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0003.rows.drop 1901).take 237) =
@@ -776,8 +776,8 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-3902997883157 -49 3941
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice000.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice001.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice000.prefixPageLength
+private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice001.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005.rows.drop 512).take 510) =
@@ -811,9 +811,9 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-6950507881063 -51 3899
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice000.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice001.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice002.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice000.prefixPageLength
+private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice001.prefixPageLength
+private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice002.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004.rows.drop 969).take 509) =
@@ -825,7 +825,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice002.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice002.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005.rows.drop 1022).take 404) =
@@ -858,7 +858,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-26577606246201 -51 385
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice003.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice003.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004.rows.drop 1478).take 465) =
@@ -870,7 +870,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice003.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice003.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005.rows.drop 1426).take 438) =
@@ -903,7 +903,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "-15662493492611 -51 116
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice004.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice004.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice004.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004.rows.drop 1943).take 486) =
@@ -915,7 +915,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice004.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice004.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice004.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005.rows.drop 1864).take 464) =
@@ -948,7 +948,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "6299651610019 -50 50265
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.rows.length = 411 := by decide +kernel
+private theorem leftWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.rows.length = 411 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004Slice005.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0004.rows.drop 2429).take 503) =
@@ -960,7 +960,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0002Slice004.leftWindowLength4 EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0002Slice005.leftWindowLength5 (by decide)
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice005.rows.length = 154 := by decide +kernel
+private theorem rightWindowLength5 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice005.rows.length = 154 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005Slice005.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0005.rows.drop 2328).take 356) =
@@ -1112,9 +1112,9 @@ noncomputable def rows : ReplayTerms := packedPatterns% "46854506171895 -51 3900
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice000.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice001.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice002.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice000.prefixPageLength
+private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice001.prefixPageLength
+private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice002.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006.rows.drop 783).take 260) =
@@ -1125,8 +1125,8 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice000.rows.length = 512 := by decide +kernel
-private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice001.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice000.prefixPageLength
+private theorem rightWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice001.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007.rows.drop 569).take 394) =
@@ -1170,7 +1170,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice002.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice002.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007.rows.drop 963).take 313) =
@@ -1202,7 +1202,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "14806799395227 -51 1173
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice003.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice003.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006.rows.drop 1440).take 216) =
@@ -1213,7 +1213,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice003.rows.length = 512 := by decide +kernel
+private theorem rightWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice003.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007.rows.drop 1276).take 361) =
@@ -1256,7 +1256,7 @@ private theorem leftWindow :
     EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows
   exact PrefixCheck346_350.finish h
 
-private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice004.rows.length = 218 := by decide +kernel
+private theorem rightWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice004.rows.length = 218 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007Slice004.prefixPageLength
 
 private theorem rightWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0007.rows.drop 1637).take 470) =
@@ -1288,7 +1288,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "8163670231027 -51 27055
 theorem prefixPageLength : rows.length = 264 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows.length = 54 := by decide +kernel
+private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.rows.length = 54 := EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006Slice004.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge04Part0006.rows.drop 1838).take 264) =
@@ -1408,9 +1408,9 @@ noncomputable def rows : ReplayTerms := packedPatterns% "1601699898367 -48 39373
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice000.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice001.rows.length = 512 := by decide +kernel
-private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice002.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength0 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice000.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice000.prefixPageLength
+private theorem leftWindowLength1 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice001.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice001.prefixPageLength
+private theorem leftWindowLength2 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice002.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice002.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004.rows.drop 902).take 476) =
@@ -1442,7 +1442,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "18205345415567 -51 1342
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice003.rows.length = 512 := by decide +kernel
+private theorem leftWindowLength3 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice003.rows.length = 512 := EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice003.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004.rows.drop 1378).take 421) =
@@ -1474,7 +1474,7 @@ noncomputable def rows : ReplayTerms := packedPatterns% "28986873575893 -51 1169
 theorem prefixPageLength : rows.length = 512 := by decide +kernel
 
 -- Residual merge page-window format v1
-private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice004.rows.length = 245 := by decide +kernel
+private theorem leftWindowLength4 : EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice004.rows.length = 245 := EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004Slice004.prefixPageLength
 
 private theorem leftWindow :
     ((EN.Certificate.ReplayResidualRows.Block349UpperMerge05Part0004.rows.drop 1799).take 470) =

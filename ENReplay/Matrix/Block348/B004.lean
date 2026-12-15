@@ -35,16 +35,6 @@ theorem matrixPartOK128 : ∀ row ∈ matrixPart128, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck128 :
-    packRow (6210868871721153769^376) (matrixPart128.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 128 8 := by
-  decide +kernel
-
-theorem matrixPartChecked128 : matrixPart128 = squareRowsFrom block 376 4503599627370496 128 8 := by
-  apply packedSparseMatrixTile_sound block 376 128 8 4503599627370496 _ (by decide) matrixPartOK128
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck128
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -76,16 +66,6 @@ theorem matrixPartOK136 : ∀ row ∈ matrixPart136, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck136 :
-    packRow (6210868871721153769^376) (matrixPart136.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 136 8 := by
-  decide +kernel
-
-theorem matrixPartChecked136 : matrixPart136 = squareRowsFrom block 376 4503599627370496 136 8 := by
-  apply packedSparseMatrixTile_sound block 376 136 8 4503599627370496 _ (by decide) matrixPartOK136
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck136
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -117,16 +97,6 @@ theorem matrixPartOK144 : ∀ row ∈ matrixPart144, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck144 :
-    packRow (6210868871721153769^376) (matrixPart144.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 144 8 := by
-  decide +kernel
-
-theorem matrixPartChecked144 : matrixPart144 = squareRowsFrom block 376 4503599627370496 144 8 := by
-  apply packedSparseMatrixTile_sound block 376 144 8 4503599627370496 _ (by decide) matrixPartOK144
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck144
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -158,16 +128,6 @@ theorem matrixPartOK152 : ∀ row ∈ matrixPart152, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck152 :
-    packRow (6210868871721153769^376) (matrixPart152.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 152 8 := by
-  decide +kernel
-
-theorem matrixPartChecked152 : matrixPart152 = squareRowsFrom block 376 4503599627370496 152 8 := by
-  apply packedSparseMatrixTile_sound block 376 152 8 4503599627370496 _ (by decide) matrixPartOK152
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck152
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -201,16 +161,6 @@ theorem matrixPartOK160 : ∀ row ∈ matrixPart160, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck160 :
-    packRow (6210868871721153769^376) (matrixPart160.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 160 8 := by
-  decide +kernel
-
-theorem matrixPartChecked160 : matrixPart160 = squareRowsFrom block 376 4503599627370496 160 8 := by
-  apply packedSparseMatrixTile_sound block 376 160 8 4503599627370496 _ (by decide) matrixPartOK160
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck160
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -242,16 +192,6 @@ theorem matrixPartOK168 : ∀ row ∈ matrixPart168, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck168 :
-    packRow (6210868871721153769^376) (matrixPart168.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 168 8 := by
-  decide +kernel
-
-theorem matrixPartChecked168 : matrixPart168 = squareRowsFrom block 376 4503599627370496 168 8 := by
-  apply packedSparseMatrixTile_sound block 376 168 8 4503599627370496 _ (by decide) matrixPartOK168
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck168
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -283,16 +223,6 @@ theorem matrixPartOK176 : ∀ row ∈ matrixPart176, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck176 :
-    packRow (6210868871721153769^376) (matrixPart176.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 176 8 := by
-  decide +kernel
-
-theorem matrixPartChecked176 : matrixPart176 = squareRowsFrom block 376 4503599627370496 176 8 := by
-  apply packedSparseMatrixTile_sound block 376 176 8 4503599627370496 _ (by decide) matrixPartOK176
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck176
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -324,16 +254,53 @@ theorem matrixPartOK184 : ∀ row ∈ matrixPart184, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck184 :
-    packRow (6210868871721153769^376) (matrixPart184.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 184 8 := by
+noncomputable def matrixBatch128 : List (List Int) :=
+  matrixPart128 ++ matrixPart136 ++ matrixPart144 ++ matrixPart152 ++ matrixPart160 ++ matrixPart168 ++ matrixPart176 ++ matrixPart184
+
+theorem matrixBatchPacked128 :
+    packRow (6210868871721153769^376) (matrixBatch128.map (packRow 6210868871721153769)) =
+      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 128 64 := by
   decide +kernel
 
-theorem matrixPartChecked184 : matrixPart184 = squareRowsFrom block 376 4503599627370496 184 8 := by
-  apply packedSparseMatrixTile_sound block 376 184 8 4503599627370496 _ (by decide) matrixPartOK184
+theorem matrixBatchChecked128 :
+    matrixBatch128 = squareRowsFrom block 376 4503599627370496 128 64 := by
+  apply packedSparseMatrixTile_sound block 376 128 64 4503599627370496 _ (by decide)
+    (matrixAppendBound _ _ matrixPartOK128 (matrixAppendBound _ _ matrixPartOK136 (matrixAppendBound _ _ matrixPartOK144 (matrixAppendBound _ _ matrixPartOK152 (matrixAppendBound _ _ matrixPartOK160 (matrixAppendBound _ _ matrixPartOK168 (matrixAppendBound _ _ matrixPartOK176 matrixPartOK184)))))))
   rw [baseOK, packSparseMatrixTile_eq_packedTile,
     ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck184
+  exact matrixBatchPacked128
+
+theorem matrixPartChecked128 : matrixPart128 = squareRowsFrom block 376 4503599627370496 128 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 0 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked136 : matrixPart136 = squareRowsFrom block 376 4503599627370496 136 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 8 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked144 : matrixPart144 = squareRowsFrom block 376 4503599627370496 144 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 16 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked152 : matrixPart152 = squareRowsFrom block 376 4503599627370496 152 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 24 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked160 : matrixPart160 = squareRowsFrom block 376 4503599627370496 160 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 32 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked168 : matrixPart168 = squareRowsFrom block 376 4503599627370496 168 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 40 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked176 : matrixPart176 = squareRowsFrom block 376 4503599627370496 176 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 48 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
+
+theorem matrixPartChecked184 : matrixPart184 = squareRowsFrom block 376 4503599627370496 184 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 128 64 56 8 _ _ (by decide)
+    matrixBatchChecked128 rfl
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -370,16 +337,6 @@ theorem matrixPartOK192 : ∀ row ∈ matrixPart192, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck192 :
-    packRow (6210868871721153769^376) (matrixPart192.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 192 8 := by
-  decide +kernel
-
-theorem matrixPartChecked192 : matrixPart192 = squareRowsFrom block 376 4503599627370496 192 8 := by
-  apply packedSparseMatrixTile_sound block 376 192 8 4503599627370496 _ (by decide) matrixPartOK192
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck192
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -411,16 +368,6 @@ theorem matrixPartOK200 : ∀ row ∈ matrixPart200, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck200 :
-    packRow (6210868871721153769^376) (matrixPart200.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 200 8 := by
-  decide +kernel
-
-theorem matrixPartChecked200 : matrixPart200 = squareRowsFrom block 376 4503599627370496 200 8 := by
-  apply packedSparseMatrixTile_sound block 376 200 8 4503599627370496 _ (by decide) matrixPartOK200
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck200
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -452,16 +399,6 @@ theorem matrixPartOK208 : ∀ row ∈ matrixPart208, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck208 :
-    packRow (6210868871721153769^376) (matrixPart208.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 208 8 := by
-  decide +kernel
-
-theorem matrixPartChecked208 : matrixPart208 = squareRowsFrom block 376 4503599627370496 208 8 := by
-  apply packedSparseMatrixTile_sound block 376 208 8 4503599627370496 _ (by decide) matrixPartOK208
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck208
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -493,16 +430,6 @@ theorem matrixPartOK216 : ∀ row ∈ matrixPart216, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck216 :
-    packRow (6210868871721153769^376) (matrixPart216.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 216 8 := by
-  decide +kernel
-
-theorem matrixPartChecked216 : matrixPart216 = squareRowsFrom block 376 4503599627370496 216 8 := by
-  apply packedSparseMatrixTile_sound block 376 216 8 4503599627370496 _ (by decide) matrixPartOK216
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck216
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -536,16 +463,6 @@ theorem matrixPartOK224 : ∀ row ∈ matrixPart224, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck224 :
-    packRow (6210868871721153769^376) (matrixPart224.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 224 8 := by
-  decide +kernel
-
-theorem matrixPartChecked224 : matrixPart224 = squareRowsFrom block 376 4503599627370496 224 8 := by
-  apply packedSparseMatrixTile_sound block 376 224 8 4503599627370496 _ (by decide) matrixPartOK224
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck224
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -577,16 +494,6 @@ theorem matrixPartOK232 : ∀ row ∈ matrixPart232, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck232 :
-    packRow (6210868871721153769^376) (matrixPart232.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 232 8 := by
-  decide +kernel
-
-theorem matrixPartChecked232 : matrixPart232 = squareRowsFrom block 376 4503599627370496 232 8 := by
-  apply packedSparseMatrixTile_sound block 376 232 8 4503599627370496 _ (by decide) matrixPartOK232
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck232
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -618,16 +525,6 @@ theorem matrixPartOK240 : ∀ row ∈ matrixPart240, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck240 :
-    packRow (6210868871721153769^376) (matrixPart240.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 240 8 := by
-  decide +kernel
-
-theorem matrixPartChecked240 : matrixPart240 = squareRowsFrom block 376 4503599627370496 240 8 := by
-  apply packedSparseMatrixTile_sound block 376 240 8 4503599627370496 _ (by decide) matrixPartOK240
-  rw [baseOK, packSparseMatrixTile_eq_packedTile,
-    ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck240
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
@@ -659,16 +556,53 @@ theorem matrixPartOK248 : ∀ row ∈ matrixPart248, row.length = 376 ∧
   exact ⟨of_decide_eq_true hlen, fun d hd => boundOK.symm ▸
     of_decide_eq_true (List.all_eq_true.mp hbound d hd)⟩
 
-theorem matrixTileCheck248 :
-    packRow (6210868871721153769^376) (matrixPart248.map (packRow 6210868871721153769)) =
-      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 248 8 := by
+noncomputable def matrixBatch192 : List (List Int) :=
+  matrixPart192 ++ matrixPart200 ++ matrixPart208 ++ matrixPart216 ++ matrixPart224 ++ matrixPart232 ++ matrixPart240 ++ matrixPart248
+
+theorem matrixBatchPacked192 :
+    packRow (6210868871721153769^376) (matrixBatch192.map (packRow 6210868871721153769)) =
+      packedTile (proposedPackedVectors block 4503599627370496 encodings) 6210868871721153769 376 192 64 := by
   decide +kernel
 
-theorem matrixPartChecked248 : matrixPart248 = squareRowsFrom block 376 4503599627370496 248 8 := by
-  apply packedSparseMatrixTile_sound block 376 248 8 4503599627370496 _ (by decide) matrixPartOK248
+theorem matrixBatchChecked192 :
+    matrixBatch192 = squareRowsFrom block 376 4503599627370496 192 64 := by
+  apply packedSparseMatrixTile_sound block 376 192 64 4503599627370496 _ (by decide)
+    (matrixAppendBound _ _ matrixPartOK192 (matrixAppendBound _ _ matrixPartOK200 (matrixAppendBound _ _ matrixPartOK208 (matrixAppendBound _ _ matrixPartOK216 (matrixAppendBound _ _ matrixPartOK224 (matrixAppendBound _ _ matrixPartOK232 (matrixAppendBound _ _ matrixPartOK240 matrixPartOK248)))))))
   rw [baseOK, packSparseMatrixTile_eq_packedTile,
     ← proposedPackedVectors_eq block 6210868871721153769 376 4503599627370496 encodings encodingsOK]
-  exact matrixTileCheck248
+  exact matrixBatchPacked192
+
+theorem matrixPartChecked192 : matrixPart192 = squareRowsFrom block 376 4503599627370496 192 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 0 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked200 : matrixPart200 = squareRowsFrom block 376 4503599627370496 200 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 8 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked208 : matrixPart208 = squareRowsFrom block 376 4503599627370496 208 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 16 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked216 : matrixPart216 = squareRowsFrom block 376 4503599627370496 216 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 24 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked224 : matrixPart224 = squareRowsFrom block 376 4503599627370496 224 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 32 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked232 : matrixPart232 = squareRowsFrom block 376 4503599627370496 232 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 40 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked240 : matrixPart240 = squareRowsFrom block 376 4503599627370496 240 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 48 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
+
+theorem matrixPartChecked248 : matrixPart248 = squareRowsFrom block 376 4503599627370496 248 8 :=
+  squareRowsFrom_subtile block 376 4503599627370496 192 64 56 8 _ _ (by decide)
+    matrixBatchChecked192 rfl
 
 end EN.Certificate.ReplaySquareRows.Block348
 end
