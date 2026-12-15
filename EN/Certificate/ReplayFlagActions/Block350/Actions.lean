@@ -1,11 +1,21 @@
 module
-
 public import EN.Certificate.ReplayGluingRows.Block350.Flags
 public import EN.Certificate.ReplayFlagActions
 public import EN.Certificate.ReplayFinSlices
+public import EN.Certificate.ReplayObjectiveWitness
+public import EN.Certificate.ReplayDirectWitness
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum5
+public import EN.Certificate.ReplayMin.Minimum6
+public import EN.Certificate.ReplayMin.Minimum7
+public import EN.Certificate.ReplayCatalogueKeys.Size5Part004
+public import EN.Certificate.ReplayCompact.Counts7Part130
+public import EN.Certificate.ReplayPreparedTargets
 
 @[expose] public section
 
+/- EN.Certificate.ReplayFlagActions.Block350.Actions -/
+section
 namespace EN.Certificate.ReplayFlagActions.Block350
 
 set_option maxRecDepth 30000
@@ -468,3 +478,12 @@ def action1 : VerifiedFlagAction block root flagsPresent where
 def actions : Fin 2 → VerifiedFlagAction block root flagsPresent := ![action0, action1]
 
 end EN.Certificate.ReplayFlagActions.Block350
+end
+
+/- EN.Certificate.ReplayFlagActions.Block350.Targets -/
+section
+namespace EN.Certificate.ReplayFlagActions.Block350
+
+
+end EN.Certificate.ReplayFlagActions.Block350
+end

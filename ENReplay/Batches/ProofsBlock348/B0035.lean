@@ -18,7 +18,7 @@ public import EN.Certificate.ReplayFastImages.Mask0384699
 public import EN.Certificate.ReplayFastImages.Mask0452606
 public import EN.Certificate.ReplayGluingMaskMoves
 public import ENReplay.Batches.FlagBlock348FlagMarksPart.B0000
-public import ENReplay.Batches.FlagBlock348FlagMarksPart.B0001
+
 public import ENReplay.Batches.FlagBlock348MaskMovesPart.B0000
 public import ENReplay.Batches.FlagBlock348TemplatesPart.B0000
 public import ENReplay.Keys.P060
