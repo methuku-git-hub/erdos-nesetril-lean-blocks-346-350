@@ -8,6 +8,48 @@ public import EN.Certificate.ReplayGluingConnected
 
 namespace EN.Certificate.ReplayGluingRows.Block350
 
+/- There are 450 flags. The underlying graph and active set occur in only 37
+   combinations. Check admissibility for one representative of each shape.
+   For the remaining flags we still check both endpoints and the marked edge. -/
+namespace FlagReuse
+
+def shapeOf (f : FlagKey) : ℕ × ℕ × ℕ := (f.extensionSize, f.mask, f.active)
+
+/-- Only the new mark needs to be tested when the graph and active set agree. -/
+def markOK (t : TypeKey) (f : FlagKey) : Bool :=
+  match markOfFlag t f with
+  | none => false
+  | some m => decide ((graphOfFlag t f).Adj (Sum.map Subtype.val Subtype.val m.1)
+      (Sum.map Subtype.val Subtype.val m.2))
+
+theorem transfer (t : TypeKey) {f g : FlagKey} (hg : (decodeFlag t g).isSome)
+    (hshape : shapeOf f = shapeOf g) (hc : markOK t f) : (decodeFlag t f).isSome := by
+  obtain ⟨a,b,c,d⟩ := f
+  obtain ⟨x,y,z,w⟩ := g
+  simp only [shapeOf, Prod.mk.injEq] at hshape
+  obtain ⟨rfl,rfl,rfl⟩ := hshape
+  obtain ⟨ht, _, ha⟩ := decodeFlag_conditions_atMark _ _ hg
+    (Option.some_get (decodeFlag_mark_present _ _ hg)).symm
+  let f : FlagKey := ⟨a,b,c,d⟩
+  have ht' : ∀ i j : Fin t.size, (graphOfFlag t f).Adj (.inl i) (.inl j) ↔ t.graph.Adj i j := ht
+  have ha' : flagAdmissible (graphOfFlag t f) (Sum.elim t.status (flagStatus t f)) := ha
+  change markOK t f = true at hc
+  change (decodeFlag t f).isSome = true
+  cases h : markOfFlag t f with
+  | none => simp [markOK, h] at hc
+  | some m =>
+    simp only [markOK, h, decide_eq_true_eq] at hc
+    simp [decodeFlag, h, ht', hc, ha']
+
+theorem check (t : TypeKey) (fs : Array FlagKey) {n : ℕ}
+    (rep : Fin n → FlagKey) (idx : Fin fs.size → Fin n)
+    (hr : ∀ j, (decodeFlag t (rep j)).isSome)
+    (hm : ∀ i, shapeOf fs[i.val] = shapeOf (rep (idx i)) ∧ markOK t fs[i.val]) :
+    ∀ i : Fin fs.size, (decodeFlag t fs[i.val]).isSome :=
+  fun i => transfer t (hr (idx i)) (hm i).1 (hm i).2
+
+end FlagReuse
+
 set_option maxRecDepth 50000
 set_option maxHeartbeats 15000000
 
@@ -476,8 +518,53 @@ theorem blockIndex_eq (i : Fin block.flags.size) : blockIndex i.val = i :=
   Fin.ext (Nat.mod_eq_of_lt i.isLt)
 
 
-theorem flagsPresent : ∀ i : Fin block.flags.size, (decodeFlag root block.flags[i.val]).isSome := by
-  decide +kernel
+/-- One valid flag per graph and active set, with the first mark for that shape. -/
+noncomputable def shapeRepresentatives : Array FlagKey := #[
+  ⟨0, 1023, 31, 0⟩,
+  ⟨1, 5887, 31, 0⟩,
+  ⟨1, 5887, 63, 0⟩,
+  ⟨1, 6127, 31, 0⟩,
+  ⟨1, 6127, 63, 0⟩,
+  ⟨1, 6143, 63, 0⟩,
+  ⟨1, 7919, 31, 0⟩,
+  ⟨1, 7919, 63, 0⟩,
+  ⟨1, 7935, 63, 0⟩,
+  ⟨1, 8175, 63, 0⟩,
+  ⟨1, 8191, 63, 0⟩,
+  ⟨1, 14063, 31, 0⟩,
+  ⟨1, 14063, 63, 0⟩,
+  ⟨1, 14079, 63, 0⟩,
+  ⟨1, 14319, 63, 0⟩,
+  ⟨1, 14335, 63, 0⟩,
+  ⟨1, 16111, 63, 0⟩,
+  ⟨1, 16127, 63, 0⟩,
+  ⟨1, 16367, 63, 0⟩,
+  ⟨1, 16383, 63, 0⟩,
+  ⟨1, 22255, 31, 0⟩,
+  ⟨1, 22255, 63, 0⟩,
+  ⟨1, 22271, 63, 0⟩,
+  ⟨1, 22511, 63, 0⟩,
+  ⟨1, 22527, 63, 0⟩,
+  ⟨1, 24303, 63, 0⟩,
+  ⟨1, 24319, 63, 0⟩,
+  ⟨1, 24559, 63, 0⟩,
+  ⟨1, 24575, 63, 0⟩,
+  ⟨1, 30447, 63, 0⟩,
+  ⟨1, 30463, 63, 0⟩,
+  ⟨1, 30703, 63, 0⟩,
+  ⟨1, 30719, 63, 0⟩,
+  ⟨1, 32495, 63, 0⟩,
+  ⟨1, 32511, 63, 0⟩,
+  ⟨1, 32751, 63, 0⟩,
+  ⟨1, 32767, 63, 0⟩]
+
+/-- One byte per flag. The proof checks the shape and the actual mark at every index. -/
+noncomputable def shapeIndex (i : Fin block.flags.size) : Fin 37 :=
+  Fin.ofNat 37 ((0x242424242424242424242424242424232323232323232323232323232322222222222222222222222222222121212121212121212121212120202020202020202020202020201f1f1f1f1f1f1f1f1f1f1f1f1f1e1e1e1e1e1e1e1e1e1e1e1e1e1d1d1d1d1d1d1d1d1d1d1d1d1c1c1c1c1c1c1c1c1c1c1c1c1c1c1b1b1b1b1b1b1b1b1b1b1b1b1b1a1a1a1a1a1a1a1a1a1a1a1a1a19191919191919191919191918181818181818181818181818171717171717171717171717161616161616161616161616151514151415141514151415141514151415141514131313131313131313131313131312121212121212121212121212111111111111111111111111111010101010101010101010100f0f0f0f0f0f0f0f0f0f0f0f0f0e0e0e0e0e0e0e0e0e0e0e0e0d0d0d0d0d0d0d0d0d0d0d0d0c0c0b0c0b0c0b0c0b0c0b0c0b0c0b0c0b0c0b0c0b0a0a0a0a0a0a0a0a0a0a0a0a0a09090909090909090909090908080808080808080808080807060707060706070607060706070607060706070605050505050505050505050504030403040304040304030403040304030403040302010201020102010201020102020102010201020100000000000000000000 >>> (8*i.val)) % 256)
+
+theorem flagsPresent : ∀ i : Fin block.flags.size, (decodeFlag root block.flags[i.val]).isSome :=
+  FlagReuse.check root block.flags (fun j => shapeRepresentatives[j.val]'(by exact j.isLt)) shapeIndex
+    (by decide +kernel) (by decide +kernel)
 
 instance : Nonempty (Fin root.size) := ⟨⟨0, by decide +kernel⟩⟩
 
