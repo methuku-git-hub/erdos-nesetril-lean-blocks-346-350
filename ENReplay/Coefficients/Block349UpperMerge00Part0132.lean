@@ -56,7 +56,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -66,7 +66,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -74,7 +74,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows264Count001
 end
@@ -110,7 +110,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -120,7 +120,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -128,7 +128,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows265Count001
 end
@@ -177,7 +177,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (266 : Fin 413) (ReplaySquareRows.Block349.matrixRow (266 : Fin 413)) 4503599627370496 true 266 147 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -185,13 +185,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 266 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 266 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows266Count001
 end
@@ -221,7 +221,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (267 : Fin 413) (ReplaySquareRows.Block349.matrixRow (267 : Fin 413)) 4503599627370496 true 267 146 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -229,13 +229,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 267 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 267 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows267Count001
 end
@@ -284,7 +284,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (268 : Fin 413) (ReplaySquareRows.Block349.matrixRow (268 : Fin 413)) 4503599627370496 true 268 145 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -292,13 +292,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 268 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 268 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows268Count001
 end
@@ -328,7 +328,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (269 : Fin 413) (ReplaySquareRows.Block349.matrixRow (269 : Fin 413)) 4503599627370496 true 269 144 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -336,13 +336,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 269 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 269 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows269Count001
 end
@@ -391,7 +391,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (270 : Fin 413) (ReplaySquareRows.Block349.matrixRow (270 : Fin 413)) 4503599627370496 true 270 143 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -399,13 +399,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 270 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 270 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows270Count001
 end
@@ -435,7 +435,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (271 : Fin 413) (ReplaySquareRows.Block349.matrixRow (271 : Fin 413)) 4503599627370496 true 271 142 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -443,13 +443,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 271 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 271 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows271Count001
 end
@@ -504,7 +504,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -514,7 +514,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -522,7 +522,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows272Count001
 end
@@ -558,7 +558,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -568,7 +568,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -576,7 +576,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows273Count001
 end
@@ -631,7 +631,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -641,7 +641,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -649,7 +649,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows274Count001
 end
@@ -685,7 +685,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -695,7 +695,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -703,7 +703,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows275Count001
 end
@@ -757,7 +757,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (276 : Fin 413) (ReplaySquareRows.Block349.matrixRow (276 : Fin 413)) 4503599627370496 true 276 137 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -765,13 +765,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 276 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 276 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows276Count001
 end
@@ -807,7 +807,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -817,7 +817,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -825,7 +825,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows277Count001
 end
@@ -874,7 +874,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (278 : Fin 413) (ReplaySquareRows.Block349.matrixRow (278 : Fin 413)) 4503599627370496 true 278 135 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -882,13 +882,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 278 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 278 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows278Count001
 end
@@ -918,7 +918,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (279 : Fin 413) (ReplaySquareRows.Block349.matrixRow (279 : Fin 413)) 4503599627370496 true 279 134 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -926,13 +926,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 279 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 279 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows279Count001
 end
@@ -981,7 +981,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (280 : Fin 413) (ReplaySquareRows.Block349.matrixRow (280 : Fin 413)) 4503599627370496 true 280 133 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -989,13 +989,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 280 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 280 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows280Count001
 end
@@ -1025,7 +1025,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (281 : Fin 413) (ReplaySquareRows.Block349.matrixRow (281 : Fin 413)) 4503599627370496 true 281 132 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1033,13 +1033,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 281 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 281 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows281Count001
 end
@@ -1094,7 +1094,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1104,7 +1104,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1112,7 +1112,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows282Count001
 end
@@ -1148,7 +1148,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1158,7 +1158,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1166,7 +1166,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows283Count001
 end
@@ -1215,7 +1215,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (284 : Fin 413) (ReplaySquareRows.Block349.matrixRow (284 : Fin 413)) 4503599627370496 true 284 129 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1223,13 +1223,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 284 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 284 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows284Count001
 end
@@ -1253,7 +1253,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (285 : Fin 413) (ReplaySquareRows.Block349.matrixRow (285 : Fin 413)) 4503599627370496 true 285 128 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1261,13 +1261,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 285 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 285 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows285Count001
 end
@@ -1310,7 +1310,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (286 : Fin 413) (ReplaySquareRows.Block349.matrixRow (286 : Fin 413)) 4503599627370496 true 286 127 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1318,13 +1318,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 286 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 286 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows286Count001
 end
@@ -1354,7 +1354,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1364,7 +1364,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1372,7 +1372,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows287Count001
 end
@@ -1424,7 +1424,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1434,7 +1434,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1442,7 +1442,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows292Count001
 end
@@ -1466,7 +1466,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (293 : Fin 413) (ReplaySquareRows.Block349.matrixRow (293 : Fin 413)) 4503599627370496 true 293 120 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1474,13 +1474,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 293 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 293 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows293Count001
 end
@@ -1523,7 +1523,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (294 : Fin 413) (ReplaySquareRows.Block349.matrixRow (294 : Fin 413)) 4503599627370496 true 294 119 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1531,13 +1531,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 294 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 294 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows294Count001
 end
@@ -1561,7 +1561,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (295 : Fin 413) (ReplaySquareRows.Block349.matrixRow (295 : Fin 413)) 4503599627370496 true 295 118 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1569,13 +1569,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 295 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 295 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows295Count001
 end
@@ -1618,7 +1618,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (296 : Fin 413) (ReplaySquareRows.Block349.matrixRow (296 : Fin 413)) 4503599627370496 true 296 117 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1626,13 +1626,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 296 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 296 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows296Count001
 end
@@ -1656,7 +1656,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (297 : Fin 413) (ReplaySquareRows.Block349.matrixRow (297 : Fin 413)) 4503599627370496 true 297 116 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1664,13 +1664,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 297 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 297 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows297Count001
 end
@@ -1713,7 +1713,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (298 : Fin 413) (ReplaySquareRows.Block349.matrixRow (298 : Fin 413)) 4503599627370496 true 298 115 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -1721,13 +1721,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 298 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 298 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows298Count001
 end
@@ -1757,7 +1757,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1767,7 +1767,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1775,7 +1775,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows299Count001
 end
@@ -1842,7 +1842,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1852,7 +1852,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1860,7 +1860,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows000Count001
 end
@@ -1904,7 +1904,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1914,7 +1914,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -1922,7 +1922,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows001Count001
 end
@@ -1985,7 +1985,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -1995,7 +1995,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2003,7 +2003,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows002Count001
 end
@@ -2047,7 +2047,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2057,7 +2057,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2065,7 +2065,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows003Count001
 end
@@ -2147,7 +2147,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2157,7 +2157,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2165,7 +2165,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows004Count001
 end
@@ -2209,7 +2209,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2219,7 +2219,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2227,7 +2227,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows005Count001
 end
@@ -2290,7 +2290,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2300,7 +2300,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2308,7 +2308,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows006Count001
 end
@@ -2352,7 +2352,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2362,7 +2362,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2370,7 +2370,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows007Count001
 end
@@ -2445,7 +2445,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2455,7 +2455,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2463,7 +2463,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows336Count001
 end
@@ -2493,7 +2493,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2503,7 +2503,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2511,7 +2511,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows337Count001
 end
@@ -2554,7 +2554,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (338 : Fin 413) (ReplaySquareRows.Block349.matrixRow (338 : Fin 413)) 4503599627370496 true 338 75 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -2562,13 +2562,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 338 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 338 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows338Count001
 end
@@ -2592,7 +2592,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (339 : Fin 413) (ReplaySquareRows.Block349.matrixRow (339 : Fin 413)) 4503599627370496 true 339 74 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -2600,13 +2600,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 339 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 339 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows339Count001
 end
@@ -2674,7 +2674,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2684,7 +2684,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2692,7 +2692,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows340Count001
 end
@@ -2722,7 +2722,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2732,7 +2732,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2740,7 +2740,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows341Count001
 end
@@ -2789,7 +2789,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2799,7 +2799,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2807,7 +2807,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows342Count001
 end
@@ -2837,7 +2837,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -2847,7 +2847,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -2855,7 +2855,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows343Count001
 end
@@ -2938,7 +2938,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (344 : Fin 413) (ReplaySquareRows.Block349.matrixRow (344 : Fin 413)) 4503599627370496 true 344 69 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -2946,13 +2946,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 344 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 344 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows344Count001
 end
@@ -2976,7 +2976,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (345 : Fin 413) (ReplaySquareRows.Block349.matrixRow (345 : Fin 413)) 4503599627370496 true 345 68 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -2984,13 +2984,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 345 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 345 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows345Count001
 end
@@ -3039,7 +3039,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3049,7 +3049,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3057,7 +3057,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows346Count001
 end
@@ -3087,7 +3087,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3097,7 +3097,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3105,7 +3105,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows347Count001
 end
@@ -3173,7 +3173,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3183,7 +3183,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3191,7 +3191,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows348Count001
 end
@@ -3221,7 +3221,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3231,7 +3231,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3239,7 +3239,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows349Count001
 end
@@ -3288,7 +3288,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3298,7 +3298,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3306,7 +3306,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows350Count001
 end
@@ -3336,7 +3336,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3346,7 +3346,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3354,7 +3354,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows351Count001
 end
@@ -3443,7 +3443,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3453,7 +3453,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3461,7 +3461,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows352Count001
 end
@@ -3491,7 +3491,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3501,7 +3501,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3509,7 +3509,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows353Count001
 end
@@ -3558,7 +3558,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3568,7 +3568,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3576,7 +3576,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows354Count001
 end
@@ -3606,7 +3606,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3616,7 +3616,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3624,7 +3624,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows355Count001
 end
@@ -3692,7 +3692,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3702,7 +3702,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3710,7 +3710,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows356Count001
 end
@@ -3740,7 +3740,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3750,7 +3750,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3758,7 +3758,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows357Count001
 end
@@ -3807,7 +3807,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3817,7 +3817,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3825,7 +3825,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows358Count001
 end
@@ -3855,7 +3855,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3865,7 +3865,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3873,7 +3873,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows359Count001
 end
@@ -3967,7 +3967,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -3977,7 +3977,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -3985,7 +3985,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows360Count001
 end
@@ -4015,7 +4015,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4025,7 +4025,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4033,7 +4033,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows361Count001
 end
@@ -4082,7 +4082,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4092,7 +4092,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4100,7 +4100,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows362Count001
 end
@@ -4124,7 +4124,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (363 : Fin 413) (ReplaySquareRows.Block349.matrixRow (363 : Fin 413)) 4503599627370496 true 363 50 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4132,13 +4132,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 363 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 363 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows363Count001
 end
@@ -4200,7 +4200,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (364 : Fin 413) (ReplaySquareRows.Block349.matrixRow (364 : Fin 413)) 4503599627370496 true 364 49 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4208,13 +4208,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 364 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 364 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows364Count001
 end
@@ -4244,7 +4244,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4254,7 +4254,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4262,7 +4262,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows365Count001
 end
@@ -4305,7 +4305,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (366 : Fin 413) (ReplaySquareRows.Block349.matrixRow (366 : Fin 413)) 4503599627370496 true 366 47 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4313,13 +4313,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 366 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 366 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows366Count001
 end
@@ -4343,7 +4343,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (367 : Fin 413) (ReplaySquareRows.Block349.matrixRow (367 : Fin 413)) 4503599627370496 true 367 46 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4351,13 +4351,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 367 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 367 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows367Count001
 end
@@ -4446,7 +4446,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4456,7 +4456,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4464,7 +4464,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows368Count001
 end
@@ -4494,7 +4494,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4504,7 +4504,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4512,7 +4512,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows369Count001
 end
@@ -4561,7 +4561,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4571,7 +4571,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4579,7 +4579,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows370Count001
 end
@@ -4609,7 +4609,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4619,7 +4619,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4627,7 +4627,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows371Count001
 end
@@ -4695,7 +4695,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4705,7 +4705,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4713,7 +4713,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows372Count001
 end
@@ -4743,7 +4743,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4753,7 +4753,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4761,7 +4761,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows373Count001
 end
@@ -4810,7 +4810,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -4820,7 +4820,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -4828,7 +4828,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows374Count001
 end
@@ -4852,7 +4852,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (375 : Fin 413) (ReplaySquareRows.Block349.matrixRow (375 : Fin 413)) 4503599627370496 true 375 38 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4860,13 +4860,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 375 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 375 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows375Count001
 end
@@ -4949,7 +4949,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (376 : Fin 413) (ReplaySquareRows.Block349.matrixRow (376 : Fin 413)) 4503599627370496 true 376 37 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -4957,13 +4957,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 376 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 376 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows376Count001
 end
@@ -4993,7 +4993,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5003,7 +5003,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5011,7 +5011,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows377Count001
 end
@@ -5060,7 +5060,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5070,7 +5070,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5078,7 +5078,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows378Count001
 end
@@ -5108,7 +5108,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5118,7 +5118,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5126,7 +5126,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows379Count001
 end
@@ -5194,7 +5194,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5204,7 +5204,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5212,7 +5212,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows380Count001
 end
@@ -5236,7 +5236,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (381 : Fin 413) (ReplaySquareRows.Block349.matrixRow (381 : Fin 413)) 4503599627370496 true 381 32 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -5244,13 +5244,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 381 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 381 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows381Count001
 end
@@ -5293,7 +5293,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (382 : Fin 413) (ReplaySquareRows.Block349.matrixRow (382 : Fin 413)) 4503599627370496 true 382 31 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -5301,13 +5301,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 382 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 382 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows382Count001
 end
@@ -5337,7 +5337,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5347,7 +5347,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5355,7 +5355,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows383Count001
 end
@@ -5447,7 +5447,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5457,7 +5457,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5465,7 +5465,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows384Count001
 end
@@ -5495,7 +5495,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5505,7 +5505,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5513,7 +5513,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows385Count001
 end
@@ -5562,7 +5562,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5572,7 +5572,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5580,7 +5580,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows386Count001
 end
@@ -5610,7 +5610,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5620,7 +5620,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5628,7 +5628,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows387Count001
 end
@@ -5696,7 +5696,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5706,7 +5706,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5714,7 +5714,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows388Count001
 end
@@ -5744,7 +5744,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5754,7 +5754,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5762,7 +5762,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows389Count001
 end
@@ -5811,7 +5811,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -5821,7 +5821,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -5829,7 +5829,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows390Count001
 end
@@ -5853,7 +5853,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (391 : Fin 413) (ReplaySquareRows.Block349.matrixRow (391 : Fin 413)) 4503599627370496 true 391 22 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -5861,13 +5861,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 391 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 391 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows391Count001
 end
@@ -5950,7 +5950,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (392 : Fin 413) (ReplaySquareRows.Block349.matrixRow (392 : Fin 413)) 4503599627370496 true 392 21 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -5958,13 +5958,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 392 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 392 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows392Count001
 end
@@ -5994,7 +5994,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6004,7 +6004,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6012,7 +6012,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows393Count001
 end
@@ -6055,7 +6055,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (394 : Fin 413) (ReplaySquareRows.Block349.matrixRow (394 : Fin 413)) 4503599627370496 true 394 19 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6063,13 +6063,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 394 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 394 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows394Count001
 end
@@ -6093,7 +6093,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (395 : Fin 413) (ReplaySquareRows.Block349.matrixRow (395 : Fin 413)) 4503599627370496 true 395 18 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6101,13 +6101,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 395 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 395 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows395Count001
 end
@@ -6175,7 +6175,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6185,7 +6185,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6193,7 +6193,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows396Count001
 end
@@ -6223,7 +6223,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6233,7 +6233,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6241,7 +6241,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows397Count001
 end
@@ -6290,7 +6290,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6300,7 +6300,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6308,7 +6308,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows398Count001
 end
@@ -6338,7 +6338,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6348,7 +6348,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6356,7 +6356,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows399Count001
 end
@@ -6445,7 +6445,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6455,7 +6455,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6463,7 +6463,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows400Count001
 end
@@ -6493,7 +6493,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6503,7 +6503,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6511,7 +6511,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows401Count001
 end
@@ -6560,7 +6560,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6570,7 +6570,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6578,7 +6578,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows402Count001
 end
@@ -6608,7 +6608,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6618,7 +6618,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6626,7 +6626,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows403Count001
 end
@@ -6694,7 +6694,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6704,7 +6704,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6712,7 +6712,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows404Count001
 end
@@ -6736,7 +6736,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (405 : Fin 413) (ReplaySquareRows.Block349.matrixRow (405 : Fin 413)) 4503599627370496 true 405 8 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6744,13 +6744,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 405 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 405 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows405Count001
 end
@@ -6793,7 +6793,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (406 : Fin 413) (ReplaySquareRows.Block349.matrixRow (406 : Fin 413)) 4503599627370496 true 406 7 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6801,13 +6801,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 406 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 406 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows406Count001
 end
@@ -6837,7 +6837,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -6847,7 +6847,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -6855,7 +6855,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows407Count001
 end
@@ -6936,7 +6936,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (408 : Fin 413) (ReplaySquareRows.Block349.matrixRow (408 : Fin 413)) 4503599627370496 true 408 5 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6944,13 +6944,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 408 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 408 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows408Count001
 end
@@ -6974,7 +6974,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (409 : Fin 413) (ReplaySquareRows.Block349.matrixRow (409 : Fin 413)) 4503599627370496 true 409 4 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -6982,13 +6982,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 409 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 409 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows409Count001
 end
@@ -7037,7 +7037,7 @@ theorem grouped : RunCollect.replayCollect (fun i j => decide (i ≤ j)) routed 
   rw [routedMatch]
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys groupedRows) = rows := by
   checked_eq
 
@@ -7047,7 +7047,7 @@ theorem checked : ReplayCoefficientsEq source rows := by
   rw [← hsource]
   have h := replayExpand_collect orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch)
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
@@ -7055,7 +7055,7 @@ theorem keysMatch : ReplaySameKeys source rows := by
   rw [← hsource]
   have h := replayExpand_sameKeys orbitKeys (fun i j => decide (i ≤ j)) routed
   rw [grouped] at h
-  exact h.trans (RunCollect.replaySameKeys_collect _ _ _ rowsMatch)
+  exact h.trans (RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch)
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows410Count001
 end
@@ -7079,7 +7079,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (411 : Fin 413) (ReplaySquareRows.Block349.matrixRow (411 : Fin 413)) 4503599627370496 true 411 2 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -7087,13 +7087,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 411 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 411 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows411Count001
 end
@@ -7155,7 +7155,7 @@ theorem routedMatch : routed = routedRows := by
   refine (StreamRow.read_slice ReplaySquareRows.Block349.matrixQ orbit (412 : Fin 413) (ReplaySquareRows.Block349.matrixRow (412 : Fin 413)) 4503599627370496 true 412 1 (by decide) (fun _ => rfl)).trans ?_
   checked_eq
 
-theorem rowsMatch : RunCollect.replayCollect (fun p q => replayPatternDescending q p)
+theorem rowsMatch : RunCollect.DirectFold.collect RunCollect.DirectFold.before
     (expandOrbitTerms orbitKeys routedRows) = rows := by
   checked_eq
 
@@ -7163,13 +7163,13 @@ theorem checked : ReplayCoefficientsEq source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 412 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replayCoefficientsEq_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replayCoefficientsEq_collect _ _ _ rowsMatch
 
 theorem keysMatch : ReplaySameKeys source rows := by
   have hsource : expandOrbitTerms orbitKeys routed = source :=
     expand_routedSlice 412 1 (by decide)
   rw [← hsource, routedMatch]
-  exact RunCollect.replaySameKeys_collect _ _ _ rowsMatch
+  exact RunCollect.DirectFold.replaySameKeys_collect _ _ _ rowsMatch
 
 end EN.Certificate.ReplayResidualRows.BlockSource349UpperRows412Count001
 end
